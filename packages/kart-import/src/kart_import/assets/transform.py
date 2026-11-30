@@ -12,7 +12,6 @@ import geopandas as gpd
 import pandas as pd
 
 from ..config import (
-    SOURCE_DIR,
     TRANSFORM_FORMAT,
     TRANSFORM_SUFFIX,
     WORKING_TRANSFORM_DIR,
@@ -20,18 +19,16 @@ from ..config import (
     Theme,
     ThemeDataset,
     get_releases,
-    get_source_repo_name,
     get_themes,
 )
 from ..corrections import apply_corrections
-from ..export_paths import dataset_release_file
+from ..export_paths import load_schema_sidecar, resolve_release_export
 from ..fixups import FIXUPS
-from ..git.kart import get_dataset_schema, get_kart_dataset_id
 from ..joins import apply_joins, join_fingerprint
 from ..kart_types import coerce_integer_columns
 from ..log import log_context
 from ..thread import run_in_thread_pool
-from .export import gpd_read
+from .extract.export import gpd_read
 from .fid_lifecycle import get_fid_lifecycle_file
 
 logger = logging.getLogger("kart_import")
@@ -46,6 +43,37 @@ def write_transform(gdf: gpd.GeoDataFrame, output_file: Path) -> None:
         gdf.to_parquet(output_file, compression="zstd", index=False)
     else:
         gdf.to_file(output_file, driver="GeoJSON", index=False)
+
+
+def cast_int64_to_int32(gdf: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
+    """Cast all int64 columns to int32 to match schema and fit in JavaScript's safe integer range.
+
+    All integer fields in the schema are defined as int32, but pandas/parquet may default to int64.
+    int64 values become BigInt in JavaScript, which JSON Schema doesn't recognize.
+    This ensures all integers are stored as int32 (or nullable Int32).
+    """
+    import numpy as np
+
+    int32_min, int32_max = np.iinfo(np.int32).min, np.iinfo(np.int32).max
+
+    for col in gdf.columns:
+        if gdf[col].dtype == np.int64:
+            # Check if column is all null; if so, skip conversion to avoid NA markers
+            series = gdf[col].dropna()
+            if series.empty:
+                # All null: leave as-is to avoid creating Int32 NA markers
+                continue
+
+            # Check if any values exceed int32 range
+            bad = series[(series < int32_min) | (series > int32_max)]
+            if not bad.empty:
+                raise ValueError(
+                    f"{col} values exceed int32 range [{int32_min}, {int32_max}]: {bad.unique()[:5].tolist()}"
+                )
+            # Cast to int32 (nullable)
+            gdf[col] = gdf[col].astype("Int32")
+
+    return gdf
 
 
 def read_transform(path: Path) -> gpd.GeoDataFrame:
@@ -163,7 +191,10 @@ def normalize_field_lifecyle(
     primary_key = gdf[pk_col].astype(str)
 
     gdf["created_at"] = primary_key.map(lambda x: lifecycle_data.get(x, {}).get("created_at"))
-    gdf["updated_at"] = gdf["created_at"]
+    # updated_at is the feature's real last-modified from the lifecycle
+    gdf["updated_at"] = primary_key.map(
+        lambda x: lifecycle_data.get(x, {}).get("updated_at") or lifecycle_data.get(x, {}).get("created_at")
+    )
 
     # Look up pre-computed UUIDv7 id from lifecycle data
     def get_feature_id(fid):
@@ -203,13 +234,17 @@ def _source_commit(input_file: Path) -> str | None:
 def _transform_fingerprint(dataset_name: str, td: ThemeDataset, release_id: int) -> tuple:
     """Identity of a release's transform output: equal fingerprints => identical output, so it can
     be produced once and shared. Combines the resolved source export (already shared across
-    releases by commit via export symlinks) with the join lookup commits (which can advance
+    releases by commit via `releases.json`) with the join lookup commits (which can advance
     between releases independently of the source). A join-free dataset fingerprints on its source
     alone, preserving the original source-only dedup behaviour. A `backfill` dataset never shares:
     its releases reuse one export but fixups rewind each to its own release.
     """
-    source_file = dataset_release_file(dataset_name, release_id).resolve()
-    return (source_file, join_fingerprint(td, release_id), release_id if td.backfill else None)
+    source_file = resolve_release_export(dataset_name, release_id)
+    return (
+        source_file.resolve() if source_file is not None else None,
+        join_fingerprint(td, release_id),
+        release_id if td.backfill else None,
+    )
 
 
 def find_canonical_release(dataset_name: str, td: ThemeDataset, release_id: int, releases: list[Release]) -> int:
@@ -222,8 +257,10 @@ def find_canonical_release(dataset_name: str, td: ThemeDataset, release_id: int,
     """
     target = _transform_fingerprint(dataset_name, td, release_id)
     for release in releases:
-        input_file = dataset_release_file(dataset_name, release.id)
-        if input_file.exists() and _transform_fingerprint(dataset_name, td, release.id) == target:
+        input_file = resolve_release_export(dataset_name, release.id)
+        if (input_file is None or input_file.exists()) and _transform_fingerprint(
+            dataset_name, td, release.id
+        ) == target:
             return release.id
     raise LookupError(f"No release found for source file: {dataset_name} (release {release_id})")
 
@@ -255,8 +292,8 @@ def transform_dataset_release(dataset_name: str, release_id: int, wait_for_relea
     theme, td = get_theme_and_dataset(dataset_name)
     releases = get_releases()
 
-    input_file = dataset_release_file(dataset_name, release_id)
-    if not input_file.exists():
+    input_file = resolve_release_export(dataset_name, release_id)
+    if input_file is not None and not input_file.exists():
         raise FileNotFoundError(f"'export' file missing: {input_file}")
 
     output_dir = WORKING_TRANSFORM_DIR / f"release_{release_id}"
@@ -304,6 +341,11 @@ def transform_dataset_release(dataset_name: str, release_id: int, wait_for_relea
             logger.info("transform produced while waiting for lock", extra={"target": output_file})
             return output_file
 
+        if input_file is None:
+            logger.info("source predates release, writing empty transform")
+            write_transform(empty_transform(td, theme.target_epsg), output_file)
+            return output_file
+
         lifecycle_file = get_fid_lifecycle_file(dataset_name, releases)
         if not lifecycle_file.exists():
             raise FileNotFoundError(f"missing lifecycle_{dataset_name}")
@@ -315,8 +357,6 @@ def transform_dataset_release(dataset_name: str, release_id: int, wait_for_relea
         logger.info("read_source", extra={"duration": round(time.perf_counter() - start_time, 4)})
 
         if gdf.empty:
-            # Either the source repo starts after this release (see `export_empty_releases`) or
-            # the layer was genuinely empty at that commit.
             logger.info("source has no features, writing empty transform")
             write_transform(empty_transform(td, theme.target_epsg), output_file)
             return output_file
@@ -327,10 +367,9 @@ def transform_dataset_release(dataset_name: str, release_id: int, wait_for_relea
         if commit is None:
             logger.warning("no commit in export name; declared types not restored", extra={"file": str(input_file)})
         else:
-            repo_dir = SOURCE_DIR / get_source_repo_name(td)
             gdf = coerce_integer_columns(
                 gdf,
-                get_dataset_schema(repo_dir, td.source.dataset or get_kart_dataset_id(repo_dir), commit),
+                load_schema_sidecar(input_file.resolve()),
                 context=f"dataset {dataset_name!r} at {commit}",
             )
 
@@ -360,11 +399,14 @@ def transform_dataset_release(dataset_name: str, release_id: int, wait_for_relea
             with log_context(action="apply_fixups"):
                 gdf = apply_fixups(gdf, td, release_id)
 
+        # Cast all int64 to int32 (must happen before write so parquet gets correct type)
+        gdf = cast_int64_to_int32(gdf)
+
         write_transform(gdf, output_file)
     return output_file
 
 
-def transform_dataset_all_releases(dataset_name: str, thread_count: int = 4) -> None:
+def transform_dataset_all_releases(dataset_name: str, thread_count: int | None = None) -> None:
     """
     Transform every release of one dataset inside a thread pool.
     """
@@ -372,6 +414,7 @@ def transform_dataset_all_releases(dataset_name: str, thread_count: int = 4) -> 
     def transform_release(release: Release) -> None:
         # Named (not a lambda) and wrapped in its own span so each release still traces as its own
         # "transform: dataset [rN]", matching the span a dedicated `uv run` process used to open.
+        # Dropped before export if it ran under OTEL_MIN_SPAN_DURATION_SECONDS (see log.py).
         with log_context(action="transform", dataset=dataset_name, release=release.id):
             transform_dataset_release(dataset_name, release.id)
 

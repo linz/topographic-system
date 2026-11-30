@@ -12,10 +12,9 @@ from shapely.wkt import loads
 
 from . import export_paths, fixups
 from .assets import fid_lifecycle, transform
-from .assets.export import write_export
+from .assets.extract.export import write_export
 from .assets.transform import apply_fixups
 from .config import Release, Theme, ThemeDataset
-from .export_paths import export_filename
 from .fixups import (
     CARTO_TEXT_COLOUR,
     CARTO_TEXT_FONT,
@@ -26,6 +25,8 @@ from .fixups import (
     contour_type,
     drop_degenerate_fences,
     drop_empty_residential_areas,
+    fish_farm_species,
+    gate_closed_status,
     generate_dms_grid_features,
     generate_nztm_grid_features,
     generate_sea_polygon,
@@ -58,6 +59,42 @@ def test_split_bay_inlet_gorge_valley():
     assert out["type"].tolist() == ["inlet", "bay", "gorge", "valley", "beach", "bay"]
 
 
+def test_fish_farm_species():
+    """`species` wins where populated; otherwise the value that landed in `subtype` (from the
+    raw `type` column) fills it in. `subtype` always ends up null."""
+    gdf = gpd.GeoDataFrame(
+        {
+            "species": ["mussels", None, None],
+            "subtype": [None, "salmon", None],
+        },
+        geometry=[Point(i, i) for i in range(3)],
+        crs="EPSG:4167",
+    )
+    out = fish_farm_species(gdf, _td([], name="nz_fish_farm_polygons_topo_150k"), 66)
+    assert out["species"].isna().tolist() == [False, False, True]
+    assert out["species"].tolist()[:2] == ["mussels", "salmon"]
+    assert out["subtype"].isna().all()
+
+
+def test_gate_closed_status():
+    """A `closed` gate isn't a valid structure_subtype - it moves to `status`, and `subtype` is
+    nulled. Other subtypes (e.g. `locked`) and an existing status are left untouched."""
+    gdf = gpd.GeoDataFrame(
+        {
+            "subtype": ["closed", "locked", None],
+            "status": [None, None, "dangerous"],
+        },
+        geometry=[Point(i, i) for i in range(3)],
+        crs="EPSG:4167",
+    )
+    out = gate_closed_status(gdf, _td([], name="nz_gate_points_topo_150k"), 66)
+    assert out["subtype"].isna().tolist() == [True, False, True]
+    assert out["subtype"].tolist()[1] == "locked"
+    assert out["status"].isna().tolist() == [False, True, False]
+    assert out["status"].tolist()[0] == "closed"
+    assert out["status"].tolist()[2] == "dangerous"
+
+
 def _contour_gdf(rows: list[tuple]) -> gpd.GeoDataFrame:
     """Contours as `(elevation, designated, nat_form)` rows."""
     elevation, designated, nat_form = zip(*rows, strict=True)
@@ -73,8 +110,8 @@ def _contour_gdf(rows: list[tuple]) -> gpd.GeoDataFrame:
 
 
 def test_contour_type_sets_type_and_subtype_by_precedence():
-    """supplementary, then index (every 100 m, 0 m included), then depression, then intermediate. A
-    depression that loses to another type keeps `subtype = depression`."""
+    """supplementary, then index (every 100 m, 0 m included), then intermediate. Every depression
+    gets `subtype = depression`."""
     gdf = _contour_gdf(
         [
             (120, None, None),
@@ -93,12 +130,21 @@ def test_contour_type_sets_type_and_subtype_by_precedence():
         "index",
         "index",
         "supplementary",
-        "depression",
+        "intermediate",
         "supplementary",
         "index",
         "index",
     ]
-    assert out["subtype"].fillna("-").tolist() == ["-", "-", "-", "-", "-", "depression", "depression", "depression"]
+    assert out["subtype"].fillna("-").tolist() == [
+        "-",
+        "-",
+        "-",
+        "-",
+        "depression",
+        "depression",
+        "depression",
+        "depression",
+    ]
     assert "designated" not in out.columns
     assert "nat_form" not in out.columns
 
@@ -124,7 +170,8 @@ def test_contour_config_corrects_elevation_before_contour_type():
     gdf["t50_fid"] = pd.array([1023115, 1], dtype="Int32")
     out = contour_type(apply_corrections(gdf, td), td, 66)
     assert out["elevation"].tolist() == [580, 570]
-    assert out["type"].tolist() == ["depression", "intermediate"]
+    assert out["type"].tolist() == ["intermediate", "intermediate"]
+    assert out["subtype"].fillna("-").tolist() == ["depression", "-"]
 
 
 def test_contour_config_runs_contour_type_on_every_dataset():
@@ -262,11 +309,23 @@ RELEASE_66 = Release(id=66, date=datetime(2024, 5, 16, 21, 4, 22, tzinfo=UTC))
 STAMP_66 = "2024-05-16T21:04:22Z"
 
 
-def _road_gdf(sufis: list[int], names: list[str | None] | None = None) -> gpd.GeoDataFrame:
-    """A post-`normalize_fields` road frame: `metadata` already holds the raw `$rna_sufi` values,
-    which is the only input `build_road_metadata` has (see its docstring)."""
+def _road_gdf(
+    sufis: list[int],
+    names: list[str | None] | None = None,
+    updated_at: str | list[str] = "2024-05-16T21:04:22+00:00",
+) -> gpd.GeoDataFrame:
+    """A post-`normalize_fields` road frame: `metadata` already holds the raw `$rna_sufi` values
+    and `created_at`/`updated_at` carry the feature's lifecycle dates - the inputs
+    `build_road_metadata` has (see its docstring). `updated_at` defaults to a date whose RFC 3339
+    form is `STAMP_66`, and may be a per-row list to vary the feature's last-modified."""
+    stamps = updated_at if isinstance(updated_at, list) else [updated_at] * len(sufis)
     return gpd.GeoDataFrame(
-        {"metadata": sufis, "name": names if names is not None else [f"ROAD {s}" for s in sufis]},
+        {
+            "metadata": sufis,
+            "name": names if names is not None else [f"ROAD {s}" for s in sufis],
+            "created_at": stamps,
+            "updated_at": stamps,
+        },
         geometry=[LineString([(174.0, -41.0), (174.1, -41.1)]) for _ in sufis],
         crs="EPSG:4167",
     )
@@ -305,13 +364,35 @@ def test_build_road_metadata_leaves_unlinked_roads_null(road_releases):
     assert out["metadata"].isna().tolist() == [False, True, False]
 
 
-def test_build_road_metadata_stamps_the_release_not_the_wall_clock(road_releases):
-    """Both timestamps are the release date. A build-time stamp would change the bytes of every
-    record on every rebuild, so kart would see all ~93k features as modified each run."""
-    out = fixups.build_road_metadata(_road_gdf([3061525]), _td([], ROADS), 66)
+def test_build_road_metadata_stamps_the_features_last_modified(road_releases):
+    """Both timestamps are the feature's own last-modified (`updated_at`), not the release being
+    imported. A release-dated stamp re-stamped every unchanged feature each release, so kart saw
+    all ~93k features as modified on every import."""
+    out = fixups.build_road_metadata(_road_gdf([3061525], updated_at="2024-05-16T21:04:22+00:00"), _td([], ROADS), 66)
 
     record = json.loads(out["metadata"].iloc[0])[0]
     assert record["source_updated_at"] == record["imported_at"] == STAMP_66
+
+
+def test_build_road_metadata_carries_the_stamp_forward_for_an_unchanged_feature(road_releases):
+    """The whole point: a feature unchanged since an earlier release keeps that release's stamp, so
+    its `metadata` bytes are identical whichever later release imports it - kart sees no change.
+    Only a feature whose `updated_at` advanced (it actually changed) gets a new stamp."""
+    stable = "2021-02-19T06:17:49+00:00"
+    # Imported for release 66 and again for release 67; the feature did not change, so updated_at
+    # stays at its 2021 value both times.
+    at_66 = fixups.build_road_metadata(_road_gdf([3061525], updated_at=stable), _td([], ROADS), 66)
+    at_67 = fixups.build_road_metadata(_road_gdf([3061525], updated_at=stable), _td([], ROADS), 67)
+
+    assert at_66["metadata"].iloc[0] == at_67["metadata"].iloc[0]  # byte-identical across releases
+    stamp = json.loads(at_66["metadata"].iloc[0])[0]["imported_at"]
+    assert stamp == "2021-02-19T06:17:49Z"  # the feature's last-modified, not release 66 or 67
+
+    # A feature that changed at release 67 gets that release's stamp instead.
+    changed = fixups.build_road_metadata(
+        _road_gdf([3061525], updated_at="2026-09-15T00:00:00+00:00"), _td([], ROADS), 67
+    )
+    assert json.loads(changed["metadata"].iloc[0])[0]["imported_at"] == "2026-09-15T00:00:00Z"
 
 
 def test_build_road_metadata_is_byte_stable(road_releases):
@@ -396,12 +477,6 @@ def test_build_road_metadata_rejects_a_non_sufi_metadata_column(road_releases):
 
     with pytest.raises((ValueError, TypeError)):
         fixups.build_road_metadata(gdf, _td([], ROADS), 66)
-
-
-def test_build_road_metadata_rejects_an_unknown_release(road_releases):
-    """No release date means no stamp; falling back to `now()` is exactly what this avoids."""
-    with pytest.raises(LookupError, match="release 99 is not in the release config"):
-        fixups.build_road_metadata(_road_gdf([3061525]), _td([], ROADS), 99)
 
 
 def _gaz_gdf(gazfeatids: list[int | None], names: list[str | None] | None = None) -> gpd.GeoDataFrame:
@@ -623,6 +698,29 @@ def test_build_carto_symbol_metadata_source_is_the_lookups_repo(road_releases, m
     assert json.loads(out["metadata"].iloc[0])[0]["source"] == "topographic_contour_data"
 
 
+def test_build_carto_symbol_metadata_source_is_a_theme_lookups_target_repo(road_releases, monkeypatch):
+    """A theme lookup's features land in its theme's target repo, under the theme's name."""
+    from . import config as config_module
+
+    monkeypatch.setitem(
+        config_module.LOOKUP_MAP,
+        "road_line",
+        config_module.Lookup(name="road_line", theme="road_line", columns=["id"], geometry=True),
+    )
+    td = ThemeDataset.model_validate(
+        {
+            "name": "sym",
+            "source": "kart@data.koordinates.com:linz/x-topo-150k",
+            "mapping": {"metadata": {"source": "$road_line.id", "fixup": True}},
+        }
+    )
+
+    out = fixups.build_carto_symbol_metadata(_carto_symbol_gdf([CARTO_SYMBOL_KEY]), td, 66)
+
+    record = json.loads(out["metadata"].iloc[0])[0]
+    assert (record["source"], record["source_table"]) == ("topographic_data", "road_line")
+
+
 def test_build_carto_symbol_metadata_leaves_unmatched_symbols_null(road_releases, monkeypatch):
     td = _carto_symbol_td(monkeypatch, "land_use", "topographic-data")
 
@@ -658,7 +756,8 @@ def _setup_shared_source(tmp_path, monkeypatch, *, fixups_cfg: list[dict]):
 
     monkeypatch.setattr(transform, "get_themes", lambda: [theme])
     monkeypatch.setattr(transform, "get_releases", lambda: releases)
-    monkeypatch.setattr(export_paths, "WORKING_EXPORTS_DIR", tmp_path / "export")
+    monkeypatch.setattr(export_paths, "EXPORT_DIR", tmp_path / "export")
+    monkeypatch.setattr(export_paths, "get_source_entry", lambda _: td)
     monkeypatch.setattr(transform, "WORKING_TRANSFORM_DIR", tmp_path / "transform")
     monkeypatch.setattr(fid_lifecycle, "WORKING_LIFECYCLE_DIR", tmp_path / "lifecycle")
 
@@ -667,13 +766,18 @@ def _setup_shared_source(tmp_path, monkeypatch, *, fixups_cfg: list[dict]):
         geometry=[Point(0, 0), Point(1, 1)],
         crs="EPSG:4326",
     )
-    exp60 = tmp_path / "export" / "release_60"
-    exp60.mkdir(parents=True)
-    src_file = exp60 / export_filename("ds")
+    entry_dir = export_paths.export_entry_dir("ds")
+    entry_dir.mkdir(parents=True)
+    src_file = export_paths.entry_commit_file("ds", "commit")
     write_export(src, src_file)
-    exp66 = tmp_path / "export" / "release_66"
-    exp66.mkdir(parents=True)
-    (exp66 / export_filename("ds")).symlink_to(src_file)  # shared source commit
+    export_paths.write_releases_map(
+        entry_dir,
+        "ds",
+        {
+            60: {"commit": "commit", "commit_time": "2020-01-01T00:00:00+00:00", "location": src_file.name},
+            66: {"commit": "commit", "commit_time": "2020-01-01T00:00:00+00:00", "location": src_file.name},
+        },
+    )
 
     lifecycle_dir = tmp_path / "lifecycle"
     lifecycle_dir.mkdir()
@@ -844,10 +948,19 @@ def test_grid_ids_are_unique_and_namespaced_per_dataset():
 
 def test_grid_output_shape():
     out = _tiny()
-    assert out.columns.tolist() == ["id", "t50_fid", "direction", "value", "geometry"]
-    assert out["t50_fid"].isna().all()
+    assert out.columns.tolist() == ["id", "created_at", "updated_at", "direction", "value", "metadata", "geometry"]
     assert out.index.tolist() == list(range(len(out)))  # theme.py does positional lookups
     assert out.geometry.is_valid.all()
+
+
+def test_grid_carries_its_own_lifecycle_and_null_metadata():
+    """The grid replaces the source rows, so the pipeline's lifecycle columns don't survive; it pins its own."""
+    from .assets.theme import _to_rfc3339
+
+    out = _tiny(_grid_gdf(rows=[("easting", 0.0, "id-from-source")]))
+    assert _to_rfc3339(out["created_at"]).unique().tolist() == ["2015-11-19T02:33:32Z"]
+    assert out["updated_at"].tolist() == out["created_at"].tolist()
+    assert out["metadata"].isna().all()
 
 
 def test_grid_is_reprojected_into_the_source_crs_with_every_vertex():

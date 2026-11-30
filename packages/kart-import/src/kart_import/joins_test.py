@@ -7,10 +7,10 @@ import shapely
 from shapely.geometry import Point
 
 from . import config, export_paths, joins
-from .assets import export, prepare
-from .assets.export import write_export
+from .assets import prepare
+from .assets.extract import export
+from .assets.extract.export import write_export
 from .config import Join, Lookup, Source, ThemeDataset
-from .export_paths import export_filename
 
 _SRC = Source(url="git@github.com:linz/topographic-source-data", dataset="linz_road_cl")
 
@@ -29,9 +29,9 @@ def _td() -> ThemeDataset:
 
 @pytest.fixture(autouse=True)
 def _clear_resolve_lookup_cache():
-    """_resolve_lookup_commit is @functools.cache'd; clear it between tests so a value cached by
+    """_resolve_lookup_version is @functools.cache'd; clear it between tests so a value cached by
     one test (keyed on lookup_name/release_id) can't bleed into another and mask a real resolve."""
-    joins._resolve_lookup_commit.cache_clear()
+    joins._resolve_lookup_version.cache_clear()
     yield
 
 
@@ -46,7 +46,7 @@ def env(tmp_path, monkeypatch):
     (tmp_path / "road_lkp").mkdir()
 
     def resolves_to(commit):
-        monkeypatch.setattr(joins, "_resolve_lookup_commit", lambda *_: commit)
+        monkeypatch.setattr(joins, "_resolve_lookup_version", lambda *_: commit)
 
     def write(df, commit="abc123"):
         df.to_parquet(tmp_path / "road_lkp" / f"{commit}.parquet")
@@ -101,9 +101,9 @@ def test_select_lookup_columns_reads_an_alias_under_the_current_name():
 
 def test_join_fingerprint_reflects_lookup_commits(monkeypatch):
     td = _td()
-    monkeypatch.setattr(joins, "_resolve_lookup_commit", lambda name, release_id: f"commit{release_id}")
+    monkeypatch.setattr(joins, "_resolve_lookup_version", lambda name, release_id: f"commit{release_id}")
     assert joins.join_fingerprint(td, 60) != joins.join_fingerprint(td, 66)  # advances -> not shared
-    monkeypatch.setattr(joins, "_resolve_lookup_commit", lambda name, release_id: "frozen")
+    monkeypatch.setattr(joins, "_resolve_lookup_version", lambda name, release_id: "frozen")
     assert joins.join_fingerprint(td, 60) == joins.join_fingerprint(td, 66)  # frozen -> one transform reusable
 
 
@@ -170,7 +170,7 @@ def test_apply_joins_yields_null_columns_when_nothing_to_join(env, setup):
 
 def test_apply_joins_picks_parquet_for_resolved_commit(env, monkeypatch):
     """Per-release versioning: each release loads the parquet for its resolved commit."""
-    monkeypatch.setattr(joins, "_resolve_lookup_commit", lambda name, release_id: f"commit{release_id}")
+    monkeypatch.setattr(joins, "_resolve_lookup_version", lambda name, release_id: f"commit{release_id}")
     env.write(pd.DataFrame({"t50_fid": [1], "width": ["OLD"]}), commit="commit60")
     env.write(pd.DataFrame({"t50_fid": [1], "width": ["NEW"]}), commit="commit66")
 
@@ -178,37 +178,48 @@ def test_apply_joins_picks_parquet_for_resolved_commit(env, monkeypatch):
     assert joins.apply_joins(_gdf([1]), env.td, 66)["road_lkp.width"].iloc[0] == "NEW"
 
 
-def test_resolve_lookup_commit_follows_commit_resolution(tmp_path, monkeypatch):
-    """The release->commit gate is purely 'what commit does the lookup have as-of this release'."""
-    monkeypatch.setattr(joins, "SOURCE_DIR", tmp_path)
-    (tmp_path / "topographic-source-data").mkdir()  # road_lkp's shared source clone
+def test_resolve_lookup_version_follows_commit_resolution(tmp_path, monkeypatch):
+    """The release->commit gate reads the release map persisted during export -- no clone
+    involved."""
+    export_dir = tmp_path / "topographic-source-data"
+    export_dir.mkdir(parents=True)
+    monkeypatch.setattr(joins, "export_entry_dir", lambda _: export_dir)
 
-    monkeypatch.setattr(joins, "get_release_commit", lambda repo, until: ("abcdef12", "2026-05-15T00:00:00Z"))
-    assert joins._resolve_lookup_commit("road_lkp", 66) == "abcdef12"
-
-    # release predates the lookup: no commit as-of the release, but the repo HAS history -> None.
-    joins._resolve_lookup_commit.cache_clear()
-    monkeypatch.setattr(
-        joins, "get_release_commit", lambda repo, until: None if until else ("head0001", "2026-01-01T00:00:00Z")
+    export_paths.write_releases_map(
+        export_dir, "road_lkp", {66: {"commit": "abcdef12", "location": "road_lkp_abcdef12.parquet"}}
     )
-    assert joins._resolve_lookup_commit("road_lkp", 66) is None
+    assert joins._resolve_lookup_version("road_lkp", 66) == "abcdef12"
+
+    # release predates the lookup: no commit as-of the release, but the map HAS other history -> None.
+    joins._resolve_lookup_version.cache_clear()
+    export_paths.write_releases_map(
+        export_dir,
+        "road_lkp",
+        {
+            66: {"commit": None, "location": None},
+            65: {"commit": "head0001", "location": "road_lkp_head0001.parquet"},
+        },
+    )
+    assert joins._resolve_lookup_version("road_lkp", 66) is None
 
 
-@pytest.mark.parametrize(
-    "make_clone, get_commit, match",
-    [
-        (False, None, "source repo not found"),  # missing clone must raise, not null the join
-        (True, lambda repo, until: None, "no resolvable commits"),  # present but no history at all
-    ],
-    ids=["missing-clone", "empty-clone"],
-)
-def test_resolve_lookup_commit_errors_on_bad_clone(tmp_path, monkeypatch, make_clone, get_commit, match):
-    monkeypatch.setattr(joins, "SOURCE_DIR", tmp_path)
-    if make_clone:
-        (tmp_path / "topographic-source-data").mkdir()  # road_lkp's shared source clone
-        monkeypatch.setattr(joins, "get_release_commit", get_commit)
-    with pytest.raises(FileNotFoundError, match=match):
-        joins._resolve_lookup_commit("road_lkp", 66)
+def test_resolve_lookup_version_errors_when_unexported(tmp_path, monkeypatch):
+    """No release map at all -- the lookup was never exported -- must raise, not null the join."""
+    export_dir = tmp_path / "topographic-source-data"
+    monkeypatch.setattr(joins, "export_entry_dir", lambda _: export_dir)
+    with pytest.raises(FileNotFoundError, match="has no release map"):
+        joins._resolve_lookup_version("road_lkp", 66)
+
+
+def test_resolve_lookup_version_errors_when_no_commit_ever_resolved(tmp_path, monkeypatch):
+    """A release map with no resolvable commits at all (lookup present but history-less) must
+    raise, not null the join."""
+    export_dir = tmp_path / "topographic-source-data"
+    export_dir.mkdir(parents=True)
+    monkeypatch.setattr(joins, "export_entry_dir", lambda _: export_dir)
+    export_paths.write_releases_map(export_dir, "road_lkp", {66: {"commit": None, "location": None}})
+    with pytest.raises(FileNotFoundError, match="no resolvable commits"):
+        joins._resolve_lookup_version("road_lkp", 66)
 
 
 def test_select_lookup_columns_keeps_a_nullable_integer_key(monkeypatch):
@@ -231,12 +242,13 @@ def _export_lookup_dir(tmp_path, monkeypatch, schema):
     monkeypatch.setitem(
         config.LOOKUP_MAP, "road_lkp", Lookup(name="road_lkp", source=_SRC, key="t50_fid", columns=["width"])
     )
-    monkeypatch.setattr(prepare, "SOURCE_DIR", tmp_path / "source")
-    monkeypatch.setattr(export_paths, "WORKING_EXPORTS_DIR", tmp_path / "export")
+    monkeypatch.setattr(export_paths, "EXPORT_DIR", tmp_path / "export")
     monkeypatch.setattr(prepare, "WORKING_LOOKUP_DIR", tmp_path / "lookup")
-    monkeypatch.setattr(prepare, "get_dataset_schema", lambda *_: schema)
+    monkeypatch.setattr(prepare, "load_schema_sidecar", lambda *_: schema)
 
-    export_dir = tmp_path / "export" / "lookup" / "road_lkp"
+    # _SRC sets source.dataset, simulating road_lkp sharing a repo with other datasets/lookups --
+    # so its export dir is named by that shared repo, not by "road_lkp" itself.
+    export_dir = export_paths.export_entry_dir("road_lkp")
     export_dir.mkdir(parents=True)
     return export_dir
 
@@ -247,7 +259,7 @@ def test_prepare_lookup_slims_each_commit_export(tmp_path, monkeypatch):
     gdf = gpd.GeoDataFrame(
         {"t50_fid": [1, 2], "width": ["WIDE", "NARROW"]}, geometry=[Point(0, 0)] * 2, crs="EPSG:4326"
     )
-    write_export(gdf, export_dir / export_filename("abc123"))
+    write_export(gdf, export_dir / export_paths.entry_export_filename("road_lkp", "abc123"))
 
     out_dir = prepare.prepare_lookup("road_lkp")
 
@@ -266,12 +278,13 @@ def test_prepare_lookup_restores_a_key_the_export_turned_into_a_float(tmp_path, 
     export_dir = _export_lookup_dir(
         tmp_path, monkeypatch, schema=[{"name": "t50_fid", "dataType": "numeric", "precision": 10, "scale": 0}]
     )
+    export_file = export_dir / export_paths.entry_export_filename("road_lkp", "abc123")
     gpd.GeoDataFrame(
         {"t50_fid": [3197173.0, 7874815.0], "width": ["WIDE", "NARROW"]},
         geometry=[Point(0, 0)] * 2,
         crs="EPSG:4326",
-    ).to_file(export_dir / "abc123.json", driver="GeoJSON")
-    assert gpd.read_file(export_dir / "abc123.json")["t50_fid"].dtype == "float64"  # what the export really gives us
+    ).to_file(export_file, driver="GeoJSON")
+    assert gpd.read_file(export_file)["t50_fid"].dtype == "float64"  # what the export really gives us
 
     prepare.prepare_lookup("road_lkp")
 
@@ -300,7 +313,7 @@ def test_apply_joins_within_attaches_the_containing_feature(tmp_path, monkeypatc
         config.LOOKUP_MAP, "land_use", Lookup(name="land_use", source=_SRC, columns=["id"], geometry=True)
     )
     monkeypatch.setattr(joins, "WORKING_LOOKUP_DIR", tmp_path)
-    monkeypatch.setattr(joins, "_resolve_lookup_commit", lambda *_: "abc123")
+    monkeypatch.setattr(joins, "_resolve_lookup_version", lambda *_: "abc123")
     (tmp_path / "land_use").mkdir()
     gpd.GeoDataFrame(
         {"id": ["LU-1", "LU-2"]},
@@ -334,7 +347,7 @@ def test_apply_joins_nearest_respects_max_distance(tmp_path, monkeypatch):
         config.LOOKUP_MAP, "contour", Lookup(name="contour", source=_SRC, columns=["elevation"], geometry=True)
     )
     monkeypatch.setattr(joins, "WORKING_LOOKUP_DIR", tmp_path)
-    monkeypatch.setattr(joins, "_resolve_lookup_commit", lambda *_: "abc123")
+    monkeypatch.setattr(joins, "_resolve_lookup_version", lambda *_: "abc123")
     (tmp_path / "contour").mkdir()
     gpd.GeoDataFrame(
         {"elevation": [100, 200]},
@@ -369,3 +382,88 @@ def test_chop_splits_linework_without_losing_segments():
     assert out["elevation"].tolist() == [100, 100, 100]
     assert sum(shapely.get_num_coordinates(g) - 1 for g in out.geometry) == 10
     assert out.crs == "EPSG:2193"
+
+
+def _theme_lookup_env(tmp_path, monkeypatch, builds: dict[int, tuple[str, list[str]]]):
+    """A 'road_line' theme lookup over the road_line theme, plus a theme build per release:
+    `builds` maps release id -> (that build's hash, its features' highway numbers)."""
+    from datetime import datetime
+
+    monkeypatch.setitem(
+        config.LOOKUP_MAP,
+        "road_line",
+        Lookup(name="road_line", theme="road_line", columns=["id", "highway_number"], geometry=True),
+    )
+    releases = [config.Release(id=release_id, date=datetime(2020, 1, 1)) for release_id in builds]
+    monkeypatch.setattr(prepare, "get_releases", lambda: releases)
+    monkeypatch.setattr(export_paths, "WORKING_THEME_DIR", tmp_path / "theme")
+    monkeypatch.setattr(export_paths, "THEME_SUFFIX", ".fgb")
+    monkeypatch.setattr(prepare, "WORKING_LOOKUP_DIR", tmp_path / "lookup")
+    monkeypatch.setattr(joins, "WORKING_LOOKUP_DIR", tmp_path / "lookup")
+
+    for release_id, (digest, highways) in builds.items():
+        theme_file = export_paths.theme_release_file("road_line", release_id)
+        theme_file.parent.mkdir(parents=True)
+        gpd.GeoDataFrame(
+            {"id": [f"road-{i}" for i in range(len(highways))], "highway_number": highways, "name": "unused"},
+            geometry=[shapely.LineString([(0, i), (10, i)]) for i in range(len(highways))],
+            crs="EPSG:2193",
+        ).to_file(theme_file, driver="FlatGeobuf")
+        export_paths.theme_hash_file("road_line", release_id).write_text(digest + "\n")
+
+
+def _road_line_td() -> ThemeDataset:
+    return ThemeDataset(
+        name="shield",
+        source=Source(url="kart@data.koordinates.com:linz/x-topo-150k"),
+        joins=[Join(lookup="road_line", predicate="nearest")],
+    )
+
+
+def test_prepare_theme_lookup_writes_one_parquet_per_distinct_theme_build(tmp_path, monkeypatch):
+    """Releases whose theme build is identical share a prepared file, as releases sharing a commit do."""
+    _theme_lookup_env(tmp_path, monkeypatch, {64: ("aaa", ["1"]), 65: ("aaa", ["1"]), 66: ("bbb", ["2"])})
+
+    out_dir = prepare.prepare_lookup("road_line")
+
+    assert sorted(path.name for path in out_dir.glob("*.parquet")) == ["aaa.parquet", "bbb.parquet"]
+    out = gpd.read_parquet(out_dir / "bbb.parquet")
+    assert list(out.columns) == ["id", "highway_number", "geometry"]  # slimmed to the chosen columns
+
+
+def test_prepare_theme_lookup_prunes_builds_no_release_uses(tmp_path, monkeypatch):
+    _theme_lookup_env(tmp_path, monkeypatch, {66: ("bbb", ["2"])})
+    stale = tmp_path / "lookup" / "road_line" / "old.parquet"
+    stale.parent.mkdir(parents=True)
+    stale.touch()
+
+    prepare.prepare_lookup("road_line")
+
+    assert not stale.exists()
+
+
+def test_apply_joins_reads_each_releases_own_theme_build(tmp_path, monkeypatch):
+    """Release 64 joins against release 64's road_line build, and 66 against 66's."""
+    _theme_lookup_env(tmp_path, monkeypatch, {64: ("aaa", ["SH1"]), 66: ("bbb", ["SH2"])})
+    prepare.prepare_lookup("road_line")
+    shield = gpd.GeoDataFrame({"t50_fid": [1]}, geometry=[Point(5, 0)], crs="EPSG:2193")
+
+    assert joins.apply_joins(shield, _road_line_td(), 64)["road_line.highway_number"].iloc[0] == "SH1"
+    assert joins.apply_joins(shield, _road_line_td(), 66)["road_line.highway_number"].iloc[0] == "SH2"
+
+
+def test_join_fingerprint_matches_for_releases_with_the_same_theme_build(tmp_path, monkeypatch):
+    """So transform still reuses one release's output for another whose lookup didn't change."""
+    _theme_lookup_env(tmp_path, monkeypatch, {64: ("aaa", ["1"]), 65: ("aaa", ["1"]), 66: ("bbb", ["2"])})
+    td = _road_line_td()
+
+    assert joins.join_fingerprint(td, 64) == joins.join_fingerprint(td, 65)
+    assert joins.join_fingerprint(td, 65) != joins.join_fingerprint(td, 66)
+
+
+def test_resolve_theme_lookup_errors_when_the_theme_is_not_built(tmp_path, monkeypatch):
+    _theme_lookup_env(tmp_path, monkeypatch, {66: ("bbb", ["2"])})
+    export_paths.theme_hash_file("road_line", 66).unlink()
+
+    with pytest.raises(FileNotFoundError, match="reads theme 'road_line'"):
+        joins._resolve_lookup_version("road_line", 66)

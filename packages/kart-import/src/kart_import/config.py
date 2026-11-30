@@ -7,8 +7,15 @@ from typing import Any
 import yaml
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-from .env import env_export_format, env_releases, env_theme_format, env_themes, env_transform_format
-from .schema_check import KNOWN_VERSIONS, check_theme_or_warn
+from .env import (
+    env_export_format,
+    env_releases,
+    env_source_dir_override,
+    env_theme_format,
+    env_themes,
+    env_transform_format,
+)
+from .schema_check import KNOWN_VERSIONS
 
 logger = logging.getLogger("kart_import")
 
@@ -27,20 +34,30 @@ CONFIG_DIR_REPOS = CONFIG_DIR / "repos.yml"
 # Static style mappings table for the `carto_text_styling` fixup.
 CONFIG_DIR_CARTO_TEXT_STYLING = CONFIG_DIR / "carto_text_styling.csv"
 
-# source/ — raw Kart repos and GeoJSON release snapshots
-SOURCE_DIR = DATA_DIR / "source"
+# source/ — raw Kart repos and GeoJSON release snapshots (override with KART_SOURCE_DIR)
+_source_dir_override = env_source_dir_override()
+SOURCE_DIR = Path(_source_dir_override).expanduser() if _source_dir_override else DATA_DIR / "source"
+
+# export/ — per-commit source exports (parquet/geojson), schema sidecars and release maps, one
+# directory per source repo (shared by every dataset/lookup sourced from it, same as SOURCE_DIR).
+# The entire Stage 1 output (and S3 handoff between `extract_all` and `process_all`) is this
+# directory -- kept separate from SOURCE_DIR so syncing never touches `.kart`/`.git` contents.
+EXPORT_DIR = DATA_DIR / "export"
 
 # working/ — per-dataset intermediate
 WORKING_DIR = DATA_DIR / "working"
-# Exports of all the datasets one file per dataset per release
-WORKING_EXPORTS_DIR = WORKING_DIR / "export"
 WORKING_TRANSFORM_DIR = WORKING_DIR / "transform"
 WORKING_THEME_DIR = WORKING_DIR / "theme"
 WORKING_LIFECYCLE_DIR = WORKING_DIR / "lifecycle"
 WORKING_LOOKUP_DIR = WORKING_DIR / "lookup"
+WORKING_SCHEMA_CHECK_DIR = WORKING_DIR / "schema_check"
 
 # output/ — final merged theme GeoPackages
 OUTPUT_DIR = DATA_DIR / "output"
+
+# bundle/ — each built target repo packed as one git bundle file, ready to download.
+# Not under output/, where `kart_theme`'s `{theme}.bundle` pattern would also match it.
+BUNDLE_DIR = DATA_DIR / "bundle"
 
 # Per-commit source exports, the input to transform (GeoParquet by default)
 EXPORT_FORMAT = env_export_format()
@@ -97,17 +114,25 @@ class Source(BaseModel):
         return data
 
 
+def source_of(entry: "ThemeDataset | Lookup") -> Source:
+    """The source repo an entry is cloned from. A theme lookup has none: it reads a theme the run builds."""
+    if entry.source is None:
+        raise ValueError(f"{entry.name!r} reads a theme, not a source repo")
+    return entry.source
+
+
 def get_source_repo_name(entry: "ThemeDataset | Lookup") -> str:
-    """Local clone (and bundle) name for an entry's source repo.
+    """Local clone name for an entry's source repo.
 
     A multi-dataset repo (one that needs ``source.dataset``, e.g. topographic-source-data) is
     shared by every entry pulling from it, so it is cloned once under its repo name.
     A single-dataset Koordinates repo keeps the entry's own name.
     """
-    if entry.source.dataset is None:
+    source = source_of(entry)
+    if source.dataset is None:
         return entry.name
     # "git@github.com:linz/topographic-source-data(.git)" -> "topographic-source-data"
-    return entry.source.url.rstrip("/").removesuffix(".git").rsplit("/", 1)[-1].rsplit(":", 1)[-1]
+    return source.url.rstrip("/").removesuffix(".git").rsplit("/", 1)[-1].rsplit(":", 1)[-1]
 
 
 class FieldSpec(BaseModel):
@@ -218,9 +243,21 @@ class Lookup(BaseModel):
     `<lookup name>.<column>`.
     The lookup is cloned + exported like a dataset, then prepared (slimmed).
     It is NOT emitted as theme features.
+
+    Instead of a `source`, a lookup can read another `theme` that the same run builds:
+
+        - name: road_line
+          theme: road_line
+          columns: [id, highway_number]
+          geometry: true
+
+    That theme is built first, and each release joins against that release's build of it, so no
+    target repo has to be cloned to build another.
     """
 
-    source: Source
+    source: Source | None = None
+    theme: str | None = None
+    """A theme this run builds, read instead of a `source`."""
     name: str = ""
     key: str = ""
     columns: list[str] = []
@@ -254,6 +291,10 @@ class Lookup(BaseModel):
 
     @model_validator(mode="after")
     def check_key(self):
+        if (self.source is None) == (self.theme is None):
+            raise ValueError(f"lookup '{self.name}' needs exactly one of 'source' or 'theme'")
+        if self.theme is not None and not self.name:
+            raise ValueError(f"lookup on theme '{self.theme}' needs a 'name'")
         if not self.geometry and not self.key:
             raise ValueError(f"lookup '{self.name}' needs a 'key' (or 'geometry: true' for a spatial lookup)")
         if self.geometry and self.key:
@@ -394,7 +435,7 @@ class Theme(BaseModel):
     def latest_schema_version(self) -> str:
         """The schema version that applies to the newest release the mapping overrides (or just
         `default`, if it has none). Used where no specific release is in scope, e.g. the static
-        mapping check at config-load time.
+        mapping check (the `schema_check` rule).
         """
         overrides = {int(key): version for key, version in self.schema_version.items() if key != "default"}
         return overrides[max(overrides)] if overrides else self.schema_version["default"]
@@ -407,6 +448,9 @@ class Release(BaseModel):
 
 
 ALL_THEMES: list[Theme] = []
+"""Every theme this run builds: the selected themes plus the themes they depend on."""
+SELECTED_THEMES: list[Theme] = []
+"""The themes picked by KART_IMPORT_THEME (all of them when unset); only these are imported."""
 ALL_KART_REPOS: set[str] = set()
 ALL_RELEASES: list[Release] = []
 DATASET_MAP: dict[str, ThemeDataset] = {}
@@ -450,7 +494,13 @@ def get_releases() -> list[Release]:
 
 
 def get_themes() -> list[Theme]:
+    """Every theme this run builds, including ones only built because a selected theme needs them."""
     return ALL_THEMES
+
+
+def get_selected_themes() -> list[Theme]:
+    """The themes this run imports into their target repos."""
+    return SELECTED_THEMES
 
 
 def get_theme_by_name(theme_name: str) -> Theme:
@@ -511,10 +561,10 @@ def get_source_repo(repo_name: str) -> list[ThemeDataset | Lookup]:
 def _register_source_repo(entry: ThemeDataset | Lookup) -> None:
     repo_name = get_source_repo_name(entry)
     entries = SOURCE_REPO_MAP.setdefault(repo_name, [])
-    if entries and entries[0].source.url != entry.source.url:
+    if entries and source_of(entries[0]).url != source_of(entry).url:
         raise ValueError(
-            f"{entry.name!r} source {entry.source.url!r} clashes with source repo {repo_name!r} "
-            f"({entries[0].source.url!r})"
+            f"{entry.name!r} source {source_of(entry).url!r} clashes with source repo {repo_name!r} "
+            f"({source_of(entries[0]).url!r})"
         )
     entries.append(entry)
 
@@ -586,18 +636,78 @@ def validate_theme_joins(theme: Theme) -> None:
         _validate_mapping_join_refs(dataset, theme_lookups, joined)
 
 
+def load_all_theme_configs() -> list[Theme]:
+    """Every theme in config/themes, unfiltered."""
+    return [load_config(cfg.stem) for cfg in CONFIG_DIR_THEMES.glob("*.yml")]
+
+
+def theme_dependencies(theme: Theme) -> set[str]:
+    """Names of the other themes this theme needs built first: its datasets' `depends_on_themes`,
+    and the themes its lookups read."""
+    from_datasets = {name for dataset in theme.datasets for name in dataset.depends_on_themes}
+    from_lookups = {lookup.theme for lookup in theme.lookups if lookup.theme is not None}
+    return from_datasets | from_lookups
+
+
+def select_themes(themes: list[Theme], requested: set[str] | None) -> tuple[list[Theme], list[Theme]]:
+    """Split the themes into (to build, selected) for a `KART_IMPORT_THEME` filter.
+
+    Selected themes are the ones asked for (all of them when `requested` is None); only these are
+    imported and pushed. Themes to build are the selected ones plus every theme they depend on,
+    directly or not, so filtering to a theme still builds what its transform reads. Both lists keep
+    the order of `themes`.
+    """
+    by_name = {theme.name: theme for theme in themes}
+    selected = {name for name in by_name if requested is None or name in requested}
+
+    to_build: set[str] = set()
+    pending = list(selected)
+    while pending:
+        name = pending.pop()
+        if name in to_build:
+            continue
+        to_build.add(name)
+        for dependency in theme_dependencies(by_name[name]):
+            if dependency not in by_name:
+                raise ValueError(f"Theme {name!r} depends on unknown theme {dependency!r}")
+            pending.append(dependency)
+
+    return (
+        [theme for theme in themes if theme.name in to_build],
+        [theme for theme in themes if theme.name in selected],
+    )
+
+
+# Set on every row by transform's lifecycle step, so a theme lookup can read them without a mapping
+LIFECYCLE_COLUMNS = ("id", "created_at", "updated_at")
+
+
+def validate_theme_lookup_columns(lookup: Lookup, theme: Theme) -> None:
+    """A theme lookup may only read columns the theme produces: a lifecycle column, or a column
+    every one of the theme's datasets maps (a column only some map would be null for the rest)."""
+    mapped = set.intersection(*(set(dataset.mapping) for dataset in theme.datasets))
+    available = mapped | set(LIFECYCLE_COLUMNS)
+    missing = [column for column in lookup.columns if column not in available]
+    if missing:
+        raise ValueError(
+            f"lookup '{lookup.name}' reads columns {missing} that theme '{theme.name}' does not "
+            f"produce for every dataset; available: {sorted(available)}"
+        )
+    if lookup.key and lookup.key not in available:
+        raise ValueError(f"lookup '{lookup.name}' key '{lookup.key}' is not a column of theme '{theme.name}'")
+
+
 def load_from_yaml():
     base_themes = env_themes()
     base_releases = env_releases()
 
-    for cfg in CONFIG_DIR_THEMES.glob("*.yml"):
-        theme = load_config(cfg.stem)
+    to_build, selected = select_themes(load_all_theme_configs(), base_themes)
+    SELECTED_THEMES.extend(selected)
+    # Only the selected themes are imported, so only their repos are built and pushed
+    ALL_KART_REPOS.update(theme.target_repo for theme in selected)
 
-        if base_themes and theme.name not in base_themes:
-            continue
-
+    for theme in to_build:
         ALL_THEMES.append(theme)
-        ALL_KART_REPOS.add(theme.target_repo)
         for dataset in theme.datasets:
             if dataset.name in DATASET_MAP or dataset.name in LOOKUP_MAP:
                 raise ValueError(f"Dataset {dataset.name!r} name collides with an existing dataset/lookup")
@@ -610,10 +720,17 @@ def load_from_yaml():
                 raise ValueError(f"Lookup {lookup.name!r} name collides with an existing dataset/lookup")
             LOOKUP_MAP[lookup.name] = lookup
             LOOKUP_TO_THEME_MAP[lookup.name] = theme
-            _register_source_repo(lookup)
+            if lookup.theme is None:  # a theme lookup reads a theme this run builds; nothing to clone
+                _register_source_repo(lookup)
 
         validate_theme_joins(theme)
-        check_theme_or_warn(theme)
+        # The schema check is not run here, but by the `schema_check` rule for each theme a run
+        # builds (see assets.schema_check_theme), so a target only checks its own themes
+
+    themes_by_name = {theme.name: theme for theme in ALL_THEMES}
+    for lookup in LOOKUP_MAP.values():
+        if lookup.theme is not None:
+            validate_theme_lookup_columns(lookup, themes_by_name[lookup.theme])
 
     for repo_name in ALL_KART_REPOS:
         get_repo_remote(repo_name)
@@ -629,7 +746,8 @@ def load_from_yaml():
     logger.info(
         "config-loaded",
         extra={
-            "themes": [t.name for t in ALL_THEMES],
+            "themes": [t.name for t in SELECTED_THEMES],
+            "build_only_themes": [t.name for t in ALL_THEMES if t not in SELECTED_THEMES],
             "releases": ",".join([str(r.id) for r in ALL_RELEASES]),
         },
     )

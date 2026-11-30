@@ -1,8 +1,8 @@
 import assert from 'node:assert';
 import { readFile, stat } from 'node:fs/promises';
-import { describe, it } from 'node:test';
+import { before, describe, it } from 'node:test';
 
-import { sourceCodeUrl, tsKartImport } from './common.ts';
+import { seedFromBundle, sourceCodeUrl, tsKartImport } from './common.ts';
 
 interface FeatureCollectionAirport {
   type: 'FeatureCollection';
@@ -28,6 +28,13 @@ interface FeatureAirport {
 
 describe('kart.import', async () => {
   const state = { hasClone: false, hasTheme: false, hasKart: false };
+
+  // The airport theme clones both the NZ and Chatham Islands airport repos (see "should create
+  // theme_airport" below); seed both so neither ever needs real LDS credentials.
+  before(async () => {
+    await seedFromBundle('nz_airport_polygons');
+    await seedFromBundle('nz_chatham_island_airport_polygons');
+  });
 
   await it('should have uv and source', async () => {
     const retUv = await tsKartImport('uv', '--version');
@@ -123,15 +130,29 @@ describe('kart.import', async () => {
       'json',
     );
     const schema = JSON.parse(retSchema.buffer().toString()) as {
-      airport: { 'schema.json': { name: string; dataType: string }[] };
+      airport: { 'schema.json': Record<string, unknown>[] };
     };
-    const dataTypes = new Map(schema.airport['schema.json'].map((c) => [c.name, c.dataType]));
+    const actualColumns = schema.airport['schema.json'];
+    const expectedKartSchemaUrl = new URL('./schema/v0.3/airport.kart.json', sourceCodeUrl);
+    const expectedColumns = JSON.parse(await readFile(expectedKartSchemaUrl, 'utf-8')) as Record<string, unknown>[];
 
-    // Before the merge unified dtypes, a dataset contributing an all-NULL column made the
-    // whole merged column text.
-    assert.equal(dataTypes.get('t50_fid'), 'integer');
-    // RFC 3339 text, as the schemas prescribe. A GeoJSON merge records these as `timestamp`.
-    assert.equal(dataTypes.get('created_at'), 'text');
-    assert.equal(dataTypes.get('updated_at'), 'text');
+    const actualByName = new Map(actualColumns.map((c) => [c['name'] as string, c]));
+    const expectedByName = new Map(expectedColumns.map((c) => [c['name'] as string, c]));
+    assert.deepEqual([...actualByName.keys()].sort(), [...expectedByName.keys()].sort());
+
+    for (const [name, expected] of expectedByName) {
+      const actual = actualByName.get(name);
+      assert.ok(actual, `Missing column ${name} in Kart schema.json`);
+      if (expected['dataType'] === 'geometry') {
+        assert.equal(actual['geometryCRS'], 'EPSG:4167');
+        assert.ok(typeof actual['geometryType'] === 'string' && actual['geometryType'].toLowerCase() !== 'unknown');
+        const actualCore = Object.fromEntries(
+          Object.entries(actual).filter(([k]) => k !== 'geometryType' && k !== 'geometryCRS'),
+        );
+        assert.deepEqual(actualCore, expected);
+      } else {
+        assert.deepEqual(actual, expected);
+      }
+    }
   });
 });
