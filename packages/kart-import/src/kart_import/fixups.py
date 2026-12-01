@@ -166,9 +166,9 @@ def drop_records_with_null_name(gdf: gpd.GeoDataFrame, td: ThemeDataset, release
 
 
 def drop_small_shingle_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
-    """Drop two very small nz_shingle_polygons_topo_150k features.
+    """Drop two very small nz_shingle_polygons_topo_150k features. BM-2013
 
-    Both are degenerate sub-1sqm shingle polygons that add no value:
+    Both are degenerate sub-1sqm shingle polygons that add no value: 
       8076538: <1sqm, degenerate polygon
       8076539: ~1sqm, degenerate polygon
 
@@ -178,7 +178,7 @@ def drop_small_shingle_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release
 
 
 def drop_small_scrub_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
-    """Drop four nz_scrub_polygons_topo_150k features.
+    """Drop four nz_scrub_polygons_topo_150k features. BM-2013, BM-2014
 
     Degenerate sub-1sqm scrub polygons and multipolygon sections that add no value:
       5289707: <1sqm, small scrub polygon
@@ -192,33 +192,23 @@ def drop_small_scrub_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_i
 
 
 def drop_railway_multiline_r38(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
-    """Drop the erroneous multiline feature from release 38 of nz_railway_centrelines.
+    """Drop all records from release 38 of nz_railway_centrelines. BM-2015
 
-    Release 38 (commit 716e88db) contains a data corruption where t50_fid 100024431 becomes
-    a multiline by mistake. This was reverted in release 39, so we skip this feature only
-    when importing from release 38 to prevent the corrupted geometry from entering the system.
-
-    The feature is valid in all other releases.
+    Release 38 (commit 716e88db) contains significant data corruption with multiline geometries
+    and other defects. The entire release is considered invalid and is skipped during import.
+    All valid data is available in release 39.
     """
-    import pandas as pd
-
     if release_id != 38:
         return gdf
 
     if td.name != "nz_railway_centrelines":
         raise ValueError(f"fixup for dataset 'nz_railway_centrelines' applied to '{td.name}'")
 
-    fids = pd.to_numeric(gdf["t50_fid"], errors="coerce")
-    to_drop = fids == 100024431
-
-    if not to_drop.any():
-        return gdf
-
     logger.info(
-        "dropping erroneous multiline from release 38",
-        extra={"t50_fids": [100024431], "release": release_id},
+        "dropping all records from corrupted release 38",
+        extra={"record_count": len(gdf), "release": release_id},
     )
-    return gdf[~to_drop].reset_index(drop=True)
+    return gdf.iloc[:0].reset_index(drop=True)
 
 
 class SourceRef(NamedTuple):
