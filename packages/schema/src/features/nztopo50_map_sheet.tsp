@@ -2,6 +2,7 @@ import "@typespec/json-schema";
 import "./common.tsp";
 
 using TypeSpec.JsonSchema;
+using TypeSpec.Versioning;
 
 namespace Linz.Topography;
 
@@ -23,10 +24,11 @@ model nztopo50_map_sheet {
   /**
    * id (UUID) of the example feature.
    *
-   * Null where no feature matches the sheet's example name, e.g. a backfilled release that
-   * predates the trig point or geographic name it names.
+   * Nullable in v0.3, where no feature may match the sheet's example name, e.g. a backfilled
+   * release that predates the trig point or geographic name it names. Required from v0.4.
    */
-  example_point_id: string | null;
+  @typeChangedFrom(Versions.v0_4, string | null)
+  example_point_id: string;
 
   published_version: string;
   published_at: utcDateTime;
