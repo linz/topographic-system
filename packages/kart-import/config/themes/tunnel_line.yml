@@ -16,7 +16,7 @@ datasets:
       metadata: null
     corrections:
       - { column: type, replace: { 'foot traffic': foot_traffic } }
-      - { column: subtype, replace: { 'live stock': livestock } }
+      - { column: subtype, replace: { ivestock: livestock, 'live stock': livestock } }
       - { column: subtype, set: null, where: { subtype: 'foot traffic' } }
       - { column: subtype, set: null, where: { subtype: 'foot_traffic' } }
       - { column: status, replace: { 'under construction': under_construction } }
