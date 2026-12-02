@@ -1,5 +1,16 @@
 
+"""Match LDS and LAMPS feature identifiers and optionally update LAMPS data.
 
+The tool first matches features on ``t50_fid`` and writes the matches to
+Parquet. Features that remain unmatched are compared spatially using
+geometry-specific rules and written to a second Parquet file. The spatial
+matches can then be reviewed before applying their identifier updates to the
+LAMPS GeoPackage.
+
+Configure ``LAYER_PAIRS`` and ``OUTPUT_DIRECTORY`` for the local data
+locations before running this module. See ``FID_MATCHING_TOOL.md`` for the
+workflow, output schemas, and update precautions.
+"""
 import argparse
 import sqlite3
 from dataclasses import dataclass
@@ -19,59 +30,6 @@ class LayerPair:
 	lds_layer: str
 	lamps_db: str
 	lamps_layer: str
-
-
-LAYER_PAIRS = [
-	LayerPair(
-		lds_db=r"C:\Data\Topo50\kart-source\Latest\nz-canal-centrelines-topo-150k\nz-canal-centrelines-topo-150k.gpkg",
-		lds_layer="nz_canal_centrelines_topo_150k",
-		lamps_db=r"C:\Data\Topo50\kart-topographic-source-data\topographic-source-data\topographic-source-data.gpkg",
-		lamps_layer="canal_cl",
-	),
-	LayerPair(
-			lds_db=r"C:\Data\Topo50\kart-source\Latest\nz-canal-polygons-topo-150k\nz-canal-polygons-topo-150k.gpkg",
-			lds_layer="nz_canal_polygons_topo_150k",
-			lamps_db=r"C:\Data\Topo50\kart-topographic-source-data\topographic-source-data\topographic-source-data.gpkg",
-			lamps_layer="canal_poly",
-		),
-	LayerPair(
-			lds_db=r"C:\Data\Topo50\kart-source\Latest\nz-drain-centrelines-topo-150k\nz-drain-centrelines-topo-150k.gpkg",
-			lds_layer="nz_drain_centrelines_topo_150k",
-			lamps_db=r"C:\Data\Topo50\kart-topographic-source-data\topographic-source-data\topographic-source-data.gpkg",
-			lamps_layer="drain_cl",
-		),
-		LayerPair(
-			lds_db=r"C:\Data\Topo50\kart-source\Latest\nz-river-centrelines-topo-150k\nz-river-centrelines-topo-150k.gpkg",
-			lds_layer="nz_river_centrelines_topo_150k",
-			lamps_db=r"C:\Data\Topo50\kart-topographic-source-data\topographic-source-data\topographic-source-data.gpkg",
-			lamps_layer="river_cl",
-		),
-		LayerPair(
-			lds_db=r"C:\Data\Topo50\kart-source\Latest\nz-river-polygons-topo-150k\nz-river-polygons-topo-150k.gpkg",
-			lds_layer="nz_river_polygons_topo_150k",
-			lamps_db=r"C:\Data\Topo50\kart-topographic-source-data\topographic-source-data\topographic-source-data.gpkg",
-			lamps_layer="river_poly",
-		),
-
-		LayerPair(
-			lds_db=r"C:\Data\Topo50\kart-source\Latest\nz-lagoon-polygons-topo-150k\nz-lagoon-polygons-topo-150k.gpkg",
-			lds_layer="nz_lagoon_polygons_topo_150k",
-			lamps_db=r"C:\Data\Topo50\kart-topographic-source-data\topographic-source-data\topographic-source-data.gpkg",
-			lamps_layer="lagoon_poly",
-		),
-		LayerPair(
-			lds_db=r"C:\Data\Topo50\kart-source\Latest\nz-lake-polygons-topo-150k-2\nz-lake-polygons-topo-150k-2.gpkg",
-			lds_layer="nz_lake_polygons_topo_150k",
-			lamps_db=r"C:\Data\Topo50\kart-topographic-source-data\topographic-source-data\topographic-source-data.gpkg",
-			lamps_layer="lake_poly",
-		),
-		LayerPair(
-			lds_db=r"C:\Data\Topo50\kart-source\Latest\nz-road-centrelines-topo-150k\nz-road-centrelines-topo-150k.gpkg",
-			lds_layer="nz_road_centrelines_topo_150k",
-			lamps_db=r"C:\Data\Topo50\kart-topographic-source-data\topographic-source-data\topographic-source-data.gpkg",
-			lamps_layer="linz_road_cl",
-		),
-]
 
 LAYER_PAIRS = [
 	LayerPair(
@@ -216,6 +174,7 @@ def match_layer_pair(pair: LayerPair) -> tuple[
 
 
 def process_pairs(pairs: list[LayerPair], output_directory: Path) -> None:
+	"""Generate identifier and spatial match Parquet files for each layer pair."""
 	output_directory.mkdir(parents=True, exist_ok=True)
 	for pair in pairs:
 		started_at = perf_counter()
@@ -242,6 +201,7 @@ def process_pairs(pairs: list[LayerPair], output_directory: Path) -> None:
 def first_available_column(
 	layer: pd.DataFrame, column_names: list[str]
 ) -> pd.Series:
+	"""Return the first non-null value across the available named columns."""
 	available = [name for name in column_names if name in layer.columns]
 	if not available:
 		return pd.Series(pd.NA, index=layer.index, dtype="object")
@@ -279,6 +239,7 @@ def write_matched_geoparquet(
 
 
 def row_value(row: pd.Series, column_names: list[str]):
+	"""Return the first non-null value in a row from the named columns."""
 	for column_name in column_names:
 		if column_name in row.index and pd.notna(row[column_name]):
 			return row[column_name]
@@ -389,6 +350,7 @@ def register_spatial_trigger_functions(connection: sqlite3.Connection) -> None:
 def load_spatial_updates(
 	pair: LayerPair, output_directory: Path
 ) -> tuple[str, list[tuple[int, int]]]:
+	"""Load and validate spatial matches that will update the source layer."""
 	output_path = output_directory / f"{pair.lamps_layer}_matched_spatial.parquet"
 	if not output_path.exists():
 		raise FileNotFoundError(f"Spatial match output not found: {output_path}")
@@ -424,6 +386,7 @@ def validate_source_keys(
 	key_column: str,
 	updates: list[tuple[int, int]],
 ) -> None:
+	"""Ensure every source feature ID in the update plan still exists."""
 	if not updates:
 		return
 
@@ -452,6 +415,7 @@ def validate_source_keys(
 def update_source_fids(
 	pairs: list[LayerPair], output_directory: Path, *, dry_run: bool
 ) -> None:
+	"""Apply reviewed spatial matches, or validate them in dry-run mode."""
 	pairs_by_database: dict[Path, list[LayerPair]] = {}
 	for pair in pairs:
 		pairs_by_database.setdefault(Path(pair.lamps_db), []).append(pair)
