@@ -379,12 +379,17 @@ datasets:
       orientation: null
       theme: structures
       metadata: null
-    corrections: &tank_type_corrections
+    corrections:
+      &tank_type_corrections # Set subtype='water' for records where tank_type='water', then null tank_type (~21 features)
+      - column: subtype
+        set: water
+        where:
+          tank_type: water
       - column: tank_type
         replace:
           'reservoir': null # not a valid tank_type, removed r36-51 (1 feature t50_fid 6314920)
           'surge chamber': surge_chamber
-          'water': null # not a valid tank_type
+          'water': null # not a valid tank_type (~21 features, now subtype='water')
       - column: subtype
         replace:
           'watre': water # source typo, 1 feature
