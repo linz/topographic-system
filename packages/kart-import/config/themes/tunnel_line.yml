@@ -18,7 +18,6 @@ datasets:
       - { column: type, replace: { 'foot traffic': foot_traffic } }
       - { column: subtype, replace: { ivestock: livestock, 'live stock': livestock } }
       - { column: subtype, set: null, where: { subtype: 'foot traffic' } }
-      - { column: subtype, set: null, where: { subtype: 'foot_traffic' } }
       - { column: status, replace: { 'under construction': under_construction } }
       # A handful of releases have use1/use2 swapped: `vehicle` lands in use2 and `livestock` in use1. Put each back in its own column.
       - { column: type, set: vehicle, where: { subtype: vehicle } }
