@@ -67,10 +67,10 @@ export KART_SOURCE_DIR=~/data/kart-source      # override local clone directory
 
 ## Detailed documentation
 
-| Guide | Covers |
-| --- | --- |
-| [Targets & source repos](docs/targets.md) | All Snakemake targets (`clone_*`, `theme_*`, `kart_theme_*`, `bundle_*`), source repo layout, limiting work, and rerun flags |
-| [Transform pipeline](docs/transform.md) | Release→commit resolution, feature identity (`lifecycle`), order of operations, column types, and timestamps |
-| [Push](docs/push.md) | Pushing built repos to GitHub (`push_<repo>`, `KART_PUSH_MASTER`, `KART_PUSH_FORCE`, `config/repos.yml`) |
-| [Config schema check](docs/schema-check.md) | Static mapping checks against `schema/<theme>.json`, `schema_version`, and `KART_SCHEMA_CHECK` |
-| [Config examples](docs/config-examples.md) | Example theme YAML configs, corrections, fixups, left joins, and theme lookups |
+| Guide                                       | Covers                                                                                                                       |
+| ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| [Targets & source repos](docs/targets.md)   | All Snakemake targets (`clone_*`, `theme_*`, `kart_theme_*`, `bundle_*`), source repo layout, limiting work, and rerun flags |
+| [Transform pipeline](docs/transform.md)     | Release→commit resolution, feature identity (`lifecycle`), order of operations, column types, and timestamps                 |
+| [Push](docs/push.md)                        | Pushing built repos to GitHub (`push_<repo>`, `KART_PUSH_MASTER`, `KART_PUSH_FORCE`, `config/repos.yml`)                     |
+| [Config schema check](docs/schema-check.md) | Static mapping checks against `schema/<theme>.json`, `schema_version`, and `KART_SCHEMA_CHECK`                               |
+| [Config examples](docs/config-examples.md)  | Example theme YAML configs, corrections, fixups, left joins, and theme lookups                                               |

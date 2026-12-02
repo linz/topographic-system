@@ -39,4 +39,3 @@ repos:
 ```
 
 Pushing requires SSH access to these GitHub repositories. The push step re-points the built repo's `origin` remote at the configured URL before pushing, so any pre-existing `origin` is replaced.
-

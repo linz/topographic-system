@@ -62,4 +62,3 @@ The values are parsed and reformatted rather than passed through: `format: date-
 Lookups take a slightly different path: they are exported once per distinct commit (`export_lookup`), then `prepare_lookup` slims each export to the key plus the selected columns, dropping keyless rows and deduplicating on the key so a join cannot fan out rows. Lookups are never emitted as theme features. See [Left Join Example](config-examples.md#left-join-example).
 
 A lookup can also read a theme that the same run builds, instead of cloning a repo. See [Theme Lookup Example](config-examples.md#theme-lookup-example).
-

@@ -1,5 +1,6 @@
 import json
 import urllib.error
+from email.message import Message
 from types import SimpleNamespace
 from unittest.mock import MagicMock
 
@@ -137,7 +138,7 @@ def test_check_exports_compares_remote_head_against_https_summary(monkeypatch):
 
     def fake_fetch(url: str) -> bytes:
         if url.endswith("missing_404.releases.json"):
-            raise urllib.error.HTTPError(url, 404, "Not Found", hdrs=None, fp=None)
+            raise urllib.error.HTTPError(url, 404, "Not Found", hdrs=Message(), fp=None)
         return responses[url]
 
     monkeypatch.setattr(export_check, "http_fetch_bytes", fake_fetch)

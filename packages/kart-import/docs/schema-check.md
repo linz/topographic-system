@@ -42,4 +42,3 @@ schema changed to v0.4
 export KART_SCHEMA_CHECK=strict          # e.g. in CI or a pre-commit hook, with `uv run snakemake --cores=4 schema_check_all`
 export KART_SCHEMA_DIR=/path/to/schema   # override the schema root (folder must exist)
 ```
-

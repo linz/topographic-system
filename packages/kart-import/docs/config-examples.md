@@ -102,4 +102,3 @@ lookups:
 - The `road_line` theme is built first, even when `KART_IMPORT_THEME` names only this theme. It is built but not imported.
 - Each release joins against that release's build of the theme.
 - A theme lookup can read `id`, `created_at`, `updated_at`, and any column that every one of the theme's datasets maps. Other columns fail when the config loads.
-
