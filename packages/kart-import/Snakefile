@@ -1,4 +1,5 @@
 from kart_import.config import (
+    CONFIG_DIR_RELEASE,
     get_themes,
     get_selected_themes,
     get_releases,
@@ -22,10 +23,12 @@ import os
 import sys
 
 from kart_import.assets.extract.clone import clone_sentinel_name
+from kart_import.assets.extract.export_check import find_entries_to_export
 from kart_import.env import env_export_url, env_schema_check_mode
 from kart_import.schema_check import schema_path
 from kart_import.log import get_tracer
 from opentelemetry.trace import StatusCode
+from snakemake.exceptions import WorkflowError
 
 # Load configuration details from the Python package
 # Every theme to build, including ones only built because a selected theme depends on them
@@ -169,6 +172,17 @@ else:
             "OTEL_SERVICE_NAME=export python -m kart_import.assets.extract.export {wildcards.entry}"
 
 
+rule extract_entry:
+    input:
+        cloned = lambda wildcards: cloned(wildcards.entry),
+        releases = str(CONFIG_DIR_RELEASE)
+    output:
+        extracted = temp(f"{EXPORT_DIR}/.sentinel/{{entry}}.extracted")
+    threads: 4
+    shell:
+        "OTEL_SERVICE_NAME=export python -m kart_import.assets.extract.export {wildcards.entry} && touch {output.extracted}"
+
+
 # 2b. SCHEMA CHECK (one theme's mapping against its JSON schema; see assets.schema_check_theme).
 #     Every dataset waits for its theme's check, so only the themes a target builds are checked,
 #     and with KART_SCHEMA_CHECK=strict a theme that fails stops before any work is done on it.
@@ -308,11 +322,34 @@ rule push:
 
 
 # 7. STAGE 1 (clone + extract parquets for every dataset/source lookup into data/export/).
+# When KART_EXPORT_URL is set (http(s)://), `extract_*` checks each entry's remote git HEAD
+# against `<KART_EXPORT_URL>/<repo>/<entry>.releases.json` and only clones/extracts entries
+# that are missing, config-mismatched, or have a newer upstream commit.
+ALL_EXTRACT_ENTRIES = (
+    list(DATASET_MAP)
+    + [lookup for lookup in LOOKUP_TO_THEME_MAP if not is_theme_lookup(lookup)]
+)
+
+_export_check_cache = {}
+
+
+def _extract_inputs(entries):
+    if not EXPORT_URL:
+        return [exported_sentinel(name) for name in entries]
+    key = tuple(entries)
+    if key not in _export_check_cache:
+        try:
+            needed = find_entries_to_export(entries, EXPORT_URL)
+        except Exception as exc:
+            raise WorkflowError(f"export_check failed: {exc}") from exc
+        _export_check_cache[key] = [f"{EXPORT_DIR}/.sentinel/{name}.extracted" for name in needed]
+    return _export_check_cache[key]
+
+
 workflow.rule(name="extract_all")(
-    workflow.input(
-        [exported_sentinel(name) for name in DATASET_MAP]
-        + [exported_sentinel(lookup) for lookup in LOOKUP_TO_THEME_MAP if not is_theme_lookup(lookup)]
-    )(workflow.run(lambda *args, **kwargs: None))
+    workflow.input(lambda _wildcards: _extract_inputs(ALL_EXTRACT_ENTRIES))(
+        workflow.run(lambda *args, **kwargs: None)
+    )
 )
 
 
@@ -370,12 +407,16 @@ workflow.rule(name="kart_theme_all")(
 for repo in REPOS:
     safe_repo_name = repo.replace("-", "_")
 
-    # Stage 1, scoped to this repo: only the datasets/lookups this repo's themes need.
+    # Stage 1, scoped to this repo: only the datasets/lookups this repo's themes need
+    # (and when KART_EXPORT_URL is set, only those missing or changed vs remote).
+    _repo_extract_entries = (
+        [ds.name for ds in repo_datasets(repo)]
+        + [lookup for lookup in repo_lookups(repo)]
+    )
     workflow.rule(name=f"extract_{safe_repo_name}")(
-        workflow.input(
-            [exported_sentinel(ds.name) for ds in repo_datasets(repo)]
-            + [exported_sentinel(lookup) for lookup in repo_lookups(repo)]
-        )(workflow.run(lambda *args, **kwargs: None))
+        workflow.input(lambda _wildcards, entries=_repo_extract_entries: _extract_inputs(entries))(
+            workflow.run(lambda *args, **kwargs: None)
+        )
     )
 
     workflow.rule(name=f"kart_import_{safe_repo_name}")(
