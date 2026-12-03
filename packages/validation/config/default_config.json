@@ -153,14 +153,8 @@
     {
       "table": "water_point",
       "column": "orientation",
-      "where": "(type = 'waterfall' OR type = 'soakhole')",
-      "message": "Water point features must have an orientation attribute for types waterfall and soakhole"
-    },
-    {
-      "table": "water_point",
-      "column": "height",
-      "where": "type = 'waterfall'",
-      "message": "Water point features must have a height attribute for type waterfall"
+      "where": "(type = 'soakhole')",
+      "message": "Water point features must have an orientation attribute for type soakhole"
     },
     {
       "table": "water_point",
