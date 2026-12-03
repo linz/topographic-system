@@ -194,13 +194,12 @@ def drop_small_scrub_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_i
 
 def split_and_drop_scrub_artifacts(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
     """Split multipart geometries and drop artifacts from target FIDs. BM-1970
-
-    For FIDs 7654148 and 100120430: when split into multipart, keeps only the main
-    (largest) part and drops all smaller parts.
+    
+    Handles FID 7654148 (nz_scrub_polygons_topo_150k) and FID 100120430 
+    (nz_scattered_scrub_polygons_topo_150k): when split into multipart, keeps only the main 
+    (largest) part and drops all smaller parts (typically tiny degenerate artifacts from 
+    geometry processing).
     """
-    if td.name != "nz_scrub_polygons_topo_150k":
-        raise ValueError(f"fixup for dataset 'nz_scrub_polygons_topo_150k' applied to '{td.name}'")
-
     return split_multipart_features(gdf, td, release_id, drop_target_fids={7654148.0, 100120430.0})
 
 
