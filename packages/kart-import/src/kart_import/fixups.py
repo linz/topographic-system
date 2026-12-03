@@ -528,7 +528,9 @@ def _split_id(parent_id: str, dataset_name: str, parent_fid, part_index: int) ->
     return str(reproducable_uuid7_text(timestamp_ms, f"{dataset_name}:{parent_fid}:part{part_index}"))
 
 
-def split_multipart_features(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int, drop_target_fids: set | None = None) -> gpd.GeoDataFrame:
+def split_multipart_features(
+    gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int, drop_target_fids: set | None = None
+) -> gpd.GeoDataFrame:
     """Explode multipart geometries into one record per part.
 
     The largest part stays on the original row (keeping its id, `t50_fid` and attributes); the
