@@ -168,7 +168,7 @@ def drop_records_with_null_name(gdf: gpd.GeoDataFrame, td: ThemeDataset, release
 def drop_small_shingle_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
     """Drop two very small nz_shingle_polygons_topo_150k features. BM-2013
 
-    Both are degenerate sub-1sqm shingle polygons that add no value: 
+    Both are degenerate sub-1sqm shingle polygons that add no value:
       8076538: <1sqm, degenerate polygon
       8076539: ~1sqm, degenerate polygon
 
@@ -185,7 +185,7 @@ def drop_small_scrub_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_i
       7891010: <1sqm, small scrub polygon
 
     These are dropped where geometry is empty/NULL.
-    
+
     Small split artifacts from FIDs 7654148, 100120430 are handled separately
     by drop_small_scrub_split_artifacts (which runs after split_multipart_features).
     """
@@ -193,11 +193,11 @@ def drop_small_scrub_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_i
 
 
 def split_and_drop_scrub_artifacts(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
-    """Split multipart geometries and drop artifacts from target FIDs. BM-1970
-    
-    Handles FID 7654148 (nz_scrub_polygons_topo_150k) and FID 100120430 
-    (nz_scattered_scrub_polygons_topo_150k): when split into multipart, keeps only the main 
-    (largest) part and drops all smaller parts (typically tiny degenerate artifacts from 
+    """Split multipart geometries and drop artifacts from target FIDs. BM-2014
+
+    Handles FID 7654148 (nz_scrub_polygons_topo_150k) and FID 100120430
+    (nz_scattered_scrub_polygons_topo_150k): when split into multipart, keeps only the main
+    (largest) part and drops all smaller parts (typically tiny degenerate artifacts from
     geometry processing).
     """
     return split_multipart_features(gdf, td, release_id, drop_target_fids={7654148.0, 100120430.0})
@@ -215,7 +215,7 @@ def drop_railway_multiline_r38(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_
 
     if td.name != "nz_railway_centrelines":
         raise ValueError(f"fixup for dataset 'nz_railway_centrelines' applied to '{td.name}'")
-  
+
     logger.info(
         "dropping all records from corrupted release 38",
         extra={"record_count": len(gdf), "release": release_id},
