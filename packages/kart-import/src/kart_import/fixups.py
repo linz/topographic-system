@@ -165,6 +165,113 @@ def drop_records_with_null_name(gdf: gpd.GeoDataFrame, td: ThemeDataset, release
     return gdf[~drop].reset_index(drop=True)
 
 
+def _drop_by_fid(
+    gdf: gpd.GeoDataFrame,
+    td: ThemeDataset,
+    release_id: int,
+    expected_dataset: str,
+    t50_fids: set[int],
+    reason: str,
+) -> gpd.GeoDataFrame:
+    """Drop records by t50_fid unconditionally.
+
+    Args:
+        gdf: GeoDataFrame to filter
+        td: Theme dataset metadata
+        release_id: Current release ID
+        expected_dataset: Expected dataset name (raises if mismatch)
+        t50_fids: Set of t50_fid values to drop
+        reason: Description of why these records are being dropped (for logging)
+    """
+    import pandas as pd
+
+    if td.name != expected_dataset:
+        raise ValueError(f"fixup for dataset '{expected_dataset}' applied to '{td.name}'")
+
+    fids = pd.to_numeric(gdf["t50_fid"], errors="coerce")
+    drop = fids.isin(t50_fids)
+    if not drop.any():
+        return gdf
+
+    logger.info(
+        reason,
+        extra={"dataset": td.name, "release": release_id, "dropped": int(drop.sum()), "fids": sorted(t50_fids)},
+    )
+    return gdf[~drop].reset_index(drop=True)
+
+
+def drop_small_shingle_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
+    """Drop two very small nz_shingle_polygons_topo_150k features unconditionally. BM-2013
+
+    Both are degenerate sub-1sqm shingle polygons that add no value:
+      8076538: <1sqm, degenerate polygon
+      8076539: ~1sqm, degenerate polygon
+
+    These small artifacts are dropped across all releases where they appear.
+    """
+    return _drop_by_fid(
+        gdf,
+        td,
+        release_id,
+        "nz_shingle_polygons_topo_150k",
+        {8076538, 8076539},
+        "dropping degenerate shingle polygons",
+    )
+
+
+def drop_small_scrub_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
+    """Drop two degenerate nz_scrub_polygons_topo_150k features unconditionally. BM-2013
+
+    Two degenerate sub-1sqm scrub polygons that add no value:
+      5289707: <1sqm, small scrub polygon
+      7891010: <1sqm, small scrub polygon
+
+    These are dropped regardless of geometry state.
+
+    Small split artifacts from FIDs 7654148, 100120430 are handled separately
+    by split_and_drop_scrub_artifacts (which runs after split_multipart_features).
+    """
+    return _drop_by_fid(
+        gdf,
+        td,
+        release_id,
+        "nz_scrub_polygons_topo_150k",
+        {5289707, 7891010},
+        "dropping degenerate scrub polygons",
+    )
+
+
+def split_and_drop_scrub_artifacts(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
+    """Split multipart geometries and drop artifacts from target FIDs. BM-2014
+
+    Handles FID 7654148 (nz_scrub_polygons_topo_150k) and FID 100120430
+    (nz_scattered_scrub_polygons_topo_150k): when split into multipart, keeps only the main
+    (largest) part and drops all smaller parts (typically tiny degenerate artifacts from
+    geometry processing).
+    """
+    return split_multipart_features(gdf, td, release_id, drop_target_fids={7654148.0, 100120430.0})
+
+
+def drop_railway_multiline_r38(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
+    """Drop all records from release 38 of nz_railway_centrelines. BM-2015
+
+    Release 38 (commit 716e88db) contains significant data corruption with multiline geometries
+    and other defects. The entire release is considered invalid and is skipped during import.
+    All valid data is available in release 39.
+    """
+    if release_id != 38:
+        return gdf
+
+    if td.name != "nz_railway_centrelines":
+        raise ValueError(f"fixup for dataset 'nz_railway_centrelines' applied to '{td.name}'")
+
+    logger.info(
+        "dropping all records from corrupted release 38",
+        extra={"record_count": len(gdf), "release": release_id},
+    )
+    return gdf.iloc[:0].reset_index(drop=True)
+
+
 class SourceRef(NamedTuple):
     """The constant half of a provenance record: which target column it explains, and where that
     column's value came from. Only `source_key_value` varies per row.
@@ -470,13 +577,18 @@ def _split_id(parent_id: str, dataset_name: str, parent_fid, part_index: int) ->
     return str(reproducable_uuid7_text(timestamp_ms, f"{dataset_name}:{parent_fid}:part{part_index}"))
 
 
-def split_multipart_features(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
+def split_multipart_features(
+    gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int, drop_target_fids: set | None = None
+) -> gpd.GeoDataFrame:
     """Explode multipart geometries into one record per part.
 
     The largest part stays on the original row (keeping its id, `t50_fid` and attributes); the
     remaining parts are appended as new records carrying the same attributes but a null `t50_fid`
     and a derived id. Single-part features are untouched, so a layer with no splits comes back
     unchanged.
+
+    If `drop_target_fids` is provided, smaller parts from those FIDs are dropped (keeping only
+    the main part). Used to remove multipart artifacts while splitting.
     """
     import geopandas as gpd_
     import pandas as pd
@@ -496,6 +608,22 @@ def split_multipart_features(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id
         # The largest part keeps the source feature's identity.
         gdf.at[position, "geometry"] = parts[0]
 
+        # Skip smaller parts if this is a target FID to drop artifacts from
+        if drop_target_fids and parent_fid in drop_target_fids:
+            logger.info(
+                "split multipart feature (dropping artifacts)",
+                extra={
+                    "dataset": td.name,
+                    "release": release_id,
+                    "t50_fid": None if parent_fid is None or pd.isna(parent_fid) else int(parent_fid),
+                    "parts": len(parts),
+                    "kept": float(parts[0].area or parts[0].length),
+                    "dropped": len(parts) - 1,
+                },
+            )
+            continue
+
+        # Smaller parts are added as new records with null t50_fid (split artifact marker)
         for part_index, part in enumerate(parts[1:], start=1):
             new_row = row.copy()
             new_row["geometry"] = part
@@ -1221,12 +1349,16 @@ FIXUPS: dict[str, Fixup] = {
     "drop_degenerate_tracks": drop_degenerate_tracks,
     "drop_empty_residential_areas": drop_empty_residential_areas,
     "drop_records_with_null_name": drop_records_with_null_name,
+    "drop_railway_multiline_r38": drop_railway_multiline_r38,
+    "drop_small_shingle_polygons": drop_small_shingle_polygons,
+    "drop_small_scrub_polygons": drop_small_scrub_polygons,
     "fish_farm_species": fish_farm_species,
     "gate_closed_status": gate_closed_status,
     "generate_dms_grid_features": generate_dms_grid_features,
     "generate_nztm_grid_features": generate_nztm_grid_features,
     "generate_sea_polygon": generate_sea_polygon,
     "polygonize_boundaries": polygonize_boundaries,
+    "split_and_drop_scrub_artifacts": split_and_drop_scrub_artifacts,
     "split_bay_inlet_gorge_valley": split_bay_inlet_gorge_valley,
     "split_multipart_features": split_multipart_features,
     "text_encoding": text_encoding,
