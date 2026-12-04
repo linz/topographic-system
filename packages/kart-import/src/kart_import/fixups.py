@@ -165,8 +165,43 @@ def drop_records_with_null_name(gdf: gpd.GeoDataFrame, td: ThemeDataset, release
     return gdf[~drop].reset_index(drop=True)
 
 
+def _drop_by_fid(
+    gdf: gpd.GeoDataFrame,
+    td: ThemeDataset,
+    release_id: int,
+    expected_dataset: str,
+    t50_fids: set[int],
+    reason: str,
+) -> gpd.GeoDataFrame:
+    """Drop records by t50_fid unconditionally.
+
+    Args:
+        gdf: GeoDataFrame to filter
+        td: Theme dataset metadata
+        release_id: Current release ID
+        expected_dataset: Expected dataset name (raises if mismatch)
+        t50_fids: Set of t50_fid values to drop
+        reason: Description of why these records are being dropped (for logging)
+    """
+    import pandas as pd
+
+    if td.name != expected_dataset:
+        raise ValueError(f"fixup for dataset '{expected_dataset}' applied to '{td.name}'")
+
+    fids = pd.to_numeric(gdf["t50_fid"], errors="coerce")
+    drop = fids.isin(t50_fids)
+    if not drop.any():
+        return gdf
+
+    logger.info(
+        reason,
+        extra={"dataset": td.name, "release": release_id, "dropped": int(drop.sum()), "fids": sorted(t50_fids)},
+    )
+    return gdf[~drop].reset_index(drop=True)
+
+
 def drop_small_shingle_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
-    """Drop two very small nz_shingle_polygons_topo_150k features. BM-2013
+    """Drop two very small nz_shingle_polygons_topo_150k features unconditionally. BM-2013
 
     Both are degenerate sub-1sqm shingle polygons that add no value:
       8076538: <1sqm, degenerate polygon
@@ -174,22 +209,36 @@ def drop_small_shingle_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release
 
     These small artifacts are dropped across all releases where they appear.
     """
-    return _drop_listed_empty(gdf, td, "nz_shingle_polygons_topo_150k", {8076538, 8076539})
+    return _drop_by_fid(
+        gdf,
+        td,
+        release_id,
+        "nz_shingle_polygons_topo_150k",
+        {8076538, 8076539},
+        "dropping degenerate shingle polygons",
+    )
 
 
 def drop_small_scrub_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
-    """Drop two degenerate nz_scrub_polygons_topo_150k features. BM-2013
+    """Drop two degenerate nz_scrub_polygons_topo_150k features unconditionally. BM-2013
 
     Two degenerate sub-1sqm scrub polygons that add no value:
       5289707: <1sqm, small scrub polygon
       7891010: <1sqm, small scrub polygon
 
-    These are dropped where geometry is empty/NULL.
+    These are dropped regardless of geometry state.
 
     Small split artifacts from FIDs 7654148, 100120430 are handled separately
-    by drop_small_scrub_split_artifacts (which runs after split_multipart_features).
+    by split_and_drop_scrub_artifacts (which runs after split_multipart_features).
     """
-    return _drop_listed_empty(gdf, td, "nz_scrub_polygons_topo_150k", {5289707, 7891010})
+    return _drop_by_fid(
+        gdf,
+        td,
+        release_id,
+        "nz_scrub_polygons_topo_150k",
+        {5289707, 7891010},
+        "dropping degenerate scrub polygons",
+    )
 
 
 def split_and_drop_scrub_artifacts(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
