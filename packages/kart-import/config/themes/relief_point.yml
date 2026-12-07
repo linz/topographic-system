@@ -16,6 +16,15 @@ _mappings:
     orientation: null
     theme: relief
     metadata: null
+  waterfall: &waterfall
+    t50_fid: null
+    type: waterfall
+    name: $
+    elevation: null
+    height: $
+    orientation: null
+    theme: relief
+    metadata: null
 
 datasets:
   # nz
@@ -114,3 +123,12 @@ datasets:
       metadata: null
     fixups:
       - fn: orientation_degrees
+  - source: kart@data.koordinates.com:linz/nz-antipodes-island-waterfall-points-topo-125k
+    feature_key: auto_pk
+    mapping: *waterfall
+  - source: kart@data.koordinates.com:linz/nz-auckland-island-waterfall-points-topo-150k
+    feature_key: auto_pk
+    mapping: *waterfall
+  - source: kart@data.koordinates.com:linz/nz-campbell-island-motu-ihupuku-waterfall-points-topo-150k
+    feature_key: auto_pk
+    mapping: *waterfall
