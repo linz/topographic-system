@@ -213,8 +213,14 @@ def drop_small_shingle_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release
     gdf = split_multipart_features(gdf, td, release_id, drop_target_fids={float(fid) for fid in target_fids})
 
     # Step 2: Drop the original records
-    return _drop_by_fid(gdf, td, release_id, "nz_shingle_polygons_topo_150k", target_fids,
-                        "dropping degenerate shingle polygons and split artifacts")
+    return _drop_by_fid(
+        gdf,
+        td,
+        release_id,
+        "nz_shingle_polygons_topo_150k",
+        target_fids,
+        "dropping degenerate shingle polygons and split artifacts",
+    )
 
 
 def drop_small_scrub_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
@@ -233,8 +239,14 @@ def drop_small_scrub_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_i
     gdf = split_multipart_features(gdf, td, release_id, drop_target_fids={float(fid) for fid in target_fids})
 
     # Step 2: Drop the original records
-    return _drop_by_fid(gdf, td, release_id, "nz_scrub_polygons_topo_150k", target_fids,
-                        "dropping degenerate scrub polygons and split artifacts")
+    return _drop_by_fid(
+        gdf,
+        td,
+        release_id,
+        "nz_scrub_polygons_topo_150k",
+        target_fids,
+        "dropping degenerate scrub polygons and split artifacts",
+    )
 
 
 def split_and_drop_scrub_artifacts(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
