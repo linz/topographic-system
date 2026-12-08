@@ -23,3 +23,6 @@ datasets:
       - { column: status, set: disused, where: { subtype: disuse } }
       - { column: subtype, replace: { disuse: null } }
       - { column: status, set: null, where: { t50_fid: 2462920, status: heritage } }
+    fixups:
+      - fn: drop_railway_multiline_r38
+        releases: [38]
