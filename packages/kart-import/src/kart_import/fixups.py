@@ -201,44 +201,40 @@ def _drop_by_fid(
 
 
 def drop_small_shingle_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
-    """Drop two very small nz_shingle_polygons_topo_150k features unconditionally. BM-2013
-
-    Both are degenerate sub-1sqm shingle polygons that add no value:
+    """Drop two degenerate shingle polygons and all split artifacts. BM-2013
+    
+    Both are sub-1sqm degenerate polygons:
       8076538: <1sqm, degenerate polygon
       8076539: ~1sqm, degenerate polygon
-
-    These small artifacts are dropped across all releases where they appear.
     """
-    return _drop_by_fid(
-        gdf,
-        td,
-        release_id,
-        "nz_shingle_polygons_topo_150k",
-        {8076538, 8076539},
-        "dropping degenerate shingle polygons",
-    )
+    target_fids = {8076538, 8076539}
+    
+    # Step 1: Split multipart geometries, dropping all artifacts from these FIDs
+    gdf = split_multipart_features(gdf, td, release_id, drop_target_fids={float(fid) for fid in target_fids})
+    
+    # Step 2: Drop the original records
+    return _drop_by_fid(gdf, td, release_id, "nz_shingle_polygons_topo_150k", target_fids,
+                        "dropping degenerate shingle polygons and split artifacts")
 
 
 def drop_small_scrub_polygons(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
-    """Drop two degenerate nz_scrub_polygons_topo_150k features unconditionally. BM-2013
-
-    Two degenerate sub-1sqm scrub polygons that add no value:
+    """Drop two degenerate scrub polygons and all split artifacts. BM-2013
+    
+    Both are sub-1sqm degenerate polygons:
       5289707: <1sqm, small scrub polygon
       7891010: <1sqm, small scrub polygon
-
-    These are dropped regardless of geometry state.
-
-    Small split artifacts from FIDs 7654148, 100120430 are handled separately
-    by split_and_drop_scrub_artifacts (which runs after split_multipart_features).
+    
+    Note: Larger split artifacts from FIDs 7654148, 100120430 are handled separately
+    by split_and_drop_scrub_artifacts.
     """
-    return _drop_by_fid(
-        gdf,
-        td,
-        release_id,
-        "nz_scrub_polygons_topo_150k",
-        {5289707, 7891010},
-        "dropping degenerate scrub polygons",
-    )
+    target_fids = {5289707, 7891010}
+    
+    # Step 1: Split multipart geometries, dropping all artifacts from these FIDs
+    gdf = split_multipart_features(gdf, td, release_id, drop_target_fids={float(fid) for fid in target_fids})
+    
+    # Step 2: Drop the original records
+    return _drop_by_fid(gdf, td, release_id, "nz_scrub_polygons_topo_150k", target_fids,
+                        "dropping degenerate scrub polygons and split artifacts")
 
 
 def split_and_drop_scrub_artifacts(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
