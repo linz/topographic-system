@@ -8,6 +8,14 @@
     "elevation": 0,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [177.38143776352774, -37.9751402510751] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.23557358, -37.99103095],
+        [177.39543532, -37.98348338],
+        [177.43575998, -37.96928186],
+        [177.50493147, -37.92945054]
+      ]
+    }
   }
 ]

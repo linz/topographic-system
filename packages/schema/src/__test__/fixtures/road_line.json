@@ -16,7 +16,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2026-11-01T20:08:41Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3044263,\"source_table\":\"roads\",\"source_updated_at\":\"2026-11-01T20:08:41Z\",\"table_column\":null}]",
-    "geometry": { "type": "Point", "coordinates": [175.79904861616245, -40.31719914446667] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.77157084, -40.30705897],
+        [175.7918616, -40.31455931],
+        [175.81076506, -40.31635892],
+        [175.81787485, -40.33287965]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7d81-962d-0ea2f841fec3",
@@ -35,7 +43,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1813071,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [175.31249366686984, -37.8093420596623] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.30836562, -37.80859795],
+        [175.31016979, -37.80803694],
+        [175.31238264, -37.8081393],
+        [175.31505823, -37.81272695]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7462-b4a8-13285747fbdf",
@@ -54,7 +70,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3049941,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [171.7987490145689, -43.88369019159589] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.80152349, -43.88365631],
+        [171.79938756, -43.88453815],
+        [171.79839632, -43.88412133],
+        [171.79627966, -43.88199819]
+      ]
+    }
   },
   {
     "id": "017f6738-8640-76fe-b4a7-f5e223f43a2f",
@@ -73,7 +97,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.34249826115476, -37.798318299734085] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.35088832, -37.82318739],
+        [175.34481324, -37.80912964],
+        [175.34106981, -37.79039409],
+        [175.33091007, -37.77123341]
+      ]
+    }
   },
   {
     "id": "017f6738-8640-7632-9b1b-471b57c7d655",
@@ -92,7 +124,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.33820966433493, -37.77540215103043] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.3350297, -37.77717198],
+        [175.33866811, -37.77489456],
+        [175.34016557, -37.77444776],
+        [175.34165182, -37.77449075]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7b24-bd32-23f520cc1f6a",
@@ -111,7 +151,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3061525,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [171.88252819578582, -41.976184854942076] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.85154544, -42.10115688],
+        [171.86251183, -42.02839575],
+        [171.89255538, -41.9272461],
+        [171.93699475, -41.85786666]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7775-9d1f-2772b40fef13",
@@ -130,7 +178,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1771150,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [169.86596207935756, -44.824000928136215] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.91503662, -44.77884228],
+        [169.87804408, -44.79499661],
+        [169.8568922, -44.83221852],
+        [169.83863142, -44.89394249]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-79d8-9244-d8c6ff6d286b",
@@ -149,7 +205,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3055956,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [169.94122115531889, -45.508940390317534] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.9431889, -45.42087644],
+        [169.95548723, -45.45725964],
+        [169.94559324, -45.52544349],
+        [169.90003465, -45.59386673]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7b9a-9764-f32855699eb0",
@@ -168,7 +232,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-08-13T22:16:10Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1787809,\"source_table\":\"roads\",\"source_updated_at\":\"2025-08-13T22:16:10Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [171.57501883930718, -43.66635164281943] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.59879461, -43.73333366],
+        [171.57873502, -43.67521219],
+        [171.55996722, -43.63278869],
+        [171.54994833, -43.59945785]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-71b4-87eb-c026a9cd8bf9",
@@ -187,7 +259,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [169.94389661548126, -44.84568813228199] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.97564085, -44.90537651],
+        [169.9645189, -44.86695332],
+        [169.92756985, -44.81773901],
+        [169.92014041, -44.77910927]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7aa7-8b38-93eb1896a266",
@@ -206,7 +286,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [170.24837828151, -44.51062342495304] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.19904686, -44.57087821],
+        [170.21860139, -44.55046646],
+        [170.25782672, -44.51385291],
+        [170.25953572, -44.41571496]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7b54-8ee5-5d4aad8c5da1",
@@ -225,7 +313,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-12-04T01:04:51Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3062800,\"source_table\":\"roads\",\"source_updated_at\":\"2025-12-04T01:04:51Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [168.14477609608463, -45.81651696513002] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.17522875, -45.78285806],
+        [168.14554826, -45.80715276],
+        [168.13071392, -45.83609478],
+        [168.12898907, -45.85853992]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7609-9775-ce0ba22a3a2a",
@@ -244,7 +340,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [176.05584969994086, -38.02319185843399] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.02730861, -38.07605394],
+        [176.04583329, -38.02557336],
+        [176.07287583, -37.99792079],
+        [176.08359628, -37.97221125]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7814-bf2e-98a696771eb2",
@@ -263,7 +367,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3043167,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [170.7690972629382, -45.42632896479056] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.82061339, -45.38951823],
+        [170.77693653, -45.4148308],
+        [170.76007121, -45.43717251],
+        [170.73023763, -45.47268757]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7153-973c-3f78aff51cc9",
@@ -282,7 +394,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [176.6275853500797, -38.480923422137835] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.69190441, -38.45756868],
+        [176.65041963, -38.46618151],
+        [176.59910419, -38.48879956],
+        [176.57255347, -38.52158555]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7128-af5d-d9f2fb8686ef",
@@ -301,7 +421,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3070647,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [177.1332927814723, -38.78556351987318] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.15144741, -38.75642767],
+        [177.13400765, -38.77215447],
+        [177.12494959, -38.79483336],
+        [177.13229635, -38.81810494]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-779a-a0bb-80559d4e0824",
@@ -320,7 +448,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1782173,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]",
-    "geometry": { "type": "Point", "coordinates": [170.8399162134877, -44.79150274257779] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.84451149, -44.77182073],
+        [170.83834877, -44.78350297],
+        [170.83535023, -44.79057908],
+        [170.84349296, -44.81127996]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7762-9ef6-d4e58a9ac2b6",
@@ -339,7 +475,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.25049894920545, -45.84898646263762] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.22693293, -45.86037394],
+        [168.25227075, -45.85973405],
+        [168.25871355, -45.83796032],
+        [168.24797733, -45.81995072]
+      ]
+    }
   },
   {
     "id": "0174b85b-d460-7d22-b827-7cddacf82d93",
@@ -358,7 +502,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.83707030613692, -41.11016785416691] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.84305718, -41.13824277],
+        [175.84072506, -41.11200953],
+        [175.82989025, -41.09837625],
+        [175.83587915, -41.08302409]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7859-83cc-70ebd2f06739",
@@ -377,7 +529,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [176.13149809291153, -39.43498523547912] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.16017136, -39.44832627],
+        [176.13889115, -39.44509408],
+        [176.11915901, -39.43389561],
+        [176.11790749, -39.40850512]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-73e3-a4e3-85994c7cf71e",
@@ -396,7 +556,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1773588,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]",
-    "geometry": { "type": "Point", "coordinates": [169.8789729889684, -46.25320360396113] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.90198915, -46.24628904],
+        [169.89152022, -46.25199354],
+        [169.87216865, -46.254],
+        [169.85508304, -46.26005522]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7e00-9ced-80af21206042",
@@ -415,7 +583,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.9734162899222, -38.31441744277064] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.99339588, -38.32739789],
+        [175.97677068, -38.31783124],
+        [175.96473522, -38.31092389],
+        [175.95631747, -38.29915229]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7f0d-a03e-2b6243a51021",
@@ -434,7 +610,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.44711473627578, -36.2118877258572] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.46443264, -36.21877533],
+        [174.45163824, -36.2168333],
+        [174.44197901, -36.20968014],
+        [174.44210813, -36.19951697]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7924-a925-771088b82dd4",
@@ -453,7 +637,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3034981,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]",
-    "geometry": { "type": "Point", "coordinates": [177.66826366527266, -38.49519548594324] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.66359253, -38.49595559],
+        [177.66696658, -38.49588728],
+        [177.66942648, -38.49500806],
+        [177.67220382, -38.49316139]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7516-bae1-86fed70e6071",
@@ -472,7 +664,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [169.384878998748, -45.959578150331] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.37837882, -45.96675005],
+        [169.38437061, -45.96138378],
+        [169.3873492, -45.95691274],
+        [169.39106425, -45.95172878]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-78b3-b024-0684cce5c669",
@@ -491,7 +691,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1789642,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [173.2911126423689, -41.28700035366522] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [173.29184841, -41.29097782],
+        [173.29147106, -41.28946391],
+        [173.29087928, -41.28689322],
+        [173.29092053, -41.28293678]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7b35-ab99-a965c28a604a",
@@ -510,7 +718,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1788375,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [173.3989934498624, -41.244733595470514] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [173.40008368, -41.23816302],
+        [173.39980401, -41.24329033],
+        [173.39757997, -41.24658841],
+        [173.39641419, -41.25130885]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7c6e-99a5-e3fedb8fbf08",
@@ -529,7 +745,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3024234,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]",
-    "geometry": { "type": "Point", "coordinates": [176.87094193781502, -39.21002050725945] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.88088399, -39.20774567],
+        [176.87268398, -39.20909632],
+        [176.86530938, -39.2128832],
+        [176.86480068, -39.21425365]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-72c4-b8d7-447d5f95645f",
@@ -548,7 +772,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1808149,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]",
-    "geometry": { "type": "Point", "coordinates": [176.54682069717973, -38.63951310091454] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.53927729, -38.63545516],
+        [176.54210131, -38.63851207],
+        [176.54955989, -38.64228017],
+        [176.55410727, -38.63747413]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-76c5-af93-be5ddd40f715",
@@ -567,7 +799,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.14080568254377, -39.03832802020842] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.1431449, -39.03781955],
+        [174.14292467, -39.03779295],
+        [174.14164683, -39.03812494],
+        [174.13846971, -39.03891232]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7578-b104-901e9185b277",
@@ -586,7 +826,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1819300,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]",
-    "geometry": { "type": "Point", "coordinates": [174.00556392137767, -36.16897031012393] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [173.99618733, -36.17165477],
+        [174.00222973, -36.16949039],
+        [174.011666, -36.16818118],
+        [174.01292686, -36.16494895]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7a5c-b981-e9ca20459110",
@@ -605,7 +853,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.3372329955823, -46.377779599280046] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.32711804, -46.37780029],
+        [168.34160321, -46.37777312],
+        [168.34214515, -46.37777317],
+        [168.34734797, -46.37777196]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-73ed-bba1-694ac215ec39",
@@ -624,7 +880,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3040307,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [174.777158086316, -41.295499264658346] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.77205249, -41.293847],
+        [174.77488684, -41.29476898],
+        [174.77801792, -41.29577937],
+        [174.7822675, -41.29713962]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7606-9272-1c6ece5fd83e",
@@ -643,7 +907,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3027687,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [174.80680021899795, -41.23388970158555] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.8055724, -41.23584734],
+        [174.80714529, -41.23377748],
+        [174.80735169, -41.23287903],
+        [174.8080145, -41.2321042]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7390-a594-967a4683f705",
@@ -662,7 +934,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3072148,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]",
-    "geometry": { "type": "Point", "coordinates": [173.18609645640302, -41.41823915392925] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [173.18943863, -41.41521763],
+        [173.18871569, -41.41620263],
+        [173.18455134, -41.41887521],
+        [173.18137919, -41.42036945]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-79cb-b358-34e8c802f598",
@@ -681,7 +961,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [177.9603866976017, -38.5404935815265] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.96178997, -38.54481964],
+        [177.96144609, -38.54198795],
+        [177.95985743, -38.53877886],
+        [177.95813875, -38.53701511]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-722d-8b1e-052b7c67efea",
@@ -700,7 +988,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [178.04001540908453, -38.64391523484368] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [178.03733408, -38.64420106],
+        [178.03934234, -38.64392516],
+        [178.04163797, -38.64384744],
+        [178.04270535, -38.64366792]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-713f-87d6-7f9bf46d44d6",
@@ -719,7 +1015,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-12-04T01:04:51Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1818610,\"source_table\":\"roads\",\"source_updated_at\":\"2025-12-04T01:04:51Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [174.57528942087518, -36.83918717872967] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.57943219, -36.83954449],
+        [174.57569032, -36.83947768],
+        [174.57299597, -36.83919188],
+        [174.57145577, -36.83807669]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7fed-8b2c-8789d607862c",
@@ -738,7 +1042,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1776247,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [168.3322796977543, -46.60212499044484] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.33538795, -46.60247739],
+        [168.33366644, -46.60224944],
+        [168.3325103, -46.60212601],
+        [168.32916851, -46.60179726]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7a62-aab7-8c1d116f1d43",
@@ -757,7 +1069,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.30742164308785, -46.43299074720602] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.30822992, -46.43175521],
+        [168.30693938, -46.43246111],
+        [168.30746826, -46.43297915],
+        [168.30752906, -46.43513587]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7e92-b33a-c9d1039ab6da",
@@ -776,7 +1096,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3031197,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]",
-    "geometry": { "type": "Point", "coordinates": [172.64449064400623, -42.88173686992418] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [172.6421593, -42.87988589],
+        [172.64455061, -42.88178413],
+        [172.64631463, -42.8831944],
+        [172.64682276, -42.88358661]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7b7d-ab9c-a6b655b7ab99",
@@ -795,7 +1123,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.89086920460764, -37.52223271485434] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.8892464, -37.52430752],
+        [175.88995568, -37.5229547],
+        [175.89146138, -37.52131961],
+        [175.89303887, -37.5204195]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7339-9c57-cee86f228b20",
@@ -814,7 +1150,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [177.95504970013863, -38.69124442428561] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.95660142, -38.69242775],
+        [177.95541753, -38.69163168],
+        [177.95505219, -38.69102342],
+        [177.95345981, -38.690093]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7a55-ad33-9648e88d1efd",
@@ -833,7 +1177,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.7042390904861, -36.83327162706535] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.70477593, -36.83219726],
+        [175.70421127, -36.83324156],
+        [175.70396924, -36.83400782],
+        [175.70400362, -36.83443159]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7773-b6b8-dab817830ce9",
@@ -852,7 +1204,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [170.36669184064283, -45.884093675279274] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.36682227, -45.88479287],
+        [170.36634386, -45.88415172],
+        [170.36644453, -45.88395103],
+        [170.36732247, -45.88363803]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7809-baa7-7fa57e2e32a1",
@@ -871,7 +1231,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [176.49683465693764, -39.33737060322397] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.49407531, -39.33309809],
+        [176.49370888, -39.33675332],
+        [176.49939211, -39.33906943],
+        [176.50238809, -39.34068811]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7420-9348-8cced18101b5",
@@ -890,7 +1258,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.7686889547141, -36.85717608098215] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.76978752, -36.85625695],
+        [174.76937041, -36.8563319],
+        [174.76869271, -36.85714241],
+        [174.76768878, -36.85829313]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7281-a431-b9e99e5e1ca2",
@@ -909,7 +1285,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3056477,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]",
-    "geometry": { "type": "Point", "coordinates": [170.4996615688044, -45.88680517673985] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.4993724, -45.88676618],
+        [170.49953751, -45.88684432],
+        [170.49972233, -45.88683666],
+        [170.4999422, -45.88670638]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7862-b68d-3115242bbfbc",
@@ -928,7 +1312,15 @@
     "width_indicator": "w",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.8366530274206, -41.32492595957527] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.83640563, -41.32506491],
+        [174.83654258, -41.32477185],
+        [174.83665204, -41.32479679],
+        [174.83692366, -41.32516255]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7cf3-8ba1-aa5bffb65195",
@@ -947,7 +1339,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3053601,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [175.11117945647646, -38.26107870254622] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.11169599, -38.26150939],
+        [175.11139696, -38.26138171],
+        [175.11110013, -38.26100634],
+        [175.11075356, -38.26053207]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-7e29-8139-ed18fbaf3361",
@@ -966,7 +1366,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [176.87649129116465, -39.51087641518519] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.87675895, -39.51071511],
+        [176.87613118, -39.51083533],
+        [176.87659105, -39.51113097],
+        [176.87675895, -39.51071511]
+      ]
+    }
   },
   {
     "id": "015fc78d-6b98-7afa-b509-71e9e5abd1f9",
@@ -985,7 +1393,13 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.13202952, -35.652616] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.13203842, -35.65270344],
+        [174.13202062, -35.65252856]
+      ]
+    }
   },
   {
     "id": "01518d75-a848-710a-816c-e744472a4431",
@@ -1004,7 +1418,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.75875501742854, -36.91778214633923] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.75350576, -36.91553364],
+        [174.76045539, -36.91792889],
+        [174.75985827, -36.91837255],
+        [174.75350576, -36.91553364]
+      ]
+    }
   },
   {
     "id": "019428a6-2a30-774d-b131-98627429a995",
@@ -1023,7 +1445,15 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3080996,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [175.0538684026957, -41.1589000967985] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.05694319, -41.16121588],
+        [175.05239745, -41.1577372],
+        [175.05165137, -41.15713112],
+        [175.05183432, -41.15615082]
+      ]
+    }
   },
   {
     "id": "0198a581-4810-72cf-9999-ca42abc58eb6",
@@ -1042,6 +1472,14 @@
     "width_indicator": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.3082301164797, -35.345554707412006] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.30714459, -35.34561204],
+        [174.30765821, -35.34556269],
+        [174.30855999, -35.34553311],
+        [174.30935167, -35.34582786]
+      ]
+    }
   }
 ]

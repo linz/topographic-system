@@ -11,7 +11,14 @@
     "visibility": null,
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.6862206087787, -38.17499947960206] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.7072152, -38.17352806],
+        [174.66522786, -38.17647077],
+        [174.66522867, -38.17647243]
+      ]
+    }
   },
   {
     "id": "0151c71f-d578-73eb-8b0d-926f4cb17851",
@@ -25,7 +32,13 @@
     "visibility": null,
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.53057289, -37.13540007] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.53493909, -37.13379116],
+        [175.52620669, -37.13700898]
+      ]
+    }
   },
   {
     "id": "0151c71f-d578-7918-876e-4db7a430ff09",
@@ -39,7 +52,13 @@
     "visibility": "underground",
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.32878216, -46.30829029] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.3287774, -46.30704187],
+        [168.32878692, -46.30953871]
+      ]
+    }
   },
   {
     "id": "0151c71f-d578-767b-91d4-27d967731581",
@@ -53,7 +72,15 @@
     "visibility": null,
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [176.05480495608342, -38.640964909991354] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.06894539, -38.65629279],
+        [176.05926955, -38.64860411],
+        [176.05181407, -38.6362226],
+        [176.04868725, -38.62266926]
+      ]
+    }
   },
   {
     "id": "0151c71f-d578-723a-b783-fd48577444f6",
@@ -67,7 +94,13 @@
     "visibility": "underground",
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [176.18476632, -38.612912075] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.18501453, -38.61300501],
+        [176.18451811, -38.61281914]
+      ]
+    }
   },
   {
     "id": "0151c71f-d578-7255-8f89-9ca8cc20936d",
@@ -81,7 +114,15 @@
     "visibility": "underground",
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.78473891882874, -39.29131637124797] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.76858212, -39.37707527],
+        [175.78161475, -39.31625734],
+        [175.79139551, -39.27184287],
+        [175.77732607, -39.21197615]
+      ]
+    }
   },
   {
     "id": "0151c71f-d578-7936-8e59-f0a06e3df0e7",
@@ -95,7 +136,15 @@
     "visibility": null,
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [169.91761881581388, -45.64151521493162] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.90586258, -45.63901041],
+        [169.91531747, -45.64210954],
+        [169.92325692, -45.64222602],
+        [169.92953879, -45.64142473]
+      ]
+    }
   },
   {
     "id": "0151c71f-d578-7c1c-a095-7e6207771a6a",
@@ -109,7 +158,15 @@
     "visibility": null,
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.98039112460515, -44.87651635496591] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.95565921, -44.87240546],
+        [168.97127847, -44.87454875],
+        [168.99008476, -44.87941712],
+        [169.00544325, -44.87728897]
+      ]
+    }
   },
   {
     "id": "0151c71f-d578-759a-9e3d-8082e5f1601b",
@@ -123,7 +180,14 @@
     "visibility": "underground",
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [170.0138048317718, -45.922960442376244] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.00648628, -45.92067468],
+        [170.01909304, -45.92461197],
+        [170.02112316, -45.92524692]
+      ]
+    }
   },
   {
     "id": "0151c721-6fa0-7978-8e0c-24f70f269291",
@@ -137,7 +201,15 @@
     "visibility": null,
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [170.20466907462102, -44.20075346813855] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.23859812, -44.13434092],
+        [170.21856429, -44.17092633],
+        [170.19003947, -44.22223585],
+        [170.188557, -44.26964881]
+      ]
+    }
   },
   {
     "id": "01580017-6110-7a8f-979f-8aa92b93e2bb",
@@ -151,7 +223,15 @@
     "visibility": null,
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [171.90128941979472, -41.97076914205333] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.95378141, -41.85702466],
+        [171.89631596, -41.93165222],
+        [171.90015379, -42.01232598],
+        [171.84481212, -42.08243917]
+      ]
+    }
   },
   {
     "id": "019679bd-e410-7600-af79-86766e97bf0f",
@@ -165,7 +245,14 @@
     "visibility": null,
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [177.32901342229002, -38.023861764606046] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.32799638, -38.02412144],
+        [177.32938163, -38.0237663],
+        [177.33003154, -38.02360637]
+      ]
+    }
   },
   {
     "id": "0151c73f-7338-790d-93f3-f07a70193df2",
@@ -179,6 +266,14 @@
     "visibility": null,
     "theme": "utility",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [170.55279703099347, -45.500692432700376] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.54844855, -45.52282309],
+        [170.54934402, -45.50650794],
+        [170.55472538, -45.49593069],
+        [170.5534088, -45.47615396]
+      ]
+    }
   }
 ]

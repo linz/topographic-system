@@ -505,7 +505,7 @@
     "tank_type": null,
     "status": null,
     "name": null,
-    "height": 0.0,
+    "height": 0,
     "orientation": null,
     "theme": "structures",
     "metadata": null,

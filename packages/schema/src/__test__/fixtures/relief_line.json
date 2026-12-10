@@ -10,7 +10,15 @@
     "height": null,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [171.0977455432113, -45.00174018166445] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.12766928, -44.96694523],
+        [171.10856287, -44.98885041],
+        [171.08730759, -45.01483332],
+        [171.06905915, -45.03029698]
+      ]
+    }
   },
   {
     "id": "0151c60a-2788-7c7f-8ab4-5a572c2da509",
@@ -23,7 +31,15 @@
     "height": null,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.73197060717166, -46.32411884819698] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.73754338, -46.32293676],
+        [168.7340158, -46.32350749],
+        [168.72959913, -46.32468041],
+        [168.72651917, -46.32576521]
+      ]
+    }
   },
   {
     "id": "0151c621-bab0-7f6f-88b0-27107c9f4549",
@@ -36,7 +52,14 @@
     "height": null,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [170.57266642484632, -45.85746206237333] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.57173795, -45.85831728],
+        [170.57336633, -45.85681884],
+        [170.57358891, -45.85660054]
+      ]
+    }
   },
   {
     "id": "0151c621-bab0-73d1-9008-0e15241f2d6b",
@@ -49,7 +72,15 @@
     "height": null,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [167.77505603750419, -45.49651820861217] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.75638855, -45.52459911],
+        [167.77332809, -45.50179137],
+        [167.78275671, -45.48418524],
+        [167.78694554, -45.46576122]
+      ]
+    }
   },
   {
     "id": "017f672d-5310-79e3-ac5c-9093c12a7be5",
@@ -62,7 +93,13 @@
     "height": null,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.57711752, -37.8124112] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.57675738, -37.81236359],
+        [175.57747766, -37.81245881]
+      ]
+    }
   },
   {
     "id": "0151c621-bab0-767d-bcaa-02d17e89730a",
@@ -75,7 +112,15 @@
     "height": null,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.3719649570619, -45.830971463898756] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.36341003, -45.84841993],
+        [168.37004401, -45.83875238],
+        [168.37631188, -45.81924297],
+        [168.37689839, -45.81218784]
+      ]
+    }
   },
   {
     "id": "0151c726-3260-77d7-834d-155e4f43a980",
@@ -88,7 +133,15 @@
     "height": null,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.84240733261228, -44.11607730795986] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.82874407, -44.1179006],
+        [168.84052721, -44.11590855],
+        [168.84793494, -44.11560129],
+        [168.85578586, -44.11719204]
+      ]
+    }
   },
   {
     "id": "0151c726-3260-76f5-abca-1a9281556c0f",
@@ -101,7 +154,15 @@
     "height": null,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [169.3337206902905, -44.027192547077284] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.32652404, -44.02875923],
+        [169.33182597, -44.02704987],
+        [169.33776044, -44.02656229],
+        [169.34097228, -44.02828293]
+      ]
+    }
   },
   {
     "id": "0151c739-54d0-7441-a0f2-583c90754552",
@@ -114,7 +175,15 @@
     "height": null,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [167.23552992160705, -45.38924117445623] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.23783837, -45.39036878],
+        [167.23734999, -45.38514507],
+        [167.22911212, -45.39143122],
+        [167.23395349, -45.39875867]
+      ]
+    }
   },
   {
     "id": "0151c74c-f828-7988-866c-778c8bebf8a9",
@@ -124,10 +193,18 @@
     "type": "waterfall",
     "subtype": null,
     "name": "Sutherland Falls",
-    "height": 580.0,
+    "height": 580,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [167.73118916052158, -44.79975039857706] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.72968638, -44.80087539],
+        [167.73085172, -44.80027138],
+        [167.73165012, -44.79915821],
+        [167.73263904, -44.79858578]
+      ]
+    }
   },
   {
     "id": "0151c74c-f828-7c73-b317-e2a24a49e702",
@@ -137,10 +214,17 @@
     "type": "waterfall",
     "subtype": null,
     "name": null,
-    "height": 0.0,
+    "height": 0,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.87346611878604, -46.18837271955871] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.87388544, -46.18870522],
+        [168.87360485, -46.18826126],
+        [168.87290812, -46.18831811]
+      ]
+    }
   },
   {
     "id": "0151c74d-2af0-7d3a-bc64-6ef5f89162f8",
@@ -150,10 +234,17 @@
     "type": "waterfall_edge",
     "subtype": null,
     "name": null,
-    "height": 11.0,
+    "height": 11,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.47453398735027, -44.44876008119804] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.47465076, -44.44883681],
+        [168.47453698, -44.44876202],
+        [168.47441719, -44.44868339]
+      ]
+    }
   },
   {
     "id": "0151c74d-2af0-7ade-b9fb-ee565f3984e0",
@@ -163,9 +254,16 @@
     "type": "waterfall_edge",
     "subtype": null,
     "name": "Durwards Falls",
-    "height": 50.0,
+    "height": 50,
     "theme": "relief",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.38563482963698, -44.26893832307321] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.38562273, -44.26888597],
+        [168.38563395, -44.2689351],
+        [168.38564717, -44.26899062]
+      ]
+    }
   }
 ]

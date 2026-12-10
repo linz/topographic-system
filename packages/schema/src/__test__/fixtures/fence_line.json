@@ -7,6 +7,14 @@
     "type": "fence",
     "theme": "structures",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [169.27298772779224, -45.06030602552738] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.22461582, -45.0562841],
+        [169.24200703, -45.06094923],
+        [169.26074121, -45.06324049],
+        [169.32209892, -45.05856484]
+      ]
+    }
   }
 ]
