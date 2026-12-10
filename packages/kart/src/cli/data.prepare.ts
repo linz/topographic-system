@@ -12,10 +12,11 @@ import {
   Url,
   UrlFolder,
 } from '@linzjs/topographic-system-shared';
-import { StacCollectionWriter, StacUpdater, StacDownloader } from '@linzjs/topographic-system-stac';
+import { StacDownloader, StacUpdater } from '@linzjs/topographic-system-stac';
 import { option, optional } from 'cmd-ts';
 import type { StacCollection } from 'stac-ts';
 
+import { createDatasetStac } from './action.to.parquet.ts';
 import { ValidateSchemaCommand } from './action.validate.schema.ts';
 
 export const DataPrepareArgs = {
@@ -117,19 +118,11 @@ export async function prepareData<const T extends readonly URL[]>(opts: PrepareD
 
   const parquetStats = await parquetToStac(tempOutputParquet);
 
-  const sw = new StacCollectionWriter('data', name);
-
-  sw.asset('parquet', tempOutputParquet, {
-    href: `./${name}.parquet`,
-    type: 'application/vnd.apache.parquet',
-    roles: ['data'],
-    ...parquetStats.table,
-  });
+  const sw = createDatasetStac({ dataset: name, source: tempOutputParquet, metadata: parquetStats });
 
   for (const source of sources) {
     sw.collection.links.push({ rel: 'derived_from', href: source.href });
   }
-  sw.collection.extent = parquetStats.extent;
 
   const collections = await sw.write(rootCatalog, q);
 
