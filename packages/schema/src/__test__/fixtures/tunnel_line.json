@@ -1,0 +1,407 @@
+[
+  {
+    "id": "01511da3-0650-72ef-91ec-8e1b6cb5c518",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908347,
+    "type": "cablecar",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.77137515, -41.28478207],
+        [174.77146318, -41.28476718],
+        [174.77259226, -41.28458531]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-7931-a9cb-5b868147521c",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 6166921,
+    "type": "foot_traffic",
+    "subtype": "livestock",
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.41483461, -44.02015711],
+        [171.41492044, -44.02015531],
+        [171.41495847, -44.02015451],
+        [171.41509037, -44.02015174]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-74fd-bd28-95d841546351",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908362,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": null,
+    "status": "derelict",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.5920514, -39.81969745],
+        [174.59448949, -39.82188996]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-796d-84f6-badc692c0534",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908272,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": null,
+    "status": "disused",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.8279826, -46.06899206],
+        [169.82761307, -46.07134737],
+        [169.8275426, -46.07179651],
+        [169.82738792, -46.07278235]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-7797-84cf-584b4da98dec",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908237,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [172.91500422, -41.48841199],
+        [172.90766086, -41.4887933],
+        [172.89887297, -41.489249],
+        [172.89869796, -41.48925807]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-713d-b8ff-b758ef3098fd",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908650,
+    "type": "livestock",
+    "subtype": null,
+    "construction_type": null,
+    "status": "disused",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.77418504, -39.32127049],
+        [174.77532171, -39.3212158]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-7b56-b646-9b57b6fe0a4f",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908390,
+    "type": "livestock",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.4153235, -46.49359557],
+        [168.41548128, -46.49349706],
+        [168.41567574, -46.49337907]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-71e6-b26e-41a686438b64",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908279,
+    "type": "river",
+    "subtype": null,
+    "construction_type": "natural",
+    "status": null,
+    "name": "Oparara Arch",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [172.18778106, -41.1443854],
+        [172.18748699, -41.14656939],
+        [172.18747783, -41.14663595]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-77ea-8bad-8b0aaaaea8e2",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908321,
+    "type": "river",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.72684194, -45.01232553],
+        [169.72968256, -45.01010107]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-78d3-a5a6-88038020dec2",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908375,
+    "type": "river",
+    "subtype": null,
+    "construction_type": "natural",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.93626574, -38.25128811],
+        [174.93395434, -38.25277773]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-7b6a-9225-7ab97ecc9813",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2026-10-29T20:23:11Z",
+    "t50_fid": 4908511,
+    "type": "train",
+    "subtype": null,
+    "construction_type": null,
+    "status": "disused",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.80188837, -39.27402388],
+        [176.80190362, -39.27381435],
+        [176.80188362, -39.27368308],
+        [176.80172931, -39.27330941]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-7148-b2ef-b4a43d04f0bf",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908234,
+    "type": "train",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.82003423, -41.20194557],
+        [174.81783166, -41.21341714],
+        [174.8162243, -41.22178634],
+        [174.81262695, -41.24051002]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-70c0-ba79-93109e3d9e13",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908235,
+    "type": "train",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": "Tikiwhata Tunnel",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.89390838, -38.91948953],
+        [177.8865572, -38.92771047],
+        [177.88007283, -38.93508433],
+        [177.87436141, -38.9415784]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-7584-8f95-8210a4eec30a",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908233,
+    "type": "tram",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.00433786, -41.27756305],
+        [175.01190351, -41.28292333],
+        [175.02295647, -41.29075231],
+        [175.03231972, -41.29682705]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-71ff-8dbf-9b77e945f9d8",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908307,
+    "type": "tram",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": "Wages Tunnel",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.60151032, -36.9472502],
+        [174.59640831, -36.9466834],
+        [174.59614848, -36.94664807]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-7d8f-940a-78572869dbf3",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908393,
+    "type": "vehicle",
+    "subtype": "livestock",
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.5832466, -46.19154715],
+        [168.58328071, -46.19169477],
+        [168.58328167, -46.19169893],
+        [168.58331335, -46.191836]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-7b8b-9717-ab37874e22f2",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908648,
+    "type": "vehicle",
+    "subtype": null,
+    "construction_type": null,
+    "status": "disused",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.80358306, -39.78653543],
+        [175.80382934, -39.78627291],
+        [175.80407676, -39.78591361]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-7970-bac2-466a2d108516",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908244,
+    "type": "vehicle",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": "Homer Tunnel",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.98913701, -44.76489762],
+        [167.97825885, -44.76389692],
+        [167.97413056, -44.76351687],
+        [167.97330035, -44.76344043]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-0650-7cda-8b10-ddc68f39c56e",
+    "created_at": "2015-11-19T02:46:42Z",
+    "updated_at": "2025-01-02T22:19:43Z",
+    "t50_fid": 4908265,
+    "type": "vehicle",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.57426432, -36.96756092],
+        [174.57722651, -36.96494372],
+        [174.58011508, -36.96243454],
+        [174.58289908, -36.95998223]
+      ]
+    }
+  }
+]

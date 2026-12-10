@@ -1,0 +1,774 @@
+[
+  {
+    "id": "01511d90-d9f8-77bb-920e-80490b714177",
+    "created_at": "2015-11-19T02:26:51Z",
+    "updated_at": "2021-02-19T06:11:01Z",
+    "t50_fid": 3999,
+    "type": "boatramp",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.38203029, -45.99017958],
+        [167.38184892, -45.99024583],
+        [167.38156179, -45.99035072]
+      ]
+    }
+  },
+  {
+    "id": "01511d90-d9f8-7c36-9ff9-31ecb0e3c0f0",
+    "created_at": "2015-11-19T02:26:51Z",
+    "updated_at": "2021-02-19T06:11:01Z",
+    "t50_fid": 4129,
+    "type": "boatramp",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": "Te Onepoto Boat Ramp",
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.12072005, -38.79751101],
+        [177.12056518, -38.7977695],
+        [177.12056504, -38.79776975],
+        [177.12047524, -38.79807727]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-04f0-7856-8ee9-ca159d43e5ac",
+    "created_at": "2015-11-19T02:27:02Z",
+    "updated_at": "2026-09-30T23:01:17Z",
+    "t50_fid": 4437,
+    "type": "boom",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.30241669, -45.17739733],
+        [169.30254905, -45.17728299],
+        [169.30560581, -45.17496824],
+        [169.30811862, -45.17290797]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-0cc0-74ee-be56-da3c5913d360",
+    "created_at": "2015-11-19T02:27:04Z",
+    "updated_at": "2024-12-18T02:58:14Z",
+    "t50_fid": 4446,
+    "type": "breakwater",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.59421117, -41.76531265],
+        [171.59390462, -41.76040706],
+        [171.59521673, -41.75344304],
+        [171.59284068, -41.7457152]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2fe8-711b-b88b-1a17ad6ba217",
+    "created_at": "2015-11-19T02:27:13Z",
+    "updated_at": "2021-02-19T06:11:51Z",
+    "t50_fid": 605033,
+    "type": "cableway_industrial",
+    "subtype": "coal",
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.11598256, -37.54150275],
+        [175.13639762, -37.54128927],
+        [175.14555522, -37.54347073],
+        [175.14898006, -37.54456427]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2fe8-703c-8f11-69f59fe4b979",
+    "created_at": "2015-11-19T02:27:13Z",
+    "updated_at": "2021-02-19T06:11:51Z",
+    "t50_fid": 605036,
+    "type": "cableway_industrial",
+    "subtype": "lime",
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.69130142, -45.38430477],
+        [170.68209797, -45.38727218]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2fe8-71b1-8dd5-2a38feeb2a52",
+    "created_at": "2015-11-19T02:27:13Z",
+    "updated_at": "2021-02-19T06:11:51Z",
+    "t50_fid": 605031,
+    "type": "cableway_industrial",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.88906191, -41.6283346],
+        [171.87724839, -41.61061552]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-8da8-702d-a528-62e9a5cbfc48",
+    "created_at": "2015-11-19T02:27:37Z",
+    "updated_at": "2021-02-19T06:11:59Z",
+    "t50_fid": 605065,
+    "type": "cableway_people",
+    "subtype": "locked",
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.2998791, -43.9415133],
+        [169.29810992, -43.94228505]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-8da8-728a-9911-7ce5687e8721",
+    "created_at": "2015-11-19T02:27:37Z",
+    "updated_at": "2021-02-19T06:11:59Z",
+    "t50_fid": 605056,
+    "type": "cableway_people",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.96816928, -39.70708399],
+        [175.96891867, -39.70641649],
+        [175.97323598, -39.70257062]
+      ]
+    }
+  },
+  {
+    "id": "01511d92-7fd8-763e-9bb0-7c24ca25c87f",
+    "created_at": "2015-11-19T02:28:39Z",
+    "updated_at": "2024-12-19T23:09:54Z",
+    "t50_fid": 1349849,
+    "type": "dam",
+    "subtype": null,
+    "species": null,
+    "status": "disused",
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.55708664, -36.93296981],
+        [174.55644017, -36.93318601]
+      ]
+    }
+  },
+  {
+    "id": "01511d92-7fd8-74b0-a244-001630a9a70a",
+    "created_at": "2015-11-19T02:28:39Z",
+    "updated_at": "2024-12-19T23:09:54Z",
+    "t50_fid": 1349668,
+    "type": "dam",
+    "subtype": null,
+    "species": null,
+    "status": "old",
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.04620691, -46.90152699],
+        [168.04631216, -46.90137725],
+        [168.04664745, -46.90136231]
+      ]
+    }
+  },
+  {
+    "id": "01511d92-7fd8-7a66-85e2-90b351143c6c",
+    "created_at": "2015-11-19T02:28:39Z",
+    "updated_at": "2024-12-19T23:09:54Z",
+    "t50_fid": 1349757,
+    "type": "dam",
+    "subtype": null,
+    "species": null,
+    "status": "old",
+    "name": "Korokoro Dam",
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.87448028, -41.19779794],
+        [174.87455786, -41.19753833]
+      ]
+    }
+  },
+  {
+    "id": "01511d92-7fd8-7bfd-b2e9-0eaf20bba1cd",
+    "created_at": "2015-11-19T02:28:39Z",
+    "updated_at": "2024-12-19T23:09:54Z",
+    "t50_fid": 1349691,
+    "type": "dam",
+    "subtype": null,
+    "species": null,
+    "status": "ruins",
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.68722168, -44.82707675],
+        [168.68659723, -44.82706156]
+      ]
+    }
+  },
+  {
+    "id": "01511d92-7fd8-7c2a-ac7e-a5051540d526",
+    "created_at": "2015-11-19T02:28:39Z",
+    "updated_at": "2024-12-19T23:09:54Z",
+    "t50_fid": 1349730,
+    "type": "dam",
+    "subtype": null,
+    "species": null,
+    "status": "ruins",
+    "name": "Pareora Dam",
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.02514796, -44.39665593],
+        [171.02542734, -44.39644421],
+        [171.02577719, -44.39641366]
+      ]
+    }
+  },
+  {
+    "id": "01511d92-7fd8-7a05-b9ce-e9c15dbd84a6",
+    "created_at": "2015-11-19T02:28:39Z",
+    "updated_at": "2024-12-19T23:09:54Z",
+    "t50_fid": 1349624,
+    "type": "dam",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.19910511, -44.56992714],
+        [170.19843363, -44.56588477],
+        [170.19744926, -44.56382122],
+        [170.19469859, -44.56199884]
+      ]
+    }
+  },
+  {
+    "id": "01511d92-7fd8-7bdb-ae76-ea03542b3f28",
+    "created_at": "2015-11-19T02:28:39Z",
+    "updated_at": "2024-12-19T23:09:54Z",
+    "t50_fid": 1349626,
+    "type": "dam",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": "Matahina Dam",
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.8135984, -38.11521376],
+        [176.8141078, -38.11501291],
+        [176.81623209, -38.11454143],
+        [176.81927784, -38.11419245]
+      ]
+    }
+  },
+  {
+    "id": "0151c628-13b0-7a8c-8cb9-a1d56683a5ce",
+    "created_at": "2015-12-21T20:08:14Z",
+    "updated_at": "2026-09-30T23:06:41Z",
+    "t50_fid": 2333200,
+    "type": "flume",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.06822215, -42.77001859],
+        [171.07095487, -42.77015205]
+      ]
+    }
+  },
+  {
+    "id": "014f4de7-20c8-7e8f-96c1-5e6978e1a7cd",
+    "created_at": "2015-08-21T01:37:17Z",
+    "updated_at": "2021-02-19T06:17:39Z",
+    "t50_fid": 2424329,
+    "type": "ladder",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [173.40460881, -41.42744612],
+        [173.40369842, -41.42687207]
+      ]
+    }
+  },
+  {
+    "id": "014f4de8-3238-7ba5-b8a1-8d1d66ff175d",
+    "created_at": "2015-08-21T01:38:27Z",
+    "updated_at": "2021-02-19T06:18:15Z",
+    "t50_fid": 5447264,
+    "type": "marine_farm",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [173.79911368, -41.24076034],
+        [173.80056256, -41.24156724]
+      ]
+    }
+  },
+  {
+    "id": "014f4de8-3238-7abf-9425-83f250a7eff5",
+    "created_at": "2015-08-21T01:38:27Z",
+    "updated_at": "2021-02-19T06:18:15Z",
+    "t50_fid": 6068715,
+    "type": "marine_farm",
+    "subtype": null,
+    "species": "salmon",
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.23695442, -44.1020472],
+        [170.23625575, -44.10308191]
+      ]
+    }
+  },
+  {
+    "id": "014f4ded-3378-7fcc-b704-260a825f7055",
+    "created_at": "2015-08-21T01:43:55Z",
+    "updated_at": "2023-12-18T21:15:48Z",
+    "t50_fid": 3493691,
+    "type": "ski_lift",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.73085527, -44.91683593],
+        [168.73136449, -44.92819647]
+      ]
+    }
+  },
+  {
+    "id": "014f4df5-1ae8-7d88-a9de-37fe166c5d2a",
+    "created_at": "2015-08-21T01:52:33Z",
+    "updated_at": "2021-02-19T06:29:07Z",
+    "t50_fid": 3493723,
+    "type": "ski_tow",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.80650718, -43.85156374],
+        [170.79896708, -43.84623064]
+      ]
+    }
+  },
+  {
+    "id": "0151c739-cde8-76f3-8530-6a97e0e875d5",
+    "created_at": "2015-12-22T01:07:13Z",
+    "updated_at": "2021-02-19T06:29:16Z",
+    "t50_fid": 3499674,
+    "type": "slipway",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.27568729, -45.52461366],
+        [167.27571261, -45.52457452],
+        [167.27596802, -45.52417953]
+      ]
+    }
+  },
+  {
+    "id": "014f4df5-6520-7f31-9168-6c1f0b376690",
+    "created_at": "2015-08-21T01:52:52Z",
+    "updated_at": "2021-02-19T06:30:03Z",
+    "t50_fid": 3503822,
+    "type": "spillway_edge",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.45977705, -43.23028285],
+        [171.45759802, -43.2214712],
+        [171.45793825, -43.21814599],
+        [171.46168199, -43.217104]
+      ]
+    }
+  },
+  {
+    "id": "014f4df7-2a40-79f8-91ad-d97a25edc0dd",
+    "created_at": "2015-08-21T01:54:48Z",
+    "updated_at": "2021-02-19T06:32:58Z",
+    "t50_fid": 4908747,
+    "type": "walkwire",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.18171942, -46.25418581],
+        [167.18213442, -46.25416517],
+        [167.18290087, -46.25412704]
+      ]
+    }
+  },
+  {
+    "id": "0151c74c-9e50-74ab-a431-76cf522166ea",
+    "created_at": "2015-12-22T01:27:46Z",
+    "updated_at": "2025-01-02T22:32:52Z",
+    "t50_fid": 4908807,
+    "type": "water_race",
+    "subtype": null,
+    "species": null,
+    "status": "disused",
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.04239387, -44.92818881],
+        [169.99766965, -44.8986702],
+        [169.94344656, -44.91640215],
+        [169.91918363, -44.90883026]
+      ]
+    }
+  },
+  {
+    "id": "0151c74c-9e50-7911-801b-0502cbbf79d1",
+    "created_at": "2015-12-22T01:27:46Z",
+    "updated_at": "2025-01-02T22:32:52Z",
+    "t50_fid": 4908806,
+    "type": "water_race",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.84727115, -45.00024502],
+        [169.86947345, -44.98199619],
+        [169.89405644, -44.95504138],
+        [169.90610122, -44.93981501]
+      ]
+    }
+  },
+  {
+    "id": "0151c74c-9e50-70c6-85ec-95aace4f18bb",
+    "created_at": "2015-12-22T01:27:46Z",
+    "updated_at": "2025-01-02T22:32:52Z",
+    "t50_fid": 4908824,
+    "type": "water_race",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": "Mount Ida Water Race",
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.99117099, -44.89506522],
+        [169.96678093, -44.93611553],
+        [169.99244885, -44.95008469],
+        [170.02954285, -44.97412527]
+      ]
+    }
+  },
+  {
+    "id": "0151c74d-f9f8-731f-a061-587bb0e141db",
+    "created_at": "2015-12-22T01:29:15Z",
+    "updated_at": "2021-02-19T06:34:05Z",
+    "t50_fid": 4913088,
+    "type": "weir",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.91741273, -46.02387605],
+        [168.91756364, -46.02484053]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-73b0-70e5-8f51-d0c6d53251b5",
+    "created_at": "2015-11-19T02:47:10Z",
+    "updated_at": "2025-01-02T22:55:51Z",
+    "t50_fid": 4914511,
+    "type": "wharf",
+    "subtype": "jetty",
+    "species": null,
+    "status": "derelict",
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.89672836, -36.79400381],
+        [174.89645247, -36.79372881]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-73b0-7e30-9175-8a7386608f13",
+    "created_at": "2015-11-19T02:47:10Z",
+    "updated_at": "2025-01-02T22:55:51Z",
+    "t50_fid": 4913258,
+    "type": "wharf",
+    "subtype": "jetty",
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.13368342, -44.69203239],
+        [169.13350641, -44.69138979],
+        [169.13308479, -44.69089538],
+        [169.13272998, -44.69075636]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-73b0-7561-b8c9-0df104b00346",
+    "created_at": "2015-11-19T02:47:10Z",
+    "updated_at": "2025-01-02T22:55:51Z",
+    "t50_fid": 4914174,
+    "type": "wharf",
+    "subtype": "jetty",
+    "species": null,
+    "status": null,
+    "name": "Seatoun Wharf",
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.82973431, -41.31925156],
+        [174.83031622, -41.31879109],
+        [174.83027831, -41.31863194]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-73b0-7be6-83fa-41f92c327d4a",
+    "created_at": "2015-11-19T02:47:10Z",
+    "updated_at": "2025-01-02T22:55:51Z",
+    "t50_fid": 4913375,
+    "type": "wharf",
+    "subtype": null,
+    "species": null,
+    "status": "derelict",
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.00031566, -46.78077625],
+        [167.99998042, -46.78069549]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-73b0-7225-afd6-3cbc2cfee07f",
+    "created_at": "2015-11-19T02:47:10Z",
+    "updated_at": "2025-01-02T22:55:51Z",
+    "t50_fid": 4913368,
+    "type": "wharf",
+    "subtype": null,
+    "species": null,
+    "status": "disused",
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.02810032, -46.89601564],
+        [168.0287805, -46.89589163]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-73b0-7219-9f40-44a0a17b6253",
+    "created_at": "2015-11-19T02:47:10Z",
+    "updated_at": "2025-01-02T22:55:51Z",
+    "t50_fid": 4913237,
+    "type": "wharf",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": "Seaview Wharf",
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.89870173, -41.25776023],
+        [174.90240668, -41.25313118]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-73b0-72fe-b92d-a699d7c2f79f",
+    "created_at": "2015-11-19T02:47:10Z",
+    "updated_at": "2025-01-02T22:55:51Z",
+    "t50_fid": 4913238,
+    "type": "wharf",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.34688979, -35.80278841],
+        [174.34556256, -35.80326545],
+        [174.33541825, -35.80687688]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-8b20-75fe-ae50-6a5e090ffec3",
+    "created_at": "2015-11-19T02:47:16Z",
+    "updated_at": "2025-01-02T22:59:48Z",
+    "t50_fid": 4914801,
+    "type": "wharf_edge",
+    "subtype": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.18110691, -37.65971902],
+        [176.18209887, -37.65353791],
+        [176.18277375, -37.6501267],
+        [176.18123807, -37.64139248]
+      ]
+    }
+  }
+]

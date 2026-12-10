@@ -1,0 +1,269 @@
+[
+  {
+    "id": "0151c75d-0d58-72db-a309-c506a2f325bd",
+    "created_at": "2015-12-22T01:45:43Z",
+    "updated_at": "2024-12-19T21:06:41Z",
+    "t50_fid": 606146,
+    "type": "cliff_edge",
+    "subtype": null,
+    "name": null,
+    "height": null,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.12766928, -44.96694523],
+        [171.10856287, -44.98885041],
+        [171.08730759, -45.01483332],
+        [171.06905915, -45.03029698]
+      ]
+    }
+  },
+  {
+    "id": "0151c60a-2788-7c7f-8ab4-5a572c2da509",
+    "created_at": "2015-12-21T19:35:33Z",
+    "updated_at": "2021-02-19T06:13:05Z",
+    "t50_fid": 1348932,
+    "type": "cutting_edge",
+    "subtype": null,
+    "name": null,
+    "height": null,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.73754338, -46.32293676],
+        [168.7340158, -46.32350749],
+        [168.72959913, -46.32468041],
+        [168.72651917, -46.32576521]
+      ]
+    }
+  },
+  {
+    "id": "0151c621-bab0-7f6f-88b0-27107c9f4549",
+    "created_at": "2015-12-21T20:01:18Z",
+    "updated_at": "2024-12-20T00:13:42Z",
+    "t50_fid": 1397126,
+    "type": "embankment",
+    "subtype": "causeway",
+    "name": null,
+    "height": null,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.57173795, -45.85831728],
+        [170.57336633, -45.85681884],
+        [170.57358891, -45.85660054]
+      ]
+    }
+  },
+  {
+    "id": "0151c621-bab0-73d1-9008-0e15241f2d6b",
+    "created_at": "2015-12-21T20:01:18Z",
+    "updated_at": "2024-12-20T00:13:42Z",
+    "t50_fid": 1396260,
+    "type": "embankment",
+    "subtype": "stopbank",
+    "name": null,
+    "height": null,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.75638855, -45.52459911],
+        [167.77332809, -45.50179137],
+        [167.78275671, -45.48418524],
+        [167.78694554, -45.46576122]
+      ]
+    }
+  },
+  {
+    "id": "017f672d-5310-79e3-ac5c-9093c12a7be5",
+    "created_at": "2022-03-08T01:38:18Z",
+    "updated_at": "2024-12-20T00:13:42Z",
+    "t50_fid": 8111395,
+    "type": "embankment",
+    "subtype": "stopbank",
+    "name": "Tamehanas Dam",
+    "height": null,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.57675738, -37.81236359],
+        [175.57747766, -37.81245881]
+      ]
+    }
+  },
+  {
+    "id": "0151c621-bab0-767d-bcaa-02d17e89730a",
+    "created_at": "2015-12-21T20:01:18Z",
+    "updated_at": "2024-12-20T00:13:42Z",
+    "t50_fid": 1396270,
+    "type": "embankment",
+    "subtype": null,
+    "name": null,
+    "height": null,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.36341003, -45.84841993],
+        [168.37004401, -45.83875238],
+        [168.37631188, -45.81924297],
+        [168.37689839, -45.81218784]
+      ]
+    }
+  },
+  {
+    "id": "0151c726-3260-77d7-834d-155e4f43a980",
+    "created_at": "2015-12-22T00:45:48Z",
+    "updated_at": "2021-02-19T06:21:35Z",
+    "t50_fid": 2463315,
+    "type": "rapid",
+    "subtype": null,
+    "name": null,
+    "height": null,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.82874407, -44.1179006],
+        [168.84052721, -44.11590855],
+        [168.84793494, -44.11560129],
+        [168.85578586, -44.11719204]
+      ]
+    }
+  },
+  {
+    "id": "0151c726-3260-76f5-abca-1a9281556c0f",
+    "created_at": "2015-12-22T00:45:48Z",
+    "updated_at": "2021-02-19T06:21:35Z",
+    "t50_fid": 2463317,
+    "type": "rapid",
+    "subtype": null,
+    "name": "Churn Rapids",
+    "height": null,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.32652404, -44.02875923],
+        [169.33182597, -44.02704987],
+        [169.33776044, -44.02656229],
+        [169.34097228, -44.02828293]
+      ]
+    }
+  },
+  {
+    "id": "0151c739-54d0-7441-a0f2-583c90754552",
+    "created_at": "2015-12-22T01:06:42Z",
+    "updated_at": "2021-02-19T06:29:48Z",
+    "t50_fid": 3493770,
+    "type": "slip_edge",
+    "subtype": null,
+    "name": null,
+    "height": null,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.23783837, -45.39036878],
+        [167.23734999, -45.38514507],
+        [167.22911212, -45.39143122],
+        [167.23395349, -45.39875867]
+      ]
+    }
+  },
+  {
+    "id": "0151c74c-f828-7988-866c-778c8bebf8a9",
+    "created_at": "2015-12-22T01:28:09Z",
+    "updated_at": "2021-02-19T06:34:04Z",
+    "t50_fid": 4913036,
+    "type": "waterfall",
+    "subtype": null,
+    "name": "Sutherland Falls",
+    "height": 580,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.72968638, -44.80087539],
+        [167.73085172, -44.80027138],
+        [167.73165012, -44.79915821],
+        [167.73263904, -44.79858578]
+      ]
+    }
+  },
+  {
+    "id": "0151c74c-f828-7c73-b317-e2a24a49e702",
+    "created_at": "2015-12-22T01:28:09Z",
+    "updated_at": "2021-02-19T06:34:04Z",
+    "t50_fid": 4913039,
+    "type": "waterfall",
+    "subtype": null,
+    "name": null,
+    "height": 0,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.87388544, -46.18870522],
+        [168.87360485, -46.18826126],
+        [168.87290812, -46.18831811]
+      ]
+    }
+  },
+  {
+    "id": "0151c74d-2af0-7d3a-bc64-6ef5f89162f8",
+    "created_at": "2015-12-22T01:28:22Z",
+    "updated_at": "2021-02-19T06:34:04Z",
+    "t50_fid": 4913041,
+    "type": "waterfall_edge",
+    "subtype": null,
+    "name": null,
+    "height": 11,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.47465076, -44.44883681],
+        [168.47453698, -44.44876202],
+        [168.47441719, -44.44868339]
+      ]
+    }
+  },
+  {
+    "id": "0151c74d-2af0-7ade-b9fb-ee565f3984e0",
+    "created_at": "2015-12-22T01:28:22Z",
+    "updated_at": "2021-02-19T06:34:04Z",
+    "t50_fid": 4913042,
+    "type": "waterfall_edge",
+    "subtype": null,
+    "name": "Durwards Falls",
+    "height": 50,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.38562273, -44.26888597],
+        [168.38563395, -44.2689351],
+        [168.38564717, -44.26899062]
+      ]
+    }
+  }
+]

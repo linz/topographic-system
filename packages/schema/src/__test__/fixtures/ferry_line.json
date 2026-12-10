@@ -1,0 +1,22 @@
+[
+  {
+    "id": "0151c626-8158-780c-b21c-d0161cb16315",
+    "created_at": "2015-12-21T20:06:31Z",
+    "updated_at": "2021-02-19T06:15:14Z",
+    "t50_fid": 2333063,
+    "type": "ferry_crossing",
+    "subtype": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.09327807, -35.28046023],
+        [174.10002473, -35.27728297],
+        [174.11149314, -35.26745577],
+        [174.11993213, -35.26222599]
+      ]
+    }
+  }
+]

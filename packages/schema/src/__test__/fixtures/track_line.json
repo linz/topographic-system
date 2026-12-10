@@ -1,0 +1,275 @@
+[
+  {
+    "id": "01511da3-9ac0-7765-8a4d-c482096d3be3",
+    "created_at": "2015-11-19T02:47:20Z",
+    "updated_at": "2025-01-02T22:05:14Z",
+    "t50_fid": 3516071,
+    "type": "cycle_only",
+    "name": "Te Ranga MTB Track",
+    "status": null,
+    "subtype": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.38640203, -38.33426413],
+        [176.38745857, -38.32968657],
+        [176.38994657, -38.32324089],
+        [176.38720079, -38.31932415]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-9ac0-7900-b677-ad22fb0b11d0",
+    "created_at": "2015-11-19T02:47:20Z",
+    "updated_at": "2025-01-02T22:05:14Z",
+    "t50_fid": 6065397,
+    "type": "cycle_only",
+    "name": null,
+    "status": null,
+    "subtype": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [173.93393871, -41.55671023],
+        [173.9345183, -41.55710188],
+        [173.9360619, -41.5564513],
+        [173.93728249, -41.55570121]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-9ac0-7dab-955b-136a2aff6766",
+    "created_at": "2015-11-19T02:47:20Z",
+    "updated_at": "2025-12-04T09:53:56Z",
+    "t50_fid": 6133623,
+    "type": "foot",
+    "name": null,
+    "status": null,
+    "subtype": "connector",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.52760832, -35.72782006],
+        [174.53334431, -35.7307721],
+        [174.54070623, -35.73562138],
+        [174.53823438, -35.74363353]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-9ac0-70a2-bf96-0b5fa2c4e661",
+    "created_at": "2015-11-19T02:47:20Z",
+    "updated_at": "2025-01-02T22:05:14Z",
+    "t50_fid": 3515947,
+    "type": "foot",
+    "name": "Opureke Track",
+    "status": "closed",
+    "subtype": "route",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.53195574, -38.91587006],
+        [176.55716985, -38.91180148],
+        [176.57131012, -38.91758927],
+        [176.57947476, -38.91842433]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-9ac0-74db-8c87-f6e82a470748",
+    "created_at": "2015-11-19T02:47:20Z",
+    "updated_at": "2025-01-02T22:05:14Z",
+    "t50_fid": 3511737,
+    "type": "foot",
+    "name": "Wye Creek Route",
+    "status": null,
+    "subtype": "route",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.79649193, -45.13025517],
+        [168.807092, -45.108098],
+        [168.82142, -45.085568],
+        [168.81488726, -45.06187876]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-9ac0-7198-8fe8-9575ceffb069",
+    "created_at": "2015-11-19T02:47:20Z",
+    "updated_at": "2025-12-04T09:53:56Z",
+    "t50_fid": 3511814,
+    "type": "foot",
+    "name": null,
+    "status": null,
+    "subtype": "route",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [172.98316579, -41.69486606],
+        [172.97406069, -41.67105633],
+        [172.99392463, -41.65416973],
+        [173.00731184, -41.59698487]
+      ]
+    }
+  },
+  {
+    "id": "0175d424-6f58-7201-8b1e-7db82207d27f",
+    "created_at": "2020-11-17T02:59:19Z",
+    "updated_at": "2025-01-02T22:05:14Z",
+    "t50_fid": 3512590,
+    "type": "foot",
+    "name": null,
+    "status": "closed",
+    "subtype": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.91716626, -38.55701489],
+        [176.91033889, -38.54332546],
+        [176.91153361, -38.52751661],
+        [176.92457103, -38.51263579]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-9ac0-7cc9-9fd7-5d731b624ab9",
+    "created_at": "2015-11-19T02:47:20Z",
+    "updated_at": "2025-01-02T22:05:14Z",
+    "t50_fid": 3512797,
+    "type": "foot",
+    "name": "Parau Track",
+    "status": "closed",
+    "subtype": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.60566142, -36.97255102],
+        [174.59038467, -36.97692714],
+        [174.57888183, -36.98205059],
+        [174.5670364, -36.99364797]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-9ac0-7e15-bea4-a2b6a877184a",
+    "created_at": "2015-11-19T02:47:20Z",
+    "updated_at": "2025-01-02T22:05:14Z",
+    "t50_fid": 3511708,
+    "type": "foot",
+    "name": "Milford Track",
+    "status": null,
+    "subtype": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.91101232, -44.90524391],
+        [167.79322574, -44.82893155],
+        [167.78233819, -44.79038195],
+        [167.90224167, -44.68377934]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-9ac0-7498-94ed-1857d42dcccd",
+    "created_at": "2015-11-19T02:47:20Z",
+    "updated_at": "2025-01-02T22:05:14Z",
+    "t50_fid": 3511748,
+    "type": "foot",
+    "name": null,
+    "status": null,
+    "subtype": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.52123179, -45.20741126],
+        [167.55313831, -45.20059787],
+        [167.60960882, -45.19215763],
+        [167.65165398, -45.19537426]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-9ac0-7640-b4d2-68fd5da97abe",
+    "created_at": "2015-11-19T02:47:20Z",
+    "updated_at": "2025-01-02T22:05:14Z",
+    "t50_fid": 3535074,
+    "type": "vehicle",
+    "name": null,
+    "status": "closed",
+    "subtype": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.29681264, -45.84587564],
+        [170.28880499, -45.84759393],
+        [170.28820692, -45.84474899],
+        [170.28385088, -45.83909909]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-9ac0-7587-b429-7978f169ef3e",
+    "created_at": "2015-11-19T02:47:20Z",
+    "updated_at": "2025-12-04T09:53:56Z",
+    "t50_fid": 3511707,
+    "type": "vehicle",
+    "name": null,
+    "status": null,
+    "subtype": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.17390902, -45.26754605],
+        [168.17767987, -45.21766021],
+        [168.16516692, -45.18581137],
+        [168.17962474, -45.13981806]
+      ]
+    }
+  },
+  {
+    "id": "01511da3-9ac0-76be-8b34-78dcf99251dd",
+    "created_at": "2015-11-19T02:47:20Z",
+    "updated_at": "2025-01-02T22:05:14Z",
+    "t50_fid": 3511710,
+    "type": "vehicle",
+    "name": "Godley River Route",
+    "status": null,
+    "subtype": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.56923202, -43.71702896],
+        [170.51016237, -43.65868031],
+        [170.50589681, -43.6081225],
+        [170.50236521, -43.53934628]
+      ]
+    }
+  }
+]

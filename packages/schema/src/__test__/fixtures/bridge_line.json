@@ -1,0 +1,621 @@
+[
+  {
+    "id": "01511d91-2c00-771c-af4d-ae85c56846b8",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 11348,
+    "type": "cablecar",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.76980816, -41.28503537],
+        [174.76934062, -41.28511094],
+        [174.76918048, -41.28513683]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7afb-9aa5-1d6d953272c5",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 4642,
+    "type": "farm",
+    "subtype": null,
+    "construction_type": null,
+    "status": "derelict",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.73942164, -46.47977297],
+        [168.74039784, -46.4797725]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7888-891c-59a10fc23e3a",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 10644,
+    "type": "farm",
+    "subtype": null,
+    "construction_type": "suspension",
+    "status": "derelict",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [173.0332142, -42.87279503],
+        [173.03335674, -42.87312194]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7ebb-8a3c-a29aad239c61",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 4619,
+    "type": "farm",
+    "subtype": null,
+    "construction_type": null,
+    "status": "disused",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.56559456, -37.19005634],
+        [175.56044003, -37.19091449]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7eb8-8c02-550955755e96",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 14134,
+    "type": "farm",
+    "subtype": null,
+    "construction_type": null,
+    "status": "historic",
+    "name": "Ngatiawa Timber Bridge",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.09495416, -40.89740914],
+        [175.0950016, -40.89752153]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-78e3-85f0-caccf1d01421",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 5178,
+    "type": "farm",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.82283673, -46.36139419],
+        [167.82257868, -46.36134773]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7493-b0d4-884a8d45d9e9",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 7187,
+    "type": "farm",
+    "subtype": null,
+    "construction_type": "suspension",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.96377526, -44.67789563],
+        [167.96309196, -44.67730174],
+        [167.9630816, -44.67729273]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-73b7-826a-0b7fdc3d01e1",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 16148,
+    "type": "farm",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": "Bridge To Nowhere",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.97254331, -39.27093216],
+        [174.97226111, -39.27117085]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7782-8809-6eee07cc0321",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 10016,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": null,
+    "status": "derelict",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.89017506, -43.19340852],
+        [171.89028254, -43.19291606]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7bc7-b52b-40467e6333de",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 5994,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": "suspension",
+    "status": "historic",
+    "name": "Clifden Suspension Bridge",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.71511367, -46.02941174],
+        [167.71512437, -46.02998229],
+        [167.71511475, -46.03041122]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7169-91ca-f094697643fe",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 7162,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": "swing",
+    "status": "historic",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.63997363, -44.96417721],
+        [168.63986654, -44.96431988],
+        [168.63974091, -44.96446747]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7268-8cb0-07b9ecd1db04",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 7188,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": "suspension",
+    "status": "historic",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.96778936, -44.70483141],
+        [167.96733396, -44.70461552]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-758a-b9f8-8a25d0fb5b4b",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 7894,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": null,
+    "status": "historic",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.25035647, -45.30502772],
+        [170.25078852, -45.30479452]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-70e0-a5c3-5df49b1e7220",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 18346,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": null,
+    "status": "historic",
+    "name": "Tauranga Bridge",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.29965899, -38.20455188],
+        [177.29996341, -38.20442024],
+        [177.30022023, -38.20431433]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7baa-aa7a-3b12b993181f",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 4540,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.78628914, -36.93503611],
+        [174.78630716, -36.93181051],
+        [174.78627521, -36.93152636],
+        [174.78609462, -36.93138172]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7c94-998e-6eef00101c6d",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 5106,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": "Whangae Bridge",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.10652235, -35.32598395],
+        [174.10652743, -35.32585534],
+        [174.10655945, -35.32552041]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7b93-8e3e-71010795f063",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 5111,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": "suspension",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.13002589, -46.24940925],
+        [167.13041294, -46.24938801],
+        [167.1308704, -46.24936486],
+        [167.13111646, -46.24934919]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-749e-94e5-732c1d43aac8",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 5988,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": "swing",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.77479639, -46.08426733],
+        [167.77462718, -46.08381742]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7a43-be50-df2424d78e03",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 6682,
+    "type": "foot_traffic",
+    "subtype": null,
+    "construction_type": "swing",
+    "status": null,
+    "name": "Kiwi Burn",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.12563928, -45.34986892],
+        [168.12529804, -45.34951944]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7cd0-80c0-82abd00d3e39",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 4526,
+    "type": "train",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.10185687, -44.92487639],
+        [171.09967292, -44.93295661]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-715b-b44a-00097ac13d8b",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 4610,
+    "type": "train",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": "South Rangitikei Viaduct",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.80745315, -39.79837533],
+        [175.81005053, -39.79634415]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7dd9-9310-6edced7f9113",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 7714,
+    "type": "vehicle",
+    "subtype": "train",
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.13846189, -45.60268135],
+        [170.1383674, -45.60258625],
+        [170.13823503, -45.60245301]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-753e-b5a0-ea960d461aa4",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 11586,
+    "type": "vehicle",
+    "subtype": null,
+    "construction_type": null,
+    "status": "derelict",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.12319576, -41.00786953],
+        [175.12288983, -41.00779953]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7c3c-adf6-0e766e884729",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 19515,
+    "type": "vehicle",
+    "subtype": null,
+    "construction_type": null,
+    "status": "disused",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.66923613, -37.21767975],
+        [175.66940733, -37.21758061]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7922-a9e7-3b665ae726f4",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2025-08-13T10:25:52Z",
+    "t50_fid": 8837,
+    "type": "vehicle",
+    "subtype": null,
+    "construction_type": null,
+    "status": "historic",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.6570379, -43.51765614],
+        [171.65768733, -43.5175961],
+        [171.65773211, -43.51759154]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7ace-90d8-ffdf2ee4bcd1",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 4525,
+    "type": "vehicle",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.10089274, -44.92470449],
+        [171.10039358, -44.92685342],
+        [171.0995096, -44.93064236],
+        [171.09900311, -44.93286161]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7d99-a502-691de578103f",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 4528,
+    "type": "vehicle",
+    "subtype": null,
+    "construction_type": null,
+    "status": null,
+    "name": "Otira Viaduct",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.55522962, -42.88798824],
+        [171.55532162, -42.88704381],
+        [171.55585295, -42.88524888],
+        [171.55603802, -42.88404462]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7db0-99dc-de61d092941e",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 5001,
+    "type": "vehicle",
+    "subtype": null,
+    "construction_type": "suspension",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.32415814, -39.74684749],
+        [175.32369676, -39.7468456]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-76a4-b11f-8ddfc2967b33",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2025-08-13T10:25:52Z",
+    "t50_fid": 5101,
+    "type": "vehicle",
+    "subtype": null,
+    "construction_type": "swing",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.33375889, -35.73508626],
+        [174.3345723, -35.73503157],
+        [174.33642798, -35.73489235],
+        [174.33673698, -35.7348686]
+      ]
+    }
+  },
+  {
+    "id": "01511d91-2c00-7d93-9cf3-4a293616b690",
+    "created_at": "2015-11-19T02:27:12Z",
+    "updated_at": "2024-12-19T20:00:08Z",
+    "t50_fid": 15372,
+    "type": "vehicle",
+    "subtype": null,
+    "construction_type": "trestle",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.08064523, -39.96023594],
+        [175.0806453, -39.9601872],
+        [175.08064534, -39.96016459]
+      ]
+    }
+  }
+]

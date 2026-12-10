@@ -1,0 +1,122 @@
+[
+  {
+    "id": "0198ac62-6ba0-7d54-92ab-a48dd8e23bfe",
+    "created_at": "2025-08-15T06:19:48Z",
+    "updated_at": "2025-08-15T06:19:48Z",
+    "t50_fid": 713861,
+    "type": "index",
+    "subtype": "depression",
+    "elevation": 0,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.84427607, -39.43656091],
+        [176.86237322, -39.48182461],
+        [176.8558069, -39.45970047],
+        [176.84427607, -39.43656091]
+      ]
+    }
+  },
+  {
+    "id": "0198ac62-6ba0-7f49-809e-13a61122e778",
+    "created_at": "2025-08-15T06:19:48Z",
+    "updated_at": "2025-08-15T06:19:48Z",
+    "t50_fid": 660179,
+    "type": "index",
+    "subtype": null,
+    "elevation": 2000,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.07131129, -43.78020779],
+        [170.02136179, -43.9591646],
+        [170.01492661, -43.91635464],
+        [170.07131129, -43.78020779]
+      ]
+    }
+  },
+  {
+    "id": "0198ac62-6ba0-7e65-ba41-3ee211a75722",
+    "created_at": "2025-08-15T06:19:48Z",
+    "updated_at": "2025-08-15T06:19:48Z",
+    "t50_fid": 704336,
+    "type": "intermediate",
+    "subtype": "depression",
+    "elevation": 520,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.06341385, -44.20580002],
+        [170.09271526, -44.20598135],
+        [170.10500705, -44.19878424],
+        [170.06341385, -44.20580002]
+      ]
+    }
+  },
+  {
+    "id": "0198ac62-6ba0-7c0a-9d97-8f2979827ef5",
+    "created_at": "2025-08-15T06:19:48Z",
+    "updated_at": "2025-08-15T06:19:48Z",
+    "t50_fid": 660017,
+    "type": "intermediate",
+    "subtype": null,
+    "elevation": 160,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.48952264, -43.1892412],
+        [170.45779616, -43.34261606],
+        [170.28675952, -43.29102331],
+        [170.18501591, -43.38827188]
+      ]
+    }
+  },
+  {
+    "id": "0198ac62-6ba0-79ae-a43a-30b1562de3c9",
+    "created_at": "2025-08-15T06:19:48Z",
+    "updated_at": "2025-08-15T06:19:48Z",
+    "t50_fid": 1017759,
+    "type": "supplementary",
+    "subtype": "depression",
+    "elevation": 130,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.89319484, -44.77955738],
+        [170.89287342, -44.78071014],
+        [170.89485874, -44.77939732],
+        [170.89319484, -44.77955738]
+      ]
+    }
+  },
+  {
+    "id": "0198ac62-6ba0-74a6-802a-f42b9f1b82f3",
+    "created_at": "2025-08-15T06:19:48Z",
+    "updated_at": "2025-08-15T06:19:48Z",
+    "t50_fid": 666626,
+    "type": "supplementary",
+    "subtype": null,
+    "elevation": 130,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [172.33073507, -43.44094152],
+        [172.3415217, -43.36840479],
+        [172.38679888, -43.32482404],
+        [172.37888527, -43.29353852]
+      ]
+    }
+  }
+]

@@ -1,0 +1,988 @@
+[
+  {
+    "id": "0167a485-13a0-7583-8522-260d78ae5cad",
+    "created_at": "2018-12-12T22:24:04Z",
+    "updated_at": "2020-02-16T22:41:48Z",
+    "t50_fid": 7548734,
+    "type": "canal",
+    "subtype": null,
+    "name": "Pukaki Canal",
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": "[{\"imported_at\":\"2026-12-02T05:08:45Z\",\"source\":\"nzgb_gazetteer\",\"source_column\":\"name\",\"source_key_name\":\"feat_id\",\"source_key_value\":121901,\"source_table\":\"nzgb_gaz\",\"source_updated_at\":\"2026-12-02T05:08:45Z\",\"table_column\":\"name\"}]",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [170.03508887, -44.25260937],
+          [170.08489363, -44.20566587],
+          [170.13107442, -44.19326038],
+          [170.06638117, -44.21333424],
+          [170.03508887, -44.25260937]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0167a485-13a0-71d1-af7d-9db36bce6eee",
+    "created_at": "2018-12-12T22:24:04Z",
+    "updated_at": "2020-02-16T22:41:48Z",
+    "t50_fid": 7548741,
+    "type": "canal",
+    "subtype": null,
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [172.57337252, -43.76625263],
+          [172.57238709, -43.7530507],
+          [172.57057083, -43.71701528],
+          [172.57253952, -43.7608783],
+          [172.57337252, -43.76625263]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0167a485-13a0-7a1d-a0c1-c62efea33e06",
+    "created_at": "2018-12-12T22:24:04Z",
+    "updated_at": "2024-12-19T20:28:09Z",
+    "t50_fid": 100096604,
+    "type": "canal",
+    "subtype": null,
+    "name": "Awaiti Canal",
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [175.5826022, -37.36538098],
+          [175.55259381, -37.31745024],
+          [175.54573547, -37.31116675],
+          [175.59325724, -37.3855053],
+          [175.5826022, -37.36538098]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-4870-7826-9f4e-093a889f6ecf",
+    "created_at": "2015-12-22T00:26:14Z",
+    "updated_at": "2025-01-02T17:56:49Z",
+    "t50_fid": 5002772,
+    "type": "lagoon",
+    "subtype": null,
+    "name": "Totara Lagoon",
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 0,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [170.80898334, -42.87276444],
+          [170.83353482, -42.85436086],
+          [170.86862574, -42.82454241],
+          [170.84914041, -42.84272959],
+          [170.80898334, -42.87276444]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-4870-791a-917b-cdb5dd0a6df5",
+    "created_at": "2015-12-22T00:26:14Z",
+    "updated_at": "2025-01-02T17:56:49Z",
+    "t50_fid": 5002796,
+    "type": "lagoon",
+    "subtype": null,
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 0,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [176.93372166, -39.58305008],
+          [176.930919, -39.57766633],
+          [176.93392823, -39.5820925],
+          [176.93556557, -39.58519138],
+          [176.93372166, -39.58305008]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-f838-7912-9459-baf341adc9b0",
+    "created_at": "2015-12-22T00:26:59Z",
+    "updated_at": "2025-04-28T00:46:32Z",
+    "t50_fid": 5002937,
+    "type": "lake",
+    "subtype": "hydro_electric",
+    "name": "Lake Ruataniwha",
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 458,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [170.08128845, -44.28723237],
+          [170.04174228, -44.27340383],
+          [170.04418383, -44.27227099],
+          [170.06887972, -44.27387809],
+          [170.08128845, -44.28723237]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-f838-746e-bc30-acac5a9d445e",
+    "created_at": "2015-12-22T00:26:59Z",
+    "updated_at": "2025-01-02T17:59:35Z",
+    "t50_fid": 5008441,
+    "type": "lake",
+    "subtype": "hydro_electric",
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 0,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [176.56955082, -38.68109916],
+          [176.57029011, -38.6814529],
+          [176.57126835, -38.68146193],
+          [176.5699836, -38.681623],
+          [176.56955082, -38.68109916]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-f838-7d6d-a675-6e900cd2836e",
+    "created_at": "2015-12-22T00:26:59Z",
+    "updated_at": "2025-12-04T00:43:20Z",
+    "t50_fid": 5002928,
+    "type": "lake",
+    "subtype": "reservoir",
+    "name": "Manorburn Reservoir",
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 748,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [169.63537633, -45.39183424],
+          [169.61015583, -45.39725143],
+          [169.61480573, -45.38552448],
+          [169.6181637, -45.37403037],
+          [169.63537633, -45.39183424]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-f838-733d-b3c1-acbeaabe59a1",
+    "created_at": "2015-12-22T00:26:59Z",
+    "updated_at": "2025-01-02T17:59:35Z",
+    "t50_fid": 5003138,
+    "type": "lake",
+    "subtype": "reservoir",
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 0,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [169.94610459, -45.41863082],
+          [169.94780234, -45.41191919],
+          [169.9505195, -45.40663654],
+          [169.95106257, -45.41015731],
+          [169.94610459, -45.41863082]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "01554cf4-5950-74d5-897c-e6fe8d426696",
+    "created_at": "2016-06-14T03:28:50Z",
+    "updated_at": "2026-04-23T22:44:13Z",
+    "t50_fid": 5003636,
+    "type": "lake",
+    "subtype": "reservoir",
+    "name": null,
+    "group_name": "Macaskill Lakes",
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 0,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [175.14688941, -41.08330837],
+          [175.14881102, -41.08562329],
+          [175.14408302, -41.08814766],
+          [175.14358669, -41.08500185],
+          [175.14688941, -41.08330837]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-f838-7739-a5e2-4d80ce79feff",
+    "created_at": "2015-12-22T00:26:59Z",
+    "updated_at": "2025-01-02T17:59:35Z",
+    "t50_fid": 5002880,
+    "type": "lake",
+    "subtype": null,
+    "name": "Lake Poteriteri",
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 30,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [167.10727483, -46.15991263],
+          [167.11243887, -46.13762055],
+          [167.09925395, -45.9783503],
+          [167.14905398, -46.10704433],
+          [167.10727483, -46.15991263]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-f838-7dcc-97ab-4a974f2cdd7c",
+    "created_at": "2015-12-22T00:26:59Z",
+    "updated_at": "2025-01-02T17:59:35Z",
+    "t50_fid": 5002932,
+    "type": "lake",
+    "subtype": null,
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 0,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [169.86007116, -45.54883347],
+          [169.92088857, -45.52228917],
+          [169.93870999, -45.53100501],
+          [169.92099423, -45.55817824],
+          [169.86007116, -45.54883347]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-f838-758c-92a8-4f4640c20254",
+    "created_at": "2015-12-22T00:26:59Z",
+    "updated_at": "2025-01-02T17:59:35Z",
+    "t50_fid": 5003116,
+    "type": "lake",
+    "subtype": null,
+    "name": null,
+    "group_name": "Acheron Lakes",
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 0,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [168.09693249, -45.16641534],
+          [168.10013172, -45.16977344],
+          [168.10000582, -45.17411604],
+          [168.09896416, -45.17137474],
+          [168.09693249, -45.16641534]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-f838-7aee-9560-44903dca7474",
+    "created_at": "2015-12-22T00:26:59Z",
+    "updated_at": "2025-01-02T17:59:35Z",
+    "t50_fid": 5003640,
+    "type": "lake",
+    "subtype": null,
+    "name": "Diamond Lake",
+    "group_name": "Diamond Lakes",
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 0,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [172.60848956, -41.085667],
+          [172.61084896, -41.08541019],
+          [172.61302495, -41.08704729],
+          [172.60979115, -41.0875378],
+          [172.60848956, -41.085667]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-f838-7eee-bcef-11b95cfbe952",
+    "created_at": "2015-12-22T00:26:59Z",
+    "updated_at": "2025-01-02T17:59:35Z",
+    "t50_fid": 5005250,
+    "type": "lake",
+    "subtype": null,
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 0,
+    "perennial": "seasonal",
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [175.64553682, -39.14520886],
+          [175.6441874, -39.14427944],
+          [175.64260304, -39.14328967],
+          [175.64503497, -39.14326193],
+          [175.64553682, -39.14520886]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-f838-75f5-b9ea-cb93bcca22e2",
+    "created_at": "2015-12-22T00:26:59Z",
+    "updated_at": "2025-01-02T17:59:35Z",
+    "t50_fid": 5008236,
+    "type": "lake",
+    "subtype": null,
+    "name": "Ōtōpōtehetehe Lake",
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 0,
+    "perennial": "seasonal",
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [178.13829726, -37.61517266],
+          [178.14039325, -37.61477296],
+          [178.13965435, -37.61546504],
+          [178.13893158, -37.61581447],
+          [178.13829726, -37.61517266]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c714-f838-79e6-bce1-001242ab4046",
+    "created_at": "2015-12-22T00:26:59Z",
+    "updated_at": "2025-01-02T17:59:35Z",
+    "t50_fid": 5053636,
+    "type": "lake",
+    "subtype": null,
+    "name": "Lake Piripoua",
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": 0,
+    "perennial": "dry",
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [174.33678196, -36.66228747],
+          [174.33618564, -36.6618905],
+          [174.33677273, -36.66188202],
+          [174.33714401, -36.66221428],
+          [174.33678196, -36.66228747]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "01461d16-4fe0-70ff-89ea-379737592330",
+    "created_at": "2014-05-21T04:42:20Z",
+    "updated_at": "2026-10-12T00:34:14Z",
+    "t50_fid": 5461410,
+    "type": "lake",
+    "subtype": null,
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [166.61251129, -48.02980053],
+          [166.61255137, -48.0298925],
+          [166.61235837, -48.0298815],
+          [166.61236337, -48.0298235],
+          [166.61251129, -48.02980053]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "013a2c1f-aba0-720a-bd40-0e0707da9b97",
+    "created_at": "2012-10-04T14:13:24Z",
+    "updated_at": "2026-10-22T04:27:27Z",
+    "t50_fid": null,
+    "type": "lake",
+    "subtype": null,
+    "name": "Tui Lake",
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [-177.9337011, -29.2626315],
+          [-177.93335818, -29.2625671],
+          [-177.93327574, -29.2628247],
+          [-177.93354592, -29.26303782],
+          [-177.9337011, -29.2626315]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "013a2c17-dba0-7046-bb1c-db8228d665fa",
+    "created_at": "2012-10-04T14:04:52Z",
+    "updated_at": "2026-12-02T05:34:20Z",
+    "t50_fid": null,
+    "type": "moana",
+    "subtype": null,
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [173.79536646550264, -40.97989806962014],
+          [173.79117610000503, -40.9842689599996],
+          [173.78318014000308, -40.987679900000785],
+          [173.77417923000007, -40.985755649998346],
+          [173.79536646550264, -40.97989806962014]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c720-b038-7809-aa84-8d30dde9e3c3",
+    "created_at": "2015-12-22T00:39:47Z",
+    "updated_at": "2025-01-02T19:00:44Z",
+    "t50_fid": 5173052,
+    "type": "pond",
+    "subtype": "evaporation",
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [174.14902514, -41.73869053],
+          [174.14132701, -41.73335565],
+          [174.14422274, -41.73304352],
+          [174.14989624, -41.73726233],
+          [174.14902514, -41.73869053]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c720-b038-7e46-9d1d-b81b518d0a77",
+    "created_at": "2015-12-22T00:39:47Z",
+    "updated_at": "2025-01-02T19:00:44Z",
+    "t50_fid": 5173738,
+    "type": "pond",
+    "subtype": "ice_skating",
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [170.2814749, -44.99214672],
+          [170.28160102, -44.99207276],
+          [170.28179813, -44.99230584],
+          [170.28159604, -44.99253345],
+          [170.2814749, -44.99214672]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c720-b038-717a-8f3e-8321f9b2d78b",
+    "created_at": "2015-12-22T00:39:47Z",
+    "updated_at": "2025-01-02T19:00:44Z",
+    "t50_fid": 6051814,
+    "type": "pond",
+    "subtype": "oil",
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [177.90033805, -38.34371572],
+          [177.90044646, -38.34364341],
+          [177.90058125, -38.34367102],
+          [177.90042678, -38.34382288],
+          [177.90033805, -38.34371572]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c720-b038-7d4f-b3a1-b32d1a4e7e3c",
+    "created_at": "2015-12-22T00:39:47Z",
+    "updated_at": "2025-01-02T19:00:44Z",
+    "t50_fid": 5173075,
+    "type": "pond",
+    "subtype": "oxidation",
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [174.04128288, -41.52865476],
+          [174.04591901, -41.53225807],
+          [174.04142056, -41.53147725],
+          [174.0416584, -41.53019092],
+          [174.04128288, -41.52865476]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c720-b038-79ca-8f8c-3e3647ebf17c",
+    "created_at": "2015-12-22T00:39:47Z",
+    "updated_at": "2025-01-02T19:00:44Z",
+    "t50_fid": 5173147,
+    "type": "pond",
+    "subtype": "settling",
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [172.81054092, -42.69855511],
+          [172.80874234, -42.69851458],
+          [172.80762306, -42.69629352],
+          [172.80819719, -42.69651059],
+          [172.81054092, -42.69855511]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c720-b038-745d-94e3-79837db9f5d5",
+    "created_at": "2015-12-22T00:39:47Z",
+    "updated_at": "2025-01-02T19:00:44Z",
+    "t50_fid": 5173065,
+    "type": "pond",
+    "subtype": "sewage",
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [173.32467673, -41.20329539],
+          [173.33075427, -41.19983894],
+          [173.33287464, -41.20343248],
+          [173.32603832, -41.20563785],
+          [173.32467673, -41.20329539]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c720-b038-7d2f-a390-4f03456b8833",
+    "created_at": "2015-12-22T00:39:47Z",
+    "updated_at": "2025-01-02T19:00:44Z",
+    "t50_fid": 5173203,
+    "type": "pond",
+    "subtype": "sewage_treatment",
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [175.57690925, -40.38688054],
+          [175.5779839, -40.38657357],
+          [175.57927248, -40.3861609],
+          [175.5802086, -40.38679047],
+          [175.57690925, -40.38688054]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c720-b038-751d-8464-594fc59aca6e",
+    "created_at": "2015-12-22T00:39:47Z",
+    "updated_at": "2025-01-02T19:00:44Z",
+    "t50_fid": 5175111,
+    "type": "pond",
+    "subtype": "sludge",
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [176.61603688, -39.95080398],
+          [176.61648262, -39.95045807],
+          [176.61751607, -39.95122089],
+          [176.61705991, -39.9515755],
+          [176.61603688, -39.95080398]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c720-b038-7493-99f7-0685c6f6a39f",
+    "created_at": "2015-12-22T00:39:47Z",
+    "updated_at": "2025-01-02T19:00:44Z",
+    "t50_fid": 5173058,
+    "type": "pond",
+    "subtype": null,
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [170.44749373, -45.36245632],
+          [170.4481434, -45.36501029],
+          [170.44434988, -45.36631434],
+          [170.44435554, -45.36292509],
+          [170.44749373, -45.36245632]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c720-b038-7ab8-a42a-d0acc9802aac",
+    "created_at": "2015-12-22T00:39:47Z",
+    "updated_at": "2025-01-02T19:00:44Z",
+    "t50_fid": 5173128,
+    "type": "pond",
+    "subtype": null,
+    "name": "Lake Crichton",
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [172.16925829, -43.69067794],
+          [172.16596357, -43.69428728],
+          [172.16356852, -43.69598148],
+          [172.16837353, -43.69086381],
+          [172.16925829, -43.69067794]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c76c-72c0-701f-b6d7-ced9448ce98e",
+    "created_at": "2015-12-22T02:02:32Z",
+    "updated_at": "2018-04-19T01:48:45Z",
+    "t50_fid": 5455062,
+    "type": "river",
+    "subtype": null,
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [-176.4432072, -43.98427249],
+          [-176.43243839, -43.97886639],
+          [-176.43778236, -43.96265749],
+          [-176.4310952, -43.97685459],
+          [-176.4432072, -43.98427249]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0167a48b-0af8-7983-b05b-da11a5604db5",
+    "created_at": "2018-12-12T22:30:35Z",
+    "updated_at": "2025-01-02T20:06:46Z",
+    "t50_fid": 7549414,
+    "type": "river",
+    "subtype": null,
+    "name": "Inangahua River",
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": "[{\"imported_at\":\"2026-12-02T05:03:43Z\",\"source\":\"nzgb_gazetteer\",\"source_column\":\"name\",\"source_key_name\":\"feat_id\",\"source_key_value\":108474,\"source_table\":\"nzgb_gaz\",\"source_updated_at\":\"2026-12-02T05:03:43Z\",\"table_column\":\"name\"}]",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [171.94384848, -41.85007431],
+          [171.88919911, -41.99428541],
+          [171.88289346, -42.12652744],
+          [171.87940219, -42.00596967],
+          [171.94384848, -41.85007431]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0167a48b-0af8-7fa7-8f99-fdbcdf2425a2",
+    "created_at": "2018-12-12T22:30:35Z",
+    "updated_at": "2025-01-02T20:06:46Z",
+    "t50_fid": 7549924,
+    "type": "river",
+    "subtype": null,
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": "[{\"imported_at\":\"2026-12-02T05:03:43Z\",\"source\":\"nzgb_gazetteer\",\"source_column\":\"name\",\"source_key_name\":\"feat_id\",\"source_key_value\":100214,\"source_table\":\"nzgb_gaz\",\"source_updated_at\":\"2026-12-02T05:03:43Z\",\"table_column\":null}]",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [176.41666362, -40.60899514],
+          [176.39934782, -40.56204368],
+          [176.38976689, -40.54303096],
+          [176.40120494, -40.5628578],
+          [176.41666362, -40.60899514]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "019679be-1ea8-7ab1-abbe-4b67149dbcdc",
+    "created_at": "2025-04-28T00:13:45Z",
+    "updated_at": "2025-04-28T00:13:45Z",
+    "t50_fid": 8501115,
+    "type": "river",
+    "subtype": null,
+    "name": "Pakihikura Harbour",
+    "group_name": null,
+    "sub_group_name": null,
+    "height": null,
+    "elevation": null,
+    "perennial": null,
+    "temperature_indicator": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [177.27845617, -38.00089871],
+          [177.2739574, -37.99938665],
+          [177.26035101, -37.99628591],
+          [177.26730082, -37.99568502],
+          [177.27845617, -38.00089871]
+        ]
+      ]
+    }
+  }
+]

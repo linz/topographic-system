@@ -1,0 +1,262 @@
+[
+  {
+    "id": "0151c724-03c8-7cdd-816e-b38fadf6d4fe",
+    "created_at": "2015-12-22T00:43:25Z",
+    "updated_at": "2021-09-09T00:55:43Z",
+    "t50_fid": 2461350,
+    "type": "cycle_racetrack",
+    "name": null,
+    "subtype": null,
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.1378135, -39.01979805],
+        [174.13758357, -39.02515233],
+        [174.13804708, -39.02385259],
+        [174.1378135, -39.01979805]
+      ]
+    }
+  },
+  {
+    "id": "01634716-7848-7237-b27c-4d68d7425505",
+    "created_at": "2018-05-09T22:47:25Z",
+    "updated_at": "2021-02-19T06:21:32Z",
+    "t50_fid": 6633262,
+    "type": "cycle_racetrack",
+    "name": "Cooks Gardens",
+    "subtype": null,
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.04857762, -39.93357037],
+        [175.05015795, -39.93423279],
+        [175.04942553, -39.93465663],
+        [175.04857762, -39.93357037]
+      ]
+    }
+  },
+  {
+    "id": "0151c724-03c8-7171-8b5b-3dace0bbd8cb",
+    "created_at": "2015-12-22T00:43:25Z",
+    "updated_at": "2021-02-19T06:21:32Z",
+    "t50_fid": 2461900,
+    "type": "dog_racetrack",
+    "name": null,
+    "subtype": null,
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.4985548, -45.90673073],
+        [170.49665531, -45.90712205],
+        [170.49730652, -45.90784489],
+        [170.4985548, -45.90673073]
+      ]
+    }
+  },
+  {
+    "id": "0151c724-03c8-7f8a-8ce6-f9299afdb389",
+    "created_at": "2015-12-22T00:43:25Z",
+    "updated_at": "2021-02-19T06:21:32Z",
+    "t50_fid": 2461336,
+    "type": "horse_racetrack",
+    "name": null,
+    "subtype": "training",
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [172.32166006, -43.71627829],
+        [172.31540463, -43.71551477],
+        [172.31607667, -43.71318877],
+        [172.32166006, -43.71627829]
+      ]
+    }
+  },
+  {
+    "id": "0151c724-03c8-769d-bef4-24939ce84ab9",
+    "created_at": "2015-12-22T00:43:25Z",
+    "updated_at": "2021-02-19T06:21:32Z",
+    "t50_fid": 2461337,
+    "type": "horse_racetrack",
+    "name": null,
+    "subtype": null,
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.95283503, -43.53110788],
+        [171.95357469, -43.53576364],
+        [171.95691816, -43.53342967],
+        [171.95283503, -43.53110788]
+      ]
+    }
+  },
+  {
+    "id": "0151c724-03c8-7f18-9344-4412a22de162",
+    "created_at": "2015-12-22T00:43:25Z",
+    "updated_at": "2021-02-19T06:21:32Z",
+    "t50_fid": 6082042,
+    "type": "horse_racetrack",
+    "name": "Alexandra Park",
+    "subtype": null,
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.77639642, -36.89069784],
+        [174.77939643, -36.89074559],
+        [174.77914668, -36.89171285],
+        [174.77639642, -36.89069784]
+      ]
+    }
+  },
+  {
+    "id": "0151c724-03c8-7cf7-a6af-835718580528",
+    "created_at": "2015-12-22T00:43:25Z",
+    "updated_at": "2022-06-29T02:07:51Z",
+    "t50_fid": 2461335,
+    "type": "racetrack",
+    "name": "Hawea Domain",
+    "subtype": "training",
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.27953059, -44.63947427],
+        [169.2778051, -44.64250156],
+        [169.28027288, -44.6436278],
+        [169.27953059, -44.63947427]
+      ]
+    }
+  },
+  {
+    "id": "0151c724-03c8-7027-8532-231199a06bf0",
+    "created_at": "2015-12-22T00:43:25Z",
+    "updated_at": "2021-02-19T06:21:32Z",
+    "t50_fid": 2461353,
+    "type": "racetrack",
+    "name": null,
+    "subtype": "training",
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.5372012, -37.66650928],
+        [175.53743757, -37.67012471],
+        [175.53534592, -37.66975386],
+        [175.5372012, -37.66650928]
+      ]
+    }
+  },
+  {
+    "id": "0151c724-03c8-70ce-9548-9558a721d625",
+    "created_at": "2015-12-22T00:43:25Z",
+    "updated_at": "2021-02-19T06:21:32Z",
+    "t50_fid": 2461344,
+    "type": "racetrack",
+    "name": null,
+    "subtype": null,
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [172.51228622, -43.59776048],
+        [172.5165286, -43.6009977],
+        [172.51785655, -43.59835764],
+        [172.51228622, -43.59776048]
+      ]
+    }
+  },
+  {
+    "id": "0151c724-03c8-7192-bf5b-9ef6bb831ad9",
+    "created_at": "2015-12-22T00:43:25Z",
+    "updated_at": "2021-02-19T06:21:32Z",
+    "t50_fid": 2461569,
+    "type": "racetrack",
+    "name": "Moore Park Speedway",
+    "subtype": null,
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [172.38585324, -43.47189483],
+        [172.38607984, -43.47331384],
+        [172.38530651, -43.47466],
+        [172.38585324, -43.47189483]
+      ]
+    }
+  },
+  {
+    "id": "01554cf7-7630-78f4-b848-f51ae7fe44a7",
+    "created_at": "2016-06-14T03:32:14Z",
+    "updated_at": "2021-02-19T06:21:32Z",
+    "t50_fid": 6236665,
+    "type": "vehicle_racetrack",
+    "name": null,
+    "subtype": "training",
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.06200592, -44.25509752],
+        [171.05803635, -44.25781226],
+        [171.05974108, -44.25787577],
+        [171.06201044, -44.25509924]
+      ]
+    }
+  },
+  {
+    "id": "0151c724-03c8-70da-bef4-f7fa1b8735a1",
+    "created_at": "2015-12-22T00:43:25Z",
+    "updated_at": "2021-02-19T06:21:32Z",
+    "t50_fid": 2461331,
+    "type": "vehicle_racetrack",
+    "name": "Timaru Motor Raceway",
+    "subtype": null,
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.20115214, -44.2915301],
+        [171.20328319, -44.2921451],
+        [171.20158881, -44.29895206],
+        [171.20115214, -44.2915301]
+      ]
+    }
+  },
+  {
+    "id": "0151c724-03c8-7463-99c3-83c5b66b2857",
+    "created_at": "2015-12-22T00:43:25Z",
+    "updated_at": "2021-09-09T00:55:43Z",
+    "t50_fid": 2461349,
+    "type": "vehicle_racetrack",
+    "name": null,
+    "subtype": null,
+    "theme": "land_use",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.14028761, -38.67003242],
+        [176.1443455, -38.66179828],
+        [176.14467094, -38.66286688],
+        [176.14028761, -38.67003242]
+      ]
+    }
+  }
+]

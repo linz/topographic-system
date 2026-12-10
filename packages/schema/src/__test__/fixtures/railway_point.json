@@ -1,0 +1,13 @@
+[
+  {
+    "id": "01511d9b-1ee0-7d98-8eb1-db26a13ec36d",
+    "created_at": "2015-11-19T02:38:04Z",
+    "updated_at": "2015-11-19T02:38:04Z",
+    "t50_fid": 2462499,
+    "type": "station",
+    "name": "Mataura Station",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [168.86276684, -46.1963143] }
+  }
+]

@@ -1,0 +1,393 @@
+[
+  {
+    "id": "0151c725-f7c8-732c-9ae6-0eeafc61ec67",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 2463097,
+    "type": "railway",
+    "subtype": "siding",
+    "track_type": "single",
+    "vehicle_type": "train",
+    "status": "disused",
+    "name": "TOKOMARU STEAM RAILWAY",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.50948809, -40.47611952],
+        [175.51124228, -40.4783392],
+        [175.51195353, -40.47779583],
+        [175.50948809, -40.47611952]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-7a3e-ad14-a021d7f07f5f",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 6096340,
+    "type": "railway",
+    "subtype": "siding",
+    "track_type": "single",
+    "vehicle_type": "train",
+    "status": "disused",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.41058287, -39.02398378],
+        [177.41185024, -39.02387229],
+        [177.41468935, -39.0239298],
+        [177.41592416, -39.02409676]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-712c-b508-37afdaa8afe5",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 2462952,
+    "type": "railway",
+    "subtype": "siding",
+    "track_type": "single",
+    "vehicle_type": "train",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.34413562, -46.4153225],
+        [168.34458154, -46.4139884],
+        [168.34463144, -46.41088649],
+        [168.34433443, -46.40957014]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-7303-a6be-6f5a830fc753",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 5940275,
+    "type": "railway",
+    "subtype": "siding",
+    "track_type": "single",
+    "vehicle_type": "tram",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [172.70155369, -43.5685899],
+        [172.70237774, -43.56691389],
+        [172.70654823, -43.56636671],
+        [172.70742937, -43.56323218]
+      ]
+    }
+  },
+  {
+    "id": "016be3fb-07c0-72b8-a00e-6e091f68ff75",
+    "created_at": "2019-07-12T02:20:08Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 7640626,
+    "type": "railway",
+    "subtype": "siding",
+    "track_type": "single",
+    "vehicle_type": "train",
+    "status": null,
+    "name": "NORTH ISLAND MAIN TRUNK",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.78056545, -41.27834477],
+        [174.78206193, -41.27683429],
+        [174.78310976, -41.27602117],
+        [174.7835103, -41.2755947]
+      ]
+    }
+  },
+  {
+    "id": "01580017-9ba8-7b60-9249-caca559f5c0f",
+    "created_at": "2016-10-26T08:24:57Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 2462744,
+    "type": "railway",
+    "subtype": null,
+    "track_type": "single",
+    "vehicle_type": "train",
+    "status": "disused",
+    "name": "PALMERSTON NORTH - GISBORNE LINE",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.29928367, -39.06767391],
+        [177.17525561, -39.08173595],
+        [177.0864814, -39.06236687],
+        [177.0227048, -39.07992912]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-75e3-ba22-fcfa8376ed4d",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 2462935,
+    "type": "railway",
+    "subtype": null,
+    "track_type": "single",
+    "vehicle_type": "tram",
+    "status": "disused",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.75654555, -37.54126483],
+        [175.75884727, -37.5489366],
+        [175.75588309, -37.55123718],
+        [175.75355754, -37.55716943]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-7a3f-b885-22a896a28668",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 2463168,
+    "type": "railway",
+    "subtype": null,
+    "track_type": "single",
+    "vehicle_type": "train",
+    "status": "disused",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.4282527, -39.02435704],
+        [177.42880214, -39.0245055],
+        [177.42926224, -39.0249363],
+        [177.42936295, -39.02554203]
+      ]
+    }
+  },
+  {
+    "id": "01836894-0290-7157-a284-d53df35a4b7a",
+    "created_at": "2022-09-23T04:21:14Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 2462701,
+    "type": "railway",
+    "subtype": null,
+    "track_type": "single",
+    "vehicle_type": "train",
+    "status": null,
+    "name": "TAIERI GORGE RAILWAY",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [170.30072333, -45.67965565],
+        [170.2679152, -45.64820987],
+        [170.18302875, -45.62036957],
+        [170.12580635, -45.50316175]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-7c01-9d5c-89dc754d784c",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 2462798,
+    "type": "railway",
+    "subtype": null,
+    "track_type": "single",
+    "vehicle_type": "rail_cart",
+    "status": null,
+    "name": "STRATFORD - OKAHUKURA LINE",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.29078927, -39.35126978],
+        [174.38472505, -39.3398233],
+        [174.46942318, -39.26247259],
+        [174.52920614, -39.22468575]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-7dc3-8e45-a3fcf587c6e5",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 2462799,
+    "type": "railway",
+    "subtype": null,
+    "track_type": "multiple",
+    "vehicle_type": "train",
+    "status": null,
+    "name": "NORTH ISLAND MAIN TRUNK",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.06023169, -40.88353305],
+        [175.00020794, -40.92502207],
+        [174.96061241, -40.98294344],
+        [174.92521013, -41.00826023]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-703d-b4f5-16a28eec3f59",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 2462873,
+    "type": "railway",
+    "subtype": null,
+    "track_type": "single",
+    "vehicle_type": "tram",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.03231972, -41.29682705],
+        [175.02295647, -41.29075231],
+        [175.01068687, -41.28206181],
+        [175.00394688, -41.27735017]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-721b-b139-fafa2689fa1d",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-12-04T09:56:27Z",
+    "t50_fid": 2462901,
+    "type": "railway",
+    "subtype": null,
+    "track_type": "single",
+    "vehicle_type": "tram",
+    "status": null,
+    "name": "WAITAKERE TRAMLINE TRACK",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.54894701, -36.89154736],
+        [174.53848835, -36.89295658],
+        [174.53281707, -36.89603749],
+        [174.53073677, -36.8989431]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-765f-be90-b97da61eca71",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 2462908,
+    "type": "railway",
+    "subtype": null,
+    "track_type": "single",
+    "vehicle_type": "train",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.31481827, -46.34879596],
+        [168.31547844, -46.3495516],
+        [168.31842665, -46.35094123],
+        [168.32018074, -46.35112955]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-70e2-a132-dcd366720770",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 2462936,
+    "type": "railway",
+    "subtype": null,
+    "track_type": "multiple",
+    "vehicle_type": "train",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.86017798, -36.99628928],
+        [174.86203866, -36.99732285],
+        [174.86870534, -36.9968596],
+        [174.877308, -36.99401308]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-7847-a961-51bef66eb1e7",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 2462974,
+    "type": "railway",
+    "subtype": null,
+    "track_type": "single",
+    "vehicle_type": "cablecar",
+    "status": null,
+    "name": "WELLINGTON CABLECAR",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.76765788, -41.28538292],
+        [174.76988465, -41.28502301],
+        [174.77259226, -41.28458531],
+        [174.7748205, -41.28422505]
+      ]
+    }
+  },
+  {
+    "id": "0151c725-f7c8-7f3a-b41c-0a1917859611",
+    "created_at": "2015-12-22T00:45:33Z",
+    "updated_at": "2025-01-02T19:26:53Z",
+    "t50_fid": 5940253,
+    "type": "railway",
+    "subtype": null,
+    "track_type": "single",
+    "vehicle_type": "rail_cart",
+    "status": null,
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.23600561, -38.12666201],
+        [176.21271685, -38.07767922],
+        [176.17373444, -38.07194113],
+        [176.14664699, -38.08008151]
+      ]
+    }
+  }
+]

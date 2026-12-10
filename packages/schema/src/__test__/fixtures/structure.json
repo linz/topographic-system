@@ -1,0 +1,299 @@
+[
+  {
+    "id": "014f4de4-4a38-79c9-8a57-df1f5914e8f8",
+    "created_at": "2015-08-21T01:34:11Z",
+    "updated_at": "2021-02-19T06:13:36Z",
+    "t50_fid": 4943086,
+    "type": "dry_dock",
+    "subtype": null,
+    "lid_type": null,
+    "tank_type": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [174.78573146, -36.82944668],
+          [174.78594288, -36.82962774],
+          [174.78698967, -36.83076289],
+          [174.78589343, -36.82993135],
+          [174.78573146, -36.82944668]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "014f4de5-e460-79eb-be64-4498c7841ebb",
+    "created_at": "2015-08-21T01:35:56Z",
+    "updated_at": "2021-09-09T00:50:33Z",
+    "t50_fid": 2333066,
+    "type": "fish_farm",
+    "subtype": null,
+    "lid_type": null,
+    "tank_type": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [176.10189882, -38.63073096],
+          [176.09877199, -38.6300959],
+          [176.1005954, -38.62835362],
+          [176.10240905, -38.62974351],
+          [176.10189882, -38.63073096]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "014f4de5-e460-7687-8395-8502ebbfe321",
+    "created_at": "2015-08-21T01:35:56Z",
+    "updated_at": "2015-08-21T01:35:56Z",
+    "t50_fid": 2333068,
+    "type": "fish_farm",
+    "subtype": null,
+    "lid_type": null,
+    "tank_type": null,
+    "species": "salmon",
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [172.28376929, -43.87220957],
+          [172.284889, -43.8716356],
+          [172.28515071, -43.87191135],
+          [172.28404392, -43.87248441],
+          [172.28376929, -43.87220957]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "01511d97-3eb0-7964-b297-c2da09477949",
+    "created_at": "2015-11-19T02:33:50Z",
+    "updated_at": "2021-02-19T06:19:50Z",
+    "t50_fid": 5061243,
+    "type": "marine_farm",
+    "subtype": null,
+    "lid_type": null,
+    "tank_type": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [175.44320061, -36.74472705],
+          [175.44686815, -36.74165054],
+          [175.45546082, -36.73704083],
+          [175.45047256, -36.7411884],
+          [175.44320061, -36.74472705]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0181ad3a-4898-785d-bf75-3f5b806df145",
+    "created_at": "2022-06-29T02:11:27Z",
+    "updated_at": "2022-06-29T02:11:27Z",
+    "t50_fid": 8181660,
+    "type": "marine_farm",
+    "subtype": null,
+    "lid_type": null,
+    "tank_type": null,
+    "species": "mussels",
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [175.31439601, -36.18828041],
+          [175.31614716, -36.18894757],
+          [175.31578145, -36.19004272],
+          [175.31411725, -36.18943107],
+          [175.31439601, -36.18828041]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c729-3bb8-7f64-8a6c-65e8cde82ca0",
+    "created_at": "2015-12-22T00:49:07Z",
+    "updated_at": "2021-02-19T06:22:07Z",
+    "t50_fid": 5179960,
+    "type": "reservoir",
+    "subtype": null,
+    "lid_type": null,
+    "tank_type": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [175.80868699, -39.67972494],
+          [175.80895161, -39.67936911],
+          [175.81178614, -39.68007017],
+          [175.81034263, -39.68086157],
+          [175.80868699, -39.67972494]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "0151c729-3bb8-7b82-83d2-90cee9dc802a",
+    "created_at": "2015-12-22T00:49:07Z",
+    "updated_at": "2021-02-19T06:22:07Z",
+    "t50_fid": 5179968,
+    "type": "reservoir",
+    "subtype": null,
+    "lid_type": "covered",
+    "tank_type": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [167.97719431, -46.15384452],
+          [167.97711313, -46.15369143],
+          [167.97734497, -46.15363641],
+          [167.97742227, -46.15378934],
+          [167.97719431, -46.15384452]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "014f4ded-2f90-7e61-bf8d-5a12e647b806",
+    "created_at": "2015-08-21T01:43:54Z",
+    "updated_at": "2021-02-19T06:28:33Z",
+    "t50_fid": 5362063,
+    "type": "siphon",
+    "subtype": null,
+    "lid_type": null,
+    "tank_type": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [171.38530933, -43.7439394],
+          [171.38521413, -43.74385569],
+          [171.38560634, -43.74379627],
+          [171.38536023, -43.74394008],
+          [171.38530933, -43.7439394]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "01511da1-ba48-72f9-82dc-9a560fd074a3",
+    "created_at": "2015-11-19T02:45:17Z",
+    "updated_at": "2021-02-19T06:30:29Z",
+    "t50_fid": 5375735,
+    "type": "tank",
+    "subtype": "fuel",
+    "lid_type": null,
+    "tank_type": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [168.30530828, -46.59047281],
+          [168.30507366, -46.59029146],
+          [168.30533679, -46.59012968],
+          [168.30557141, -46.59031103],
+          [168.30530828, -46.59047281]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "01511da1-ba48-7ceb-8678-4f850eef1f80",
+    "created_at": "2015-11-19T02:45:17Z",
+    "updated_at": "2021-02-19T06:30:29Z",
+    "t50_fid": 5375750,
+    "type": "tank",
+    "subtype": "water",
+    "lid_type": null,
+    "tank_type": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [168.3604907, -46.40685132],
+          [168.36023635, -46.40673074],
+          [168.3604178, -46.4065665],
+          [168.36067784, -46.40668191],
+          [168.3604907, -46.40685132]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "018a0612-6358-7cf2-a598-b9785218a2aa",
+    "created_at": "2023-08-18T00:36:23Z",
+    "updated_at": "2023-08-18T00:36:23Z",
+    "t50_fid": 8357263,
+    "type": "tank",
+    "subtype": null,
+    "lid_type": null,
+    "tank_type": null,
+    "species": null,
+    "status": null,
+    "name": null,
+    "theme": "structures",
+    "metadata": null,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [173.17467497, -41.29680117],
+          [173.17456854, -41.29687789],
+          [173.1744668, -41.29679763],
+          [173.17457323, -41.2967209],
+          [173.17467497, -41.29680117]
+        ]
+      ]
+    }
+  }
+]
