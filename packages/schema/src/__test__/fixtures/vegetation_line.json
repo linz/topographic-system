@@ -7,6 +7,14 @@
     "type": "shelter_belt",
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [176.51631049828134, -38.34947528869485] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.53446556, -38.34688608],
+        [176.5253268, -38.34766707],
+        [176.51571485, -38.3512218],
+        [176.49757094, -38.34883382]
+      ]
+    }
   }
 ]

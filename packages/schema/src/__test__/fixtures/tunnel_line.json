@@ -11,7 +11,14 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.77198365201667, -41.2846833691025] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.77137515, -41.28478207],
+        [174.77146318, -41.28476718],
+        [174.77259226, -41.28458531]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-7931-a9cb-5b868147521c",
@@ -25,7 +32,15 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [171.41496249000906, -44.0201544254387] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [171.41483461, -44.02015711],
+        [171.41492044, -44.02015531],
+        [171.41495847, -44.02015451],
+        [171.41509037, -44.02015174]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-74fd-bd28-95d841546351",
@@ -39,7 +54,13 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.593270445, -39.82079370500001] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.5920514, -39.81969745],
+        [174.59448949, -39.82188996]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-796d-84f6-badc692c0534",
@@ -53,7 +74,15 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [169.82768526395478, -46.07088720562049] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.8279826, -46.06899206],
+        [169.82761307, -46.07134737],
+        [169.8275426, -46.07179651],
+        [169.82738792, -46.07278235]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-7797-84cf-584b4da98dec",
@@ -67,7 +96,15 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [172.906851098279, -41.48883518956131] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [172.91500422, -41.48841199],
+        [172.90766086, -41.4887933],
+        [172.89887297, -41.489249],
+        [172.89869796, -41.48925807]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-713d-b8ff-b758ef3098fd",
@@ -81,7 +118,13 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.774753375, -39.321243145] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.77418504, -39.32127049],
+        [174.77532171, -39.3212158]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-7b56-b646-9b57b6fe0a4f",
@@ -95,7 +138,14 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.4154992778242, -46.493486764086] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.4153235, -46.49359557],
+        [168.41548128, -46.49349706],
+        [168.41567574, -46.49337907]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-71e6-b26e-41a686438b64",
@@ -109,7 +159,14 @@
     "name": "Oparara Arch",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [172.18762953925858, -41.145510687831774] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [172.18778106, -41.1443854],
+        [172.18748699, -41.14656939],
+        [172.18747783, -41.14663595]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-77ea-8bad-8b0aaaaea8e2",
@@ -123,7 +180,13 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [169.72826225, -45.011213299999994] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.72684194, -45.01232553],
+        [169.72968256, -45.01010107]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-78d3-a5a6-88038020dec2",
@@ -137,7 +200,13 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.93511004, -38.25203292] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.93626574, -38.25128811],
+        [174.93395434, -38.25277773]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-7b6a-9225-7ab97ecc9813",
@@ -151,7 +220,15 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [176.80185211027322, -39.27365721348334] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [176.80188837, -39.27402388],
+        [176.80190362, -39.27381435],
+        [176.80188362, -39.27368308],
+        [176.80172931, -39.27330941]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-7148-b2ef-b4a43d04f0bf",
@@ -165,7 +242,15 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.81633124470358, -41.22122792054306] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.82003423, -41.20194557],
+        [174.81783166, -41.21341714],
+        [174.8162243, -41.22178634],
+        [174.81262695, -41.24051002]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-70c0-ba79-93109e3d9e13",
@@ -179,7 +264,15 @@
     "name": "Tikiwhata Tunnel",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [177.88410334387873, -38.93050195205086] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [177.89390838, -38.91948953],
+        [177.8865572, -38.92771047],
+        [177.88007283, -38.93508433],
+        [177.87436141, -38.9415784]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-7584-8f95-8210a4eec30a",
@@ -193,7 +286,15 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.01822476566957, -41.28735555688971] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.00433786, -41.27756305],
+        [175.01190351, -41.28292333],
+        [175.02295647, -41.29075231],
+        [175.03231972, -41.29682705]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-71ff-8dbf-9b77e945f9d8",
@@ -207,7 +308,14 @@
     "name": "Wages Tunnel",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.59882902530836, -36.94695216858018] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.60151032, -36.9472502],
+        [174.59640831, -36.9466834],
+        [174.59614848, -36.94664807]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-7d8f-940a-78572869dbf3",
@@ -221,7 +329,15 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.58327997308874, -46.19169157544168] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [168.5832466, -46.19154715],
+        [168.58328071, -46.19169477],
+        [168.58328167, -46.19169893],
+        [168.58331335, -46.191836]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-7b8b-9717-ab37874e22f2",
@@ -235,7 +351,14 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.80384145114033, -39.786233819860065] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [175.80358306, -39.78653543],
+        [175.80382934, -39.78627291],
+        [175.80407676, -39.78591361]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-7970-bac2-466a2d108516",
@@ -249,7 +372,15 @@
     "name": "Homer Tunnel",
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [167.9812186689207, -44.76416914539143] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [167.98913701, -44.76489762],
+        [167.97825885, -44.76389692],
+        [167.97413056, -44.76351687],
+        [167.97330035, -44.76344043]
+      ]
+    }
   },
   {
     "id": "01511da3-0650-7cda-8b10-ddc68f39c56e",
@@ -263,6 +394,14 @@
     "name": null,
     "theme": "transport",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.57857864920163, -36.96376818486745] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [174.57426432, -36.96756092],
+        [174.57722651, -36.96494372],
+        [174.58011508, -36.96243454],
+        [174.58289908, -36.95998223]
+      ]
+    }
   }
 ]

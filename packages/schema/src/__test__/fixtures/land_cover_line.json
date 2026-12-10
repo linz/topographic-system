@@ -7,6 +7,14 @@
     "type": "dredge_tailing",
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [169.35504238630207, -45.23628789321886] }
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [169.35790923, -45.23190613],
+        [169.3556364, -45.23411482],
+        [169.35399985, -45.2382876],
+        [169.35427273, -45.24151426]
+      ]
+    }
   }
 ]

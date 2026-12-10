@@ -15,7 +15,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": "[{\"imported_at\":\"2026-12-02T05:08:45Z\",\"source\":\"nzgb_gazetteer\",\"source_column\":\"name\",\"source_key_name\":\"feat_id\",\"source_key_value\":121901,\"source_table\":\"nzgb_gaz\",\"source_updated_at\":\"2026-12-02T05:08:45Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [170.0730086658456, -44.220472856312604] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [170.03508887, -44.25260937],
+          [170.08489363, -44.20566587],
+          [170.13107442, -44.19326038],
+          [170.06638117, -44.21333424],
+          [170.03508887, -44.25260937]
+        ]
+      ]
+    }
   },
   {
     "id": "0167a485-13a0-71d1-af7d-9db36bce6eee",
@@ -33,7 +44,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [172.57212736427724, -43.743631741081735] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [172.57337252, -43.76625263],
+          [172.57238709, -43.7530507],
+          [172.57057083, -43.71701528],
+          [172.57253952, -43.7608783],
+          [172.57337252, -43.76625263]
+        ]
+      ]
+    }
   },
   {
     "id": "0167a485-13a0-7a1d-a0c1-c62efea33e06",
@@ -51,7 +73,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.56873262665047, -37.347082165490306] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [175.5826022, -37.36538098],
+          [175.55259381, -37.31745024],
+          [175.54573547, -37.31116675],
+          [175.59325724, -37.3855053],
+          [175.5826022, -37.36538098]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-4870-7826-9f4e-093a889f6ecf",
@@ -69,7 +102,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [170.84190703698349, -42.846193879638875] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [170.80898334, -42.87276444],
+          [170.83353482, -42.85436086],
+          [170.86862574, -42.82454241],
+          [170.84914041, -42.84272959],
+          [170.80898334, -42.87276444]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-4870-791a-917b-cdb5dd0a6df5",
@@ -87,7 +131,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [176.93374770497365, -39.58226313524648] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [176.93372166, -39.58305008],
+          [176.930919, -39.57766633],
+          [176.93392823, -39.5820925],
+          [176.93556557, -39.58519138],
+          [176.93372166, -39.58305008]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-f838-7912-9459-baf341adc9b0",
@@ -105,7 +160,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [170.06543905884234, -44.27879567345728] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [170.08128845, -44.28723237],
+          [170.04174228, -44.27340383],
+          [170.04418383, -44.27227099],
+          [170.06887972, -44.27387809],
+          [170.08128845, -44.28723237]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-f838-746e-bc30-acac5a9d445e",
@@ -123,7 +189,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [176.57042860811228, -38.68147364585908] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [176.56955082, -38.68109916],
+          [176.57029011, -38.6814529],
+          [176.57126835, -38.68146193],
+          [176.5699836, -38.681623],
+          [176.56955082, -38.68109916]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-f838-7d6d-a675-6e900cd2836e",
@@ -141,7 +218,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [169.61839891106644, -45.384905946309004] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [169.63537633, -45.39183424],
+          [169.61015583, -45.39725143],
+          [169.61480573, -45.38552448],
+          [169.6181637, -45.37403037],
+          [169.63537633, -45.39183424]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-f838-733d-b3c1-acbeaabe59a1",
@@ -159,7 +247,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [169.9496467275659, -45.41188430685145] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [169.94610459, -45.41863082],
+          [169.94780234, -45.41191919],
+          [169.9505195, -45.40663654],
+          [169.95106257, -45.41015731],
+          [169.94610459, -45.41863082]
+        ]
+      ]
+    }
   },
   {
     "id": "01554cf4-5950-74d5-897c-e6fe8d426696",
@@ -177,7 +276,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.14562787309316, -41.08571339675569] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [175.14688941, -41.08330837],
+          [175.14881102, -41.08562329],
+          [175.14408302, -41.08814766],
+          [175.14358669, -41.08500185],
+          [175.14688941, -41.08330837]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-f838-7739-a5e2-4d80ce79feff",
@@ -195,7 +305,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [167.11590848304635, -46.07708261209274] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [167.10727483, -46.15991263],
+          [167.11243887, -46.13762055],
+          [167.09925395, -45.9783503],
+          [167.14905398, -46.10704433],
+          [167.10727483, -46.15991263]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-f838-7dcc-97ab-4a974f2cdd7c",
@@ -213,7 +334,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [169.903472729331, -45.545364588650585] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [169.86007116, -45.54883347],
+          [169.92088857, -45.52228917],
+          [169.93870999, -45.53100501],
+          [169.92099423, -45.55817824],
+          [169.86007116, -45.54883347]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-f838-758c-92a8-4f4640c20254",
@@ -231,7 +363,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [168.09948198723254, -45.17148550997449] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [168.09693249, -45.16641534],
+          [168.10013172, -45.16977344],
+          [168.10000582, -45.17411604],
+          [168.09896416, -45.17137474],
+          [168.09693249, -45.16641534]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-f838-7aee-9560-44903dca7474",
@@ -249,7 +392,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [172.61061661217687, -41.08651297191406] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [172.60848956, -41.085667],
+          [172.61084896, -41.08541019],
+          [172.61302495, -41.08704729],
+          [172.60979115, -41.0875378],
+          [172.60848956, -41.085667]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-f838-7eee-bcef-11b95cfbe952",
@@ -267,7 +421,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.64442519052264, -39.143901395896805] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [175.64553682, -39.14520886],
+          [175.6441874, -39.14427944],
+          [175.64260304, -39.14328967],
+          [175.64503497, -39.14326193],
+          [175.64553682, -39.14520886]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-f838-75f5-b9ea-cb93bcca22e2",
@@ -276,7 +441,7 @@
     "t50_fid": 5008236,
     "type": "lake",
     "subtype": null,
-    "name": "\u014ct\u014dp\u014dtehetehe Lake",
+    "name": "Ōtōpōtehetehe Lake",
     "group_name": null,
     "sub_group_name": null,
     "height": null,
@@ -285,7 +450,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [178.1393930283137, -37.61505529680588] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [178.13829726, -37.61517266],
+          [178.14039325, -37.61477296],
+          [178.13965435, -37.61546504],
+          [178.13893158, -37.61581447],
+          [178.13829726, -37.61517266]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c714-f838-79e6-bce1-001242ab4046",
@@ -303,7 +479,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.33670573210784, -36.66203819564419] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [174.33678196, -36.66228747],
+          [174.33618564, -36.6618905],
+          [174.33677273, -36.66188202],
+          [174.33714401, -36.66221428],
+          [174.33678196, -36.66228747]
+        ]
+      ]
+    }
   },
   {
     "id": "01461d16-4fe0-70ff-89ea-379737592330",
@@ -321,7 +508,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [166.61245585683352, -48.02985642256382] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [166.61251129, -48.02980053],
+          [166.61255137, -48.0298925],
+          [166.61235837, -48.0298815],
+          [166.61236337, -48.0298235],
+          [166.61251129, -48.02980053]
+        ]
+      ]
+    }
   },
   {
     "id": "013a2c1f-aba0-720a-bd40-0e0707da9b97",
@@ -339,7 +537,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [-177.93350200615922, -29.262791271818486] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [-177.9337011, -29.2626315],
+          [-177.93335818, -29.2625671],
+          [-177.93327574, -29.2628247],
+          [-177.93354592, -29.26303782],
+          [-177.9337011, -29.2626315]
+        ]
+      ]
+    }
   },
   {
     "id": "013a2c17-dba0-7046-bb1c-db8228d665fa",
@@ -357,7 +566,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [173.7828118634854, -40.9834381154944] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [173.79536646550264, -40.97989806962014],
+          [173.79117610000503, -40.9842689599996],
+          [173.78318014000308, -40.987679900000785],
+          [173.77417923000007, -40.985755649998346],
+          [173.79536646550264, -40.97989806962014]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c720-b038-7809-aa84-8d30dde9e3c3",
@@ -375,7 +595,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.14562123853437, -41.73552470578851] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [174.14902514, -41.73869053],
+          [174.14132701, -41.73335565],
+          [174.14422274, -41.73304352],
+          [174.14989624, -41.73726233],
+          [174.14902514, -41.73869053]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c720-b038-7e46-9d1d-b81b518d0a77",
@@ -393,7 +624,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [170.28162803522997, -44.99229962105145] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [170.2814749, -44.99214672],
+          [170.28160102, -44.99207276],
+          [170.28179813, -44.99230584],
+          [170.28159604, -44.99253345],
+          [170.2814749, -44.99214672]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c720-b038-717a-8f3e-8321f9b2d78b",
@@ -411,7 +653,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [177.9004354804973, -38.34372807856547] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [177.90033805, -38.34371572],
+          [177.90044646, -38.34364341],
+          [177.90058125, -38.34367102],
+          [177.90042678, -38.34382288],
+          [177.90033805, -38.34371572]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c720-b038-7d4f-b3a1-b32d1a4e7e3c",
@@ -429,7 +682,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [174.04374075718053, -41.53042631513332] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [174.04128288, -41.52865476],
+          [174.04591901, -41.53225807],
+          [174.04142056, -41.53147725],
+          [174.0416584, -41.53019092],
+          [174.04128288, -41.52865476]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c720-b038-79ca-8f8c-3e3647ebf17c",
@@ -447,7 +711,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [172.80863250274598, -42.69753511914062] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [172.81054092, -42.69855511],
+          [172.80874234, -42.69851458],
+          [172.80762306, -42.69629352],
+          [172.80819719, -42.69651059],
+          [172.81054092, -42.69855511]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c720-b038-745d-94e3-79837db9f5d5",
@@ -465,7 +740,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [173.32889418232838, -41.20295007101161] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [173.32467673, -41.20329539],
+          [173.33075427, -41.19983894],
+          [173.33287464, -41.20343248],
+          [173.32603832, -41.20563785],
+          [173.32467673, -41.20329539]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c720-b038-7d2f-a390-4f03456b8833",
@@ -483,7 +769,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [175.57847279872283, -40.38682665805523] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [175.57690925, -40.38688054],
+          [175.5779839, -40.38657357],
+          [175.57927248, -40.3861609],
+          [175.5802086, -40.38679047],
+          [175.57690925, -40.38688054]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c720-b038-751d-8464-594fc59aca6e",
@@ -501,7 +798,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [176.61677591107667, -39.9510161550178] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [176.61603688, -39.95080398],
+          [176.61648262, -39.95045807],
+          [176.61751607, -39.95122089],
+          [176.61705991, -39.9515755],
+          [176.61603688, -39.95080398]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c720-b038-7493-99f7-0685c6f6a39f",
@@ -519,7 +827,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [170.4459005336014, -45.36436548219176] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [170.44749373, -45.36245632],
+          [170.4481434, -45.36501029],
+          [170.44434988, -45.36631434],
+          [170.44435554, -45.36292509],
+          [170.44749373, -45.36245632]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c720-b038-7ab8-a42a-d0acc9802aac",
@@ -537,7 +856,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [172.16627165593945, -43.69341047584371] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [172.16925829, -43.69067794],
+          [172.16596357, -43.69428728],
+          [172.16356852, -43.69598148],
+          [172.16837353, -43.69086381],
+          [172.16925829, -43.69067794]
+        ]
+      ]
+    }
   },
   {
     "id": "0151c76c-72c0-701f-b6d7-ced9448ce98e",
@@ -555,7 +885,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [-176.43613796399606, -43.97341282410619] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [-176.4432072, -43.98427249],
+          [-176.43243839, -43.97886639],
+          [-176.43778236, -43.96265749],
+          [-176.4310952, -43.97685459],
+          [-176.4432072, -43.98427249]
+        ]
+      ]
+    }
   },
   {
     "id": "0167a48b-0af8-7983-b05b-da11a5604db5",
@@ -573,7 +914,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": "[{\"imported_at\":\"2026-12-02T05:03:43Z\",\"source\":\"nzgb_gazetteer\",\"source_column\":\"name\",\"source_key_name\":\"feat_id\",\"source_key_value\":108474,\"source_table\":\"nzgb_gaz\",\"source_updated_at\":\"2026-12-02T05:03:43Z\",\"table_column\":\"name\"}]",
-    "geometry": { "type": "Point", "coordinates": [171.87912984600402, -41.97683111942868] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [171.94384848, -41.85007431],
+          [171.88919911, -41.99428541],
+          [171.88289346, -42.12652744],
+          [171.87940219, -42.00596967],
+          [171.94384848, -41.85007431]
+        ]
+      ]
+    }
   },
   {
     "id": "0167a48b-0af8-7fa7-8f99-fdbcdf2425a2",
@@ -591,7 +943,18 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": "[{\"imported_at\":\"2026-12-02T05:03:43Z\",\"source\":\"nzgb_gazetteer\",\"source_column\":\"name\",\"source_key_name\":\"feat_id\",\"source_key_value\":100214,\"source_table\":\"nzgb_gaz\",\"source_updated_at\":\"2026-12-02T05:03:43Z\",\"table_column\":null}]",
-    "geometry": { "type": "Point", "coordinates": [176.41360906693046, -40.58482637027769] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [176.41666362, -40.60899514],
+          [176.39934782, -40.56204368],
+          [176.38976689, -40.54303096],
+          [176.40120494, -40.5628578],
+          [176.41666362, -40.60899514]
+        ]
+      ]
+    }
   },
   {
     "id": "019679be-1ea8-7ab1-abbe-4b67149dbcdc",
@@ -609,6 +972,17 @@
     "temperature_indicator": null,
     "theme": "land_cover",
     "metadata": null,
-    "geometry": { "type": "Point", "coordinates": [177.27084883103612, -37.99630741500773] }
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [177.27845617, -38.00089871],
+          [177.2739574, -37.99938665],
+          [177.26035101, -37.99628591],
+          [177.26730082, -37.99568502],
+          [177.27845617, -38.00089871]
+        ]
+      ]
+    }
   }
 ]
