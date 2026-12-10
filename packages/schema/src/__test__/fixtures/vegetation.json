@@ -1,0 +1,57 @@
+[
+  {
+    "id": "01511d94-be10-7d6f-ad92-c0711724be19",
+    "created_at": "2015-11-19T02:31:06Z",
+    "updated_at": "2025-03-06T18:01:33Z",
+    "t50_fid": 4943108,
+    "type": "exotic",
+    "subtype": "coniferous",
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [175.98620729077214, -38.05539929159576] }
+  },
+  {
+    "id": "01511d94-be10-7a0e-b6f0-de0dbb6c9444",
+    "created_at": "2015-11-19T02:31:06Z",
+    "updated_at": "2025-03-06T18:01:33Z",
+    "t50_fid": 4943144,
+    "type": "exotic",
+    "subtype": "non-coniferous",
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [172.64999843045837, -43.276757398531146] }
+  },
+  {
+    "id": "01511d9d-f188-7ab7-9bf0-def301bc8a6e",
+    "created_at": "2015-11-19T02:41:09Z",
+    "updated_at": "2025-01-24T01:35:22Z",
+    "t50_fid": 5064720,
+    "type": "native",
+    "subtype": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [169.02736986409042, -45.546519996224866] }
+  },
+  {
+    "id": "01511d9e-9980-7d92-a3ba-11124d980fdd",
+    "created_at": "2015-11-19T02:41:52Z",
+    "updated_at": "2021-02-19T06:26:59Z",
+    "t50_fid": 5201896,
+    "type": "scattered_scrub",
+    "subtype": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [169.5926621479021, -44.75980369881771] }
+  },
+  {
+    "id": "01511da1-73f8-7b13-b2c9-60f1617df82d",
+    "created_at": "2015-11-19T02:44:59Z",
+    "updated_at": "2023-08-18T00:30:50Z",
+    "t50_fid": 5241851,
+    "type": "scrub",
+    "subtype": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [176.0672129382029, -40.01112206722534] }
+  }
+]

@@ -27,7 +27,9 @@
   "scripts": {
     "check": "tsp format --check \"src/**/*.tsp\"",
     "format": "tsp format \"src/**/*.tsp\"",
-    "bundle": "tsp compile . && (cd ../../schema && oxfmt .) && oxfmt src"
+    "bundle": "tsp compile . && (cd ../../schema && oxfmt .) && oxfmt src",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "update-fixtures": "node src/__test__/update.fixtures.ts"
   },
   "devDependencies": {
     "@linzjs/typespec-emitter": "^0.1.0",

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "01511d9d-4990-7771-94d4-cb8578053805",
+    "created_at": "2015-11-19T02:40:26Z",
+    "updated_at": "2021-02-19T06:27:34Z",
+    "t50_fid": 5192733,
+    "type": "aerodrome",
+    "subtype": "grass",
+    "status": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [168.8966224448652, -46.15693764367911] }
+  },
+  {
+    "id": "01511d9d-4990-7c35-bc8e-0827c5b4d254",
+    "created_at": "2015-11-19T02:40:26Z",
+    "updated_at": "2021-02-19T06:27:34Z",
+    "t50_fid": 5192728,
+    "type": "aerodrome",
+    "subtype": "sealed",
+    "status": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [167.6523745776212, -45.5329914560991] }
+  },
+  {
+    "id": "01511d9d-4990-7962-a885-a85fdfec105e",
+    "created_at": "2015-11-19T02:40:26Z",
+    "updated_at": "2022-06-29T01:55:23Z",
+    "t50_fid": 5192742,
+    "type": "airport",
+    "subtype": "grass",
+    "status": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [171.08554088118305, -44.9692232489079] }
+  },
+  {
+    "id": "01511d9d-4990-7e0c-8de6-bce4908be1db",
+    "created_at": "2015-11-19T02:40:26Z",
+    "updated_at": "2021-02-19T06:27:34Z",
+    "t50_fid": 5192727,
+    "type": "airport",
+    "subtype": "sealed",
+    "status": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [168.31549108249786, -46.41467913747316] }
+  },
+  {
+    "id": "01511d9d-4990-7862-8fa6-0dff87649cbf",
+    "created_at": "2015-11-19T02:40:26Z",
+    "updated_at": "2021-02-19T06:27:34Z",
+    "t50_fid": 5193258,
+    "type": "airstrip",
+    "subtype": "grass",
+    "status": "disused",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [168.26786553987787, -45.559673299647926] }
+  },
+  {
+    "id": "01511d9d-4990-7cd9-a54e-6755e253da85",
+    "created_at": "2015-11-19T02:40:26Z",
+    "updated_at": "2021-02-19T06:27:34Z",
+    "t50_fid": 5192729,
+    "type": "airstrip",
+    "subtype": "grass",
+    "status": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [167.8062431231044, -45.49052197793206] }
+  },
+  {
+    "id": "01511d9d-4990-7fd2-989d-0cfd788451b6",
+    "created_at": "2015-11-19T02:40:26Z",
+    "updated_at": "2021-02-19T06:27:34Z",
+    "t50_fid": 5192947,
+    "type": "airstrip",
+    "subtype": "sealed",
+    "status": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [171.84808445198107, -42.044854191827284] }
+  },
+  {
+    "id": "01a0f49b-db10-7ce5-9d13-f124ead583d2",
+    "created_at": "2026-09-30T23:17:30Z",
+    "updated_at": "2026-09-30T23:17:30Z",
+    "t50_fid": 8552704,
+    "type": null,
+    "subtype": "grass",
+    "status": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [172.38150044399836, -43.013225192370484] }
+  }
+]

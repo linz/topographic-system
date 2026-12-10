@@ -1,0 +1,35 @@
+[
+  {
+    "id": "0151c62a-1368-7639-9865-da8c9d535d3d",
+    "created_at": "2015-12-21T20:10:25Z",
+    "updated_at": "2015-12-21T20:10:25Z",
+    "t50_fid": 2333204,
+    "type": "ford",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [167.8878902, -46.16882756] }
+  },
+  {
+    "id": "01554cf0-deb0-713b-a1e4-126bc99276bc",
+    "created_at": "2016-06-14T03:25:02Z",
+    "updated_at": "2023-11-21T02:17:02Z",
+    "t50_fid": 6236338,
+    "type": "ford",
+    "name": "Evans Crossing",
+    "theme": "transport",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [171.04165311, -44.39820772] }
+  },
+  {
+    "id": "014f4de7-1ce0-70e6-8b4b-0c825fe7c9e3",
+    "created_at": "2015-08-21T01:37:16Z",
+    "updated_at": "2015-08-21T01:37:16Z",
+    "t50_fid": 2424093,
+    "type": "helipad",
+    "name": null,
+    "theme": "transport",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [168.35405734, -46.43997212] }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "0151c730-bd98-788e-9714-f2a21f7e35c5",
+    "created_at": "2015-12-22T00:57:19Z",
+    "updated_at": "2015-12-22T00:57:19Z",
+    "t50_fid": 3325679,
+    "type": "rock",
+    "subtype": null,
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [166.65488863, -46.19824233] }
+  },
+  {
+    "id": "0151c730-bd98-77cd-9a24-1bfd04c9c9f8",
+    "created_at": "2015-12-22T00:57:19Z",
+    "updated_at": "2015-12-22T00:57:19Z",
+    "t50_fid": 3325709,
+    "type": "rock",
+    "subtype": null,
+    "name": "Tarewai Rock",
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [166.6230264, -46.08279333] }
+  }
+]

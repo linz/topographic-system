@@ -1,0 +1,12 @@
+[
+  {
+    "id": "01511d9f-9f38-78c5-9061-eafc61ffa759",
+    "created_at": "2015-11-19T02:42:59Z",
+    "updated_at": "2022-09-23T04:27:54Z",
+    "t50_fid": 3339015,
+    "type": "shelter_belt",
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [176.51631049828134, -38.34947528869485] }
+  }
+]

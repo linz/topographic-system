@@ -1,0 +1,15 @@
+[
+  {
+    "id": "016c077c-9588-76c4-b6b7-e9f5d2fb467a",
+    "created_at": "2019-07-18T23:48:21Z",
+    "updated_at": "2019-07-18T23:48:21Z",
+    "t50_fid": 7661065,
+    "type": "beaconed",
+    "code": "A0DC",
+    "elevation": 1544,
+    "name": "MT WILMOT",
+    "theme": "relief",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [167.17843457, -45.51402832] }
+  }
+]
