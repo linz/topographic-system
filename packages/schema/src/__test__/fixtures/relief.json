@@ -1,0 +1,38 @@
+[
+  {
+    "id": "0151c726-6910-7ed6-9d84-8d5ce52b2d15",
+    "created_at": "2015-12-22T00:46:02Z",
+    "updated_at": "2021-02-19T06:21:47Z",
+    "t50_fid": 5177476,
+    "type": "rapid",
+    "name": null,
+    "height": null,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [174.88846462437624, -39.257901461526686] }
+  },
+  {
+    "id": "0151c726-6910-72d6-9903-51bebe406e03",
+    "created_at": "2015-12-22T00:46:02Z",
+    "updated_at": "2021-02-19T06:21:47Z",
+    "t50_fid": 5177522,
+    "type": "rapid",
+    "name": "White Rapid",
+    "height": null,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [177.72829926324644, -37.9293483993328] }
+  },
+  {
+    "id": "0151c74d-c348-7e69-aaf6-1c6b7dd94636",
+    "created_at": "2015-12-22T01:29:01Z",
+    "updated_at": "2021-02-19T06:34:21Z",
+    "t50_fid": 5377197,
+    "type": "waterfall",
+    "name": "Alice Falls",
+    "height": 56.0,
+    "theme": "relief",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [167.44253481234057, -44.975517451987656] }
+  }
+]

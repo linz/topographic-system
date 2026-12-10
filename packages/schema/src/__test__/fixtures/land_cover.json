@@ -1,0 +1,101 @@
+[
+  {
+    "id": "0151c63d-4d48-7b02-9ab2-7ffefdc2e067",
+    "created_at": "2015-12-21T20:31:25Z",
+    "updated_at": "2025-01-02T17:40:15Z",
+    "t50_fid": 4982867,
+    "type": "ice",
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [169.98431484271583, -43.6773028434732] }
+  },
+  {
+    "id": "0151c71a-ad28-7beb-a59d-3a150720ca14",
+    "created_at": "2015-12-22T00:33:13Z",
+    "updated_at": "2021-02-19T06:18:47Z",
+    "t50_fid": 5062174,
+    "type": "moraine",
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [168.38087863563874, -44.48254243778269] }
+  },
+  {
+    "id": "0151c71a-eba8-7509-ba45-d93583e7b30e",
+    "created_at": "2015-12-22T00:33:29Z",
+    "updated_at": "2021-02-19T06:19:50Z",
+    "t50_fid": 5062419,
+    "type": "moraine_wall",
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [170.18226385391293, -43.65140432744573] }
+  },
+  {
+    "id": "0151c71b-9f58-7299-a89f-0c5db4111192",
+    "created_at": "2015-12-22T00:34:15Z",
+    "updated_at": "2023-11-21T02:24:11Z",
+    "t50_fid": 5062653,
+    "type": "mud",
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [174.83484386899318, -37.02992769587901] }
+  },
+  {
+    "id": "0162dc01-f2d0-710a-9a4c-7ae604fd16b0",
+    "created_at": "2018-04-19T03:45:38Z",
+    "updated_at": "2025-01-02T20:34:19Z",
+    "t50_fid": 5196115,
+    "type": "sand",
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [173.08112233474992, -34.89130520900487] }
+  },
+  {
+    "id": "0151c735-de18-7b61-8ba4-9b147300dc82",
+    "created_at": "2015-12-22T01:02:55Z",
+    "updated_at": "2021-02-19T06:26:31Z",
+    "t50_fid": 5229638,
+    "type": "scree",
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [170.2004772932315, -43.676286551146845] }
+  },
+  {
+    "id": "0151c737-1e68-737a-984a-82b583e57d03",
+    "created_at": "2015-12-22T01:04:17Z",
+    "updated_at": "2025-01-02T21:01:08Z",
+    "t50_fid": 5333884,
+    "type": "shingle",
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [170.35796005882258, -44.22161198877642] }
+  },
+  {
+    "id": "0151c73c-df10-7c83-9e1a-d5fe15ae31b1",
+    "created_at": "2015-12-22T01:10:34Z",
+    "updated_at": "2025-01-02T21:44:22Z",
+    "t50_fid": 5365545,
+    "type": "swamp",
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [175.14452622747666, -37.35978965966727] }
+  },
+  {
+    "id": "0151c73c-df10-7c18-95b5-97a7096ccd47",
+    "created_at": "2015-12-22T01:10:34Z",
+    "updated_at": "2025-12-04T09:50:26Z",
+    "t50_fid": 5365553,
+    "type": "swamp",
+    "name": "Teviot Swamp",
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [169.64909480927437, -45.6392106148812] }
+  }
+]

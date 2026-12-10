@@ -1,0 +1,86 @@
+[
+  {
+    "id": "01511d97-0418-7080-a74d-1f8092836955",
+    "created_at": "2015-11-19T02:33:35Z",
+    "updated_at": "2025-01-02T18:07:23Z",
+    "t50_fid": 5059532,
+    "type": "mangrove",
+    "subtype": null,
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [174.43986609696395, -36.560163184005695] }
+  },
+  {
+    "id": "0151c727-b130-7233-ac4d-569ad71d5fa1",
+    "created_at": "2015-12-22T00:47:26Z",
+    "updated_at": "2021-02-19T06:22:24Z",
+    "t50_fid": 5177650,
+    "type": "reef",
+    "subtype": null,
+    "name": "Okaparu Reef",
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [176.36143644469925, -37.58215316372415] }
+  },
+  {
+    "id": "0151c727-b130-747e-bf61-c69279f14cb6",
+    "created_at": "2015-12-22T00:47:26Z",
+    "updated_at": "2021-02-19T06:22:24Z",
+    "t50_fid": 5177657,
+    "type": "reef",
+    "subtype": null,
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [168.26350558158347, -47.062886540220454] }
+  },
+  {
+    "id": "0151c730-ec78-7ebd-9dac-4e9867a51025",
+    "created_at": "2015-12-22T00:57:31Z",
+    "updated_at": "2025-01-02T20:17:58Z",
+    "t50_fid": 5186472,
+    "type": "rock",
+    "subtype": null,
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [178.09757331199995, -37.54456173982318] }
+  },
+  {
+    "id": "0151c730-ec78-7df1-b29f-5ebc118f6261",
+    "created_at": "2015-12-22T00:57:31Z",
+    "updated_at": "2025-01-02T20:17:58Z",
+    "t50_fid": 5186487,
+    "type": "rock",
+    "subtype": null,
+    "name": "Jonkers Rock",
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [174.42956137295775, -36.85490482076097] }
+  },
+  {
+    "id": "0151c738-2fd8-756b-be5e-2b4590591cf9",
+    "created_at": "2015-12-22T01:05:27Z",
+    "updated_at": "2021-02-19T06:27:46Z",
+    "t50_fid": 5362038,
+    "type": "shoal",
+    "subtype": null,
+    "name": "Columbia Bank/Te Nuku-o-Mourea",
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [172.6606316157522, -34.41999726196426] }
+  },
+  {
+    "id": "0151c738-2fd8-779a-979d-1e8d801ff18b",
+    "created_at": "2015-12-22T01:05:27Z",
+    "updated_at": "2021-02-19T06:27:46Z",
+    "t50_fid": 5362043,
+    "type": "shoal",
+    "subtype": null,
+    "name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [168.10483877797836, -47.13543405418126] }
+  }
+]

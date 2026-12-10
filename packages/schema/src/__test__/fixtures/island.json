@@ -1,0 +1,54 @@
+[
+  {
+    "id": "0151c712-21a8-7aef-93e2-f27a91fca35a",
+    "created_at": "2015-12-22T00:23:53Z",
+    "updated_at": "2025-01-02T17:44:00Z",
+    "t50_fid": 4986322,
+    "type": "island",
+    "name": "Anchor Island",
+    "group_name": null,
+    "sub_group_name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [166.5200316529605, -45.756937658230804] }
+  },
+  {
+    "id": "0151c712-21a8-727d-9052-8b59c58b46b3",
+    "created_at": "2015-12-22T00:23:53Z",
+    "updated_at": "2025-01-02T17:44:00Z",
+    "t50_fid": 4986326,
+    "type": "island",
+    "name": null,
+    "group_name": null,
+    "sub_group_name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [170.53834409550666, -43.71865543997488] }
+  },
+  {
+    "id": "0151c712-21a8-75ce-b004-25d802b10a5b",
+    "created_at": "2015-12-22T00:23:53Z",
+    "updated_at": "2025-01-02T17:44:00Z",
+    "t50_fid": 4986346,
+    "type": "island",
+    "name": "Motukawanui Island",
+    "group_name": "Cavalli Islands",
+    "sub_group_name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [173.9425243121924, -35.000081167868366] }
+  },
+  {
+    "id": "0151c712-21a8-7b4b-a652-992d415d4aa7",
+    "created_at": "2015-12-22T00:23:53Z",
+    "updated_at": "2025-01-02T17:44:00Z",
+    "t50_fid": 4986416,
+    "type": "island",
+    "name": null,
+    "group_name": "Rough Island",
+    "sub_group_name": null,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [173.12485294573992, -41.27551127862092] }
+  }
+]

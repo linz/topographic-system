@@ -1,0 +1,13 @@
+[
+  {
+    "id": "0175d411-f0f8-7c96-80a0-dcb441d5e752",
+    "created_at": "2020-11-17T02:39:07Z",
+    "updated_at": "2025-04-28T00:37:43Z",
+    "t50_fid": 659044,
+    "type": "coastline",
+    "elevation": 0,
+    "theme": "land_cover",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [177.38143776352774, -37.9751402510751] }
+  }
+]

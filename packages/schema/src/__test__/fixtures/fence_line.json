@@ -1,0 +1,12 @@
+[
+  {
+    "id": "01511d97-0fd0-7680-9e58-efc811cd96db",
+    "created_at": "2015-11-19T02:33:38Z",
+    "updated_at": "2015-11-19T02:33:38Z",
+    "t50_fid": 1399397,
+    "type": "fence",
+    "theme": "structures",
+    "metadata": null,
+    "geometry": { "type": "Point", "coordinates": [169.27298772779224, -45.06030602552738] }
+  }
+]
