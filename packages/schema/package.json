@@ -34,7 +34,8 @@
   "devDependencies": {
     "@linzjs/typespec-emitter": "^0.1.0",
     "@types/node": "^24.10.0",
-    "@typespec/compiler": "^1.11.0"
+    "@typespec/compiler": "^1.11.0",
+    "p-limit": "^7.3.0"
   },
   "dependencies": {
     "@typespec/json-schema": "^1.11.0",

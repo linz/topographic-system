@@ -1,0 +1,214 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "0151c5f0-5df8-730a-b22b-e5ae12c6ff68",
+      "geometry": { "type": "Point", "coordinates": [166.628888, -46.143312] },
+      "properties": {
+        "id": "0151c5f0-5df8-730a-b22b-e5ae12c6ff68",
+        "created_at": "2015-12-21T19:07:23Z",
+        "updated_at": "2015-12-21T19:07:23Z",
+        "t50_fid": 605152,
+        "type": "cemetery",
+        "subtype": null,
+        "elevation": null,
+        "name": null,
+        "orientation": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [166.62886, -46.143314, 166.628891, -46.143307]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c5f0-5df8-7449-bb29-c65fa4fb1678",
+      "geometry": { "type": "Point", "coordinates": [168.876255, -46.655087] },
+      "properties": {
+        "id": "0151c5f0-5df8-7449-bb29-c65fa4fb1678",
+        "created_at": "2015-12-21T19:07:23Z",
+        "updated_at": "2019-04-14T22:01:01Z",
+        "t50_fid": 605175,
+        "type": "cemetery",
+        "subtype": null,
+        "elevation": null,
+        "name": "SS Tararua graves",
+        "orientation": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [168.876251, -46.65509, 168.876282, -46.655087]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62a-9450-7e76-8a23-8abf4a099279",
+      "geometry": { "type": "Point", "coordinates": [173.994287, -41.862489] },
+      "properties": {
+        "id": "0151c62a-9450-7e76-8a23-8abf4a099279",
+        "created_at": "2015-12-21T20:10:58Z",
+        "updated_at": "2015-12-21T20:10:58Z",
+        "t50_fid": 2334368,
+        "type": "fumarole",
+        "subtype": null,
+        "elevation": null,
+        "name": null,
+        "orientation": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [173.994263, -41.862495, 173.994293, -41.862488]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c730-7b30-7bef-bc7c-239b56d9b4af",
+      "geometry": { "type": "Point", "coordinates": [167.30891, -46.196095] },
+      "properties": {
+        "id": "0151c730-7b30-7bef-bc7c-239b56d9b4af",
+        "created_at": "2015-12-22T00:57:02Z",
+        "updated_at": "2020-06-10T00:50:39Z",
+        "t50_fid": 3327011,
+        "type": "rock_outcrop",
+        "subtype": "large_boulder",
+        "elevation": 692,
+        "name": "Luncheon Rock",
+        "orientation": 0,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [167.308884, -46.196102, 167.308914, -46.196095]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c730-7b30-7245-b226-1d4182f567d8",
+      "geometry": { "type": "Point", "coordinates": [166.984246, -45.742781] },
+      "properties": {
+        "id": "0151c730-7b30-7245-b226-1d4182f567d8",
+        "created_at": "2015-12-22T00:57:02Z",
+        "updated_at": "2020-06-10T00:50:39Z",
+        "t50_fid": 3327029,
+        "type": "rock_outcrop",
+        "subtype": "large_boulder",
+        "elevation": 0,
+        "name": null,
+        "orientation": 3,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [166.984222, -45.742783, 166.984253, -45.742775]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c730-7b30-77c6-93c7-8d6890a052fe",
+      "geometry": { "type": "Point", "coordinates": [167.20168, -46.050338] },
+      "properties": {
+        "id": "0151c730-7b30-77c6-93c7-8d6890a052fe",
+        "created_at": "2015-12-22T00:57:02Z",
+        "updated_at": "2020-06-10T00:50:39Z",
+        "t50_fid": 3327027,
+        "type": "rock_outcrop",
+        "subtype": "large_rock_outcrop",
+        "elevation": 0,
+        "name": null,
+        "orientation": 29,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [167.201675, -46.050339, 167.201706, -46.050331]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c730-7b30-772d-b35e-fadb8cef4508",
+      "geometry": { "type": "Point", "coordinates": [167.651097, -47.224356] },
+      "properties": {
+        "id": "0151c730-7b30-772d-b35e-fadb8cef4508",
+        "created_at": "2015-12-22T00:57:02Z",
+        "updated_at": "2020-06-10T00:50:39Z",
+        "t50_fid": 3327079,
+        "type": "rock_outcrop",
+        "subtype": "large_rock_outcrop",
+        "elevation": 0,
+        "name": "Pigeon House",
+        "orientation": 2,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [167.651093, -47.224358, 167.651123, -47.22435]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c730-7b30-79f9-89c2-53480357f34e",
+      "geometry": { "type": "Point", "coordinates": [167.31721, -46.183674] },
+      "properties": {
+        "id": "0151c730-7b30-79f9-89c2-53480357f34e",
+        "created_at": "2015-12-22T00:57:02Z",
+        "updated_at": "2020-06-10T00:50:39Z",
+        "t50_fid": 3327012,
+        "type": "rock_outcrop",
+        "subtype": "small_rock_outcrop",
+        "elevation": 0,
+        "name": null,
+        "orientation": 0,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [167.317184, -46.183674, 167.317215, -46.18367]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c730-7b30-729f-a1df-32289fa9ebbf",
+      "geometry": { "type": "Point", "coordinates": [169.88318, -46.234187] },
+      "properties": {
+        "id": "0151c730-7b30-729f-a1df-32289fa9ebbf",
+        "created_at": "2015-12-22T00:57:02Z",
+        "updated_at": "2020-06-10T00:50:39Z",
+        "t50_fid": 3327107,
+        "type": "rock_outcrop",
+        "subtype": "small_rock_outcrop",
+        "elevation": 0,
+        "name": "Two Stone Hill",
+        "orientation": 3,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [169.883179, -46.234188, 169.883194, -46.23418]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c73c-3330-76d8-8bdf-d09e47170006",
+      "geometry": { "type": "Point", "coordinates": [166.933228, -46.205281] },
+      "properties": {
+        "id": "0151c73c-3330-76d8-8bdf-d09e47170006",
+        "created_at": "2015-12-22T01:09:50Z",
+        "updated_at": "2015-12-22T01:09:50Z",
+        "t50_fid": 3504003,
+        "type": "swamp",
+        "subtype": null,
+        "elevation": null,
+        "name": null,
+        "orientation": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [166.933212, -46.205288, 166.933228, -46.20528]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c73c-3330-7224-b64e-25d1e6a378e0",
+      "geometry": { "type": "Point", "coordinates": [169.89579, -44.297471] },
+      "properties": {
+        "id": "0151c73c-3330-7224-b64e-25d1e6a378e0",
+        "created_at": "2015-12-22T01:09:50Z",
+        "updated_at": "2015-12-22T01:09:50Z",
+        "t50_fid": 3504784,
+        "type": "swamp",
+        "subtype": null,
+        "elevation": null,
+        "name": "Maori Swamp",
+        "orientation": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [169.895782, -44.297478, 169.895813, -44.29747]
+    }
+  ]
+}

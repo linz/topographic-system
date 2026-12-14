@@ -1,0 +1,1571 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-7630-aaec-701c7a4bb9e0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.314621, -46.349543],
+            [168.318552, -46.349543],
+            [168.318552, -46.34532],
+            [168.314621, -46.34532],
+            [168.314621, -46.349543]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-7630-aaec-701c7a4bb9e0",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6124699,
+        "type": "building",
+        "subtype": "abattoir",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.314621, -46.349545, 168.318558, -46.345314]
+    },
+    {
+      "type": "Feature",
+      "id": "017bc806-ccb0-723d-accb-2172b3f5247e",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.830134, -37.973455],
+            [176.832579, -37.973455],
+            [176.832579, -37.971742],
+            [176.830134, -37.971742],
+            [176.830134, -37.973455]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "017bc806-ccb0-723d-accb-2172b3f5247e",
+        "created_at": "2021-09-09T00:48:14Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 8066972,
+        "type": "building",
+        "subtype": "abattoir",
+        "status": null,
+        "name": "EastPack Limited",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.830109, -37.973461, 176.832581, -37.971741]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3340-7da6-b331-31136424ce0a",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-176.640417, -44.075211],
+            [-176.639828, -44.075211],
+            [-176.639828, -44.074784],
+            [-176.640417, -44.074784],
+            [-176.640417, -44.075211]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "014f4eb1-3340-7da6-b331-31136424ce0a",
+        "created_at": "2015-08-21T05:18:00Z",
+        "updated_at": "2015-08-21T05:18:00Z",
+        "t50_fid": 5454278,
+        "type": "building",
+        "subtype": "camp",
+        "status": null,
+        "name": "Taiko Camp",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.640442, -44.075218, -176.639801, -44.074783]
+    },
+    {
+      "type": "Feature",
+      "id": "015a3668-6e10-722d-9316-abf84b5304a3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.840093, -39.678935],
+            [176.840874, -39.678935],
+            [176.840874, -39.678518],
+            [176.840093, -39.678518],
+            [176.840093, -39.678935]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015a3668-6e10-722d-9316-abf84b5304a3",
+        "created_at": "2017-02-13T07:38:18Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6322332,
+        "type": "building",
+        "subtype": "camp",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.840088, -39.678936, 176.840881, -39.678516]
+    },
+    {
+      "type": "Feature",
+      "id": "015fc783-ab80-727d-a345-4c340a4a458f",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.331396, -35.807839],
+            [174.333973, -35.807839],
+            [174.333973, -35.806297],
+            [174.331396, -35.806297],
+            [174.331396, -35.807839]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015fc783-ab80-727d-a345-4c340a4a458f",
+        "created_at": "2017-11-17T01:06:56Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6564254,
+        "type": "building",
+        "subtype": "cement_works",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.33139, -35.807842, 174.334, -35.806293]
+    },
+    {
+      "type": "Feature",
+      "id": "015a3668-6e10-70ee-8fa8-ef50c62d68ea",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [172.68077, -43.606953],
+            [172.681256, -43.606953],
+            [172.681256, -43.606735],
+            [172.68077, -43.606735],
+            [172.68077, -43.606953]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015a3668-6e10-70ee-8fa8-ef50c62d68ea",
+        "created_at": "2017-02-13T07:38:18Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6318834,
+        "type": "building",
+        "subtype": "church",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.680756, -43.606953, 172.681259, -43.606735]
+    },
+    {
+      "type": "Feature",
+      "id": "015a3668-6e10-76e5-85c5-0a80a719489d",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.839575, -39.641805],
+            [176.840052, -39.641805],
+            [176.840052, -39.641374],
+            [176.839575, -39.641374],
+            [176.839575, -39.641805]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015a3668-6e10-76e5-85c5-0a80a719489d",
+        "created_at": "2017-02-13T07:38:18Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6322515,
+        "type": "building",
+        "subtype": "church",
+        "status": null,
+        "name": "St Matthew's",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.839569, -39.641811, 176.840057, -39.641373]
+    },
+    {
+      "type": "Feature",
+      "id": "016be3f7-fe68-7b41-b95a-a492300e1ae7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [173.810469, -39.402404],
+            [173.813545, -39.402404],
+            [173.813545, -39.400477],
+            [173.810469, -39.400477],
+            [173.810469, -39.402404]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "016be3f7-fe68-7b41-b95a-a492300e1ae7",
+        "created_at": "2019-07-12T02:16:49Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 7649065,
+        "type": "building",
+        "subtype": "energy_facility",
+        "status": null,
+        "name": "Maui Production Station",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [173.810455, -39.402405, 173.813568, -39.400471]
+    },
+    {
+      "type": "Feature",
+      "id": "0175d411-0698-7d33-8774-8b38965286a8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.136871, -39.477433],
+            [174.138376, -39.477433],
+            [174.138376, -39.475911],
+            [174.136871, -39.475911],
+            [174.136871, -39.477433]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0175d411-0698-7d33-8774-8b38965286a8",
+        "created_at": "2020-11-17T02:38:07Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 7882380,
+        "type": "building",
+        "subtype": "energy_facility",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.136856, -39.477436, 174.138382, -39.47591]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3340-758e-b452-f661d4795c0b",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-176.562443, -43.950328],
+            [-176.561917, -43.950328],
+            [-176.561917, -43.949958],
+            [-176.562443, -43.949958],
+            [-176.562443, -43.950328]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "014f4eb1-3340-758e-b452-f661d4795c0b",
+        "created_at": "2015-08-21T05:18:00Z",
+        "updated_at": "2015-08-21T05:18:00Z",
+        "t50_fid": 5454285,
+        "type": "building",
+        "subtype": "factory",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.562469, -43.950329, -176.56189, -43.949951]
+    },
+    {
+      "type": "Feature",
+      "id": "0174b845-9128-755f-ba21-2741837ddda9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.864744, -40.423155],
+            [175.866639, -40.423155],
+            [175.866639, -40.422258],
+            [175.864744, -40.422258],
+            [175.864744, -40.423155]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0174b845-9128-755f-ba21-2741837ddda9",
+        "created_at": "2020-09-23T00:03:21Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 7793405,
+        "type": "building",
+        "subtype": "factory",
+        "status": null,
+        "name": "Mangatainoka Brewery",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.864731, -40.423157, 175.866653, -40.422256]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-7924-aecd-5069cb602674",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.383417, -46.493825],
+            [168.386695, -46.493825],
+            [168.386695, -46.491163],
+            [168.383417, -46.491163],
+            [168.383417, -46.493825]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-7924-aecd-5069cb602674",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6124700,
+        "type": "building",
+        "subtype": "fertiliser_works",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.383392, -46.493832, 168.386719, -46.491161]
+    },
+    {
+      "type": "Feature",
+      "id": "0177b8ea-ca78-72e8-95c4-c7400c87bca1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [172.808867, -41.390238],
+            [172.809233, -41.390238],
+            [172.809233, -41.389813],
+            [172.808867, -41.389813],
+            [172.808867, -41.390238]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0177b8ea-ca78-72e8-95c4-c7400c87bca1",
+        "created_at": "2021-02-19T06:12:11Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 7935733,
+        "type": "building",
+        "subtype": "forest_headquarters",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.808853, -41.390244, 172.809235, -41.389812]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-7189-ace3-022ed968668c",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.364996, -46.463767],
+            [168.365971, -46.463767],
+            [168.365971, -46.463142],
+            [168.364996, -46.463142],
+            [168.364996, -46.463767]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-7189-ace3-022ed968668c",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6124964,
+        "type": "building",
+        "subtype": "greenhouse",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.36499, -46.463768, 168.365997, -46.463135]
+    },
+    {
+      "type": "Feature",
+      "id": "015b4546-9000-72aa-aac4-3d8743823d34",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.864672, -39.435514],
+            [176.865354, -39.435514],
+            [176.865354, -39.435086],
+            [176.864672, -39.435086],
+            [176.864672, -39.435514]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015b4546-9000-72aa-aac4-3d8743823d34",
+        "created_at": "2017-04-06T21:58:24Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6443360,
+        "type": "building",
+        "subtype": "gun_club",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.86467, -39.43552, 176.865356, -39.435085]
+    },
+    {
+      "type": "Feature",
+      "id": "015a3668-6e10-771d-b4cc-b948b020c81a",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [172.794856, -43.764052],
+            [172.795248, -43.764052],
+            [172.795248, -43.763823],
+            [172.794856, -43.763823],
+            [172.794856, -43.764052]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015a3668-6e10-771d-b4cc-b948b020c81a",
+        "created_at": "2017-02-13T07:38:18Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6318728,
+        "type": "building",
+        "subtype": "hall",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.79483, -43.764053, 172.795273, -43.763817]
+    },
+    {
+      "type": "Feature",
+      "id": "0164914f-f9d8-78cb-bdfc-79941dfa8ba0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.667595, -37.663136],
+            [175.667997, -37.663136],
+            [175.667997, -37.662892],
+            [175.667595, -37.662892],
+            [175.667595, -37.663136]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0164914f-f9d8-78cb-bdfc-79941dfa8ba0",
+        "created_at": "2018-07-13T01:44:55Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6691397,
+        "type": "building",
+        "subtype": "hall",
+        "status": null,
+        "name": "Ngarua Hall",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.667572, -37.663139, 175.667999, -37.662891]
+    },
+    {
+      "type": "Feature",
+      "id": "018c7ec1-df20-7e39-82ce-ae8dbfe2bf3a",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.818524, -36.430606],
+            [174.818902, -36.430606],
+            [174.818902, -36.430308],
+            [174.818524, -36.430308],
+            [174.818524, -36.430606]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "018c7ec1-df20-7e39-82ce-ae8dbfe2bf3a",
+        "created_at": "2023-12-18T21:08:04Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 8395154,
+        "type": "building",
+        "subtype": "homestead",
+        "status": "historic",
+        "name": "Mansion House",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.818497, -36.430607, 174.818909, -36.430302]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-7da4-aa61-ce508b8a6558",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [178.009005, -38.062353],
+            [178.009668, -38.062353],
+            [178.009668, -38.062058],
+            [178.009005, -38.062058],
+            [178.009005, -38.062353]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-7da4-aa61-ce508b8a6558",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 4929254,
+        "type": "building",
+        "subtype": "homestead",
+        "status": null,
+        "name": "Waitahaia",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [178.009003, -38.062355, 178.009674, -38.062057]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3340-7bc8-985f-e10c5e43b2c1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-176.559607, -43.953265],
+            [-176.558846, -43.953265],
+            [-176.558846, -43.95297],
+            [-176.559607, -43.95297],
+            [-176.559607, -43.953265]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "014f4eb1-3340-7bc8-985f-e10c5e43b2c1",
+        "created_at": "2015-08-21T05:18:00Z",
+        "updated_at": "2015-08-21T05:18:00Z",
+        "t50_fid": 5454284,
+        "type": "building",
+        "subtype": "hospital",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.559631, -43.953266, -176.558823, -43.952969]
+    },
+    {
+      "type": "Feature",
+      "id": "015fc783-ab80-74ce-bda9-f41afa88914b",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [171.859767, -42.119317],
+            [171.860954, -42.119317],
+            [171.860954, -42.118769],
+            [171.859767, -42.118769],
+            [171.859767, -42.119317]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015fc783-ab80-74ce-bda9-f41afa88914b",
+        "created_at": "2017-11-17T01:06:56Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6564430,
+        "type": "building",
+        "subtype": "hospital",
+        "status": null,
+        "name": "Reefton Hospital",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [171.859741, -42.119324, 171.860977, -42.118763]
+    },
+    {
+      "type": "Feature",
+      "id": "015fc783-ab80-7acd-a0e8-ecd405e76c69",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.129849, -35.891211],
+            [174.130198, -35.891211],
+            [174.130198, -35.890931],
+            [174.129849, -35.890931],
+            [174.129849, -35.891211]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015fc783-ab80-7acd-a0e8-ecd405e76c69",
+        "created_at": "2017-11-17T01:06:56Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6566573,
+        "type": "building",
+        "subtype": "hut",
+        "status": null,
+        "name": "Tangihua Lodge",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.129822, -35.891212, 174.130203, -35.89093]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-78e6-9714-3f231331dc62",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [167.938127, -44.677575],
+            [167.938593, -44.677575],
+            [167.938593, -44.677134],
+            [167.938127, -44.677134],
+            [167.938127, -44.677575]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-78e6-9714-3f231331dc62",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 4919436,
+        "type": "building",
+        "subtype": "lodge",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [167.938126, -44.677582, 167.938599, -44.677128]
+    },
+    {
+      "type": "Feature",
+      "id": "015b4546-9000-7e70-a5e6-f55067386fbf",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.813613, -44.228473],
+            [169.815288, -44.228473],
+            [169.815288, -44.227949],
+            [169.813613, -44.227949],
+            [169.813613, -44.228473]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015b4546-9000-7e70-a5e6-f55067386fbf",
+        "created_at": "2017-04-06T21:58:24Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6441185,
+        "type": "building",
+        "subtype": "lodge",
+        "status": null,
+        "name": "Lake Ohau Lodge",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [169.813599, -44.228474, 169.815292, -44.227943]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3340-70df-acf5-521ba3a177d2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-176.515424, -43.967795],
+            [-176.514583, -43.967795],
+            [-176.514583, -43.967405],
+            [-176.515424, -43.967405],
+            [-176.515424, -43.967795]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "014f4eb1-3340-70df-acf5-521ba3a177d2",
+        "created_at": "2015-08-21T05:18:00Z",
+        "updated_at": "2018-04-19T01:47:26Z",
+        "t50_fid": 5454277,
+        "type": "building",
+        "subtype": "marae",
+        "status": null,
+        "name": "Kopinga Marae",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.515427, -43.967796, -176.514557, -43.967403]
+    },
+    {
+      "type": "Feature",
+      "id": "015a3668-6e10-73b2-a676-38e5be0458c0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.790402, -39.693678],
+            [176.790991, -39.693678],
+            [176.790991, -39.693349],
+            [176.790402, -39.693349],
+            [176.790402, -39.693678]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015a3668-6e10-73b2-a676-38e5be0458c0",
+        "created_at": "2017-02-13T07:38:18Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6322206,
+        "type": "building",
+        "subtype": "marae",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.790375, -39.69368, 176.791016, -39.693348]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-7939-af07-53625411f2d4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.448774, -46.390985],
+            [168.451441, -46.390985],
+            [168.451441, -46.390229],
+            [168.448774, -46.390229],
+            [168.448774, -46.390985]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-7939-af07-53625411f2d4",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2026-09-30T23:03:37Z",
+        "t50_fid": 6124753,
+        "type": "building",
+        "subtype": "mill",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.448761, -46.390991, 168.451447, -46.390228]
+    },
+    {
+      "type": "Feature",
+      "id": "01634713-b158-733b-acb5-950717057e4c",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.275895, -40.462457],
+            [175.27662, -40.462457],
+            [175.27662, -40.462035],
+            [175.275895, -40.462035],
+            [175.275895, -40.462457]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01634713-b158-733b-acb5-950717057e4c",
+        "created_at": "2018-05-09T22:44:23Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6654695,
+        "type": "building",
+        "subtype": "mill",
+        "status": null,
+        "name": "Foxpine",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.275894, -40.462463, 175.276627, -40.462029]
+    },
+    {
+      "type": "Feature",
+      "id": "015fc783-ab80-7fee-8cf3-47d294e96b8d",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.509476, -40.476548],
+            [175.510077, -40.476548],
+            [175.510077, -40.476143],
+            [175.509476, -40.476143],
+            [175.509476, -40.476548]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015fc783-ab80-7fee-8cf3-47d294e96b8d",
+        "created_at": "2017-11-17T01:06:56Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6564763,
+        "type": "building",
+        "subtype": "museum",
+        "status": null,
+        "name": "Tokomaru Steam Engine Museum",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.509476, -40.476551, 175.510101, -40.476143]
+    },
+    {
+      "type": "Feature",
+      "id": "015fc783-ab80-7756-9702-0bf4bb6b95b6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.556912, -40.192699],
+            [175.557459, -40.192699],
+            [175.557459, -40.192442],
+            [175.556912, -40.192442],
+            [175.556912, -40.192699]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015fc783-ab80-7756-9702-0bf4bb6b95b6",
+        "created_at": "2017-11-17T01:06:56Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6566010,
+        "type": "building",
+        "subtype": "museum",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.556885, -40.192699, 175.557465, -40.19244]
+    },
+    {
+      "type": "Feature",
+      "id": "0183688b-a208-74de-8c51-491f5f8d68eb",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.776737, -36.906234],
+            [174.777301, -36.906234],
+            [174.777301, -36.905825],
+            [174.776737, -36.905825],
+            [174.776737, -36.906234]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0183688b-a208-74de-8c51-491f5f8d68eb",
+        "created_at": "2022-09-23T04:12:05Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 8229917,
+        "type": "building",
+        "subtype": "observatory",
+        "status": null,
+        "name": "Stardome Observatory",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.776733, -36.906235, 174.777328, -36.905819]
+    },
+    {
+      "type": "Feature",
+      "id": "015fc783-ab80-7e15-926c-a490b0fd8760",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.629544, -40.368935],
+            [175.631023, -40.368935],
+            [175.631023, -40.368567],
+            [175.629544, -40.368567],
+            [175.629544, -40.368935]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015fc783-ab80-7e15-926c-a490b0fd8760",
+        "created_at": "2017-11-17T01:06:56Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6564170,
+        "type": "building",
+        "subtype": "polytechnic",
+        "status": null,
+        "name": "Manawatu Polytechnic",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.629517, -40.368938, 175.631027, -40.368561]
+    },
+    {
+      "type": "Feature",
+      "id": "016deb6d-2a18-761a-917d-97b79d920adb",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.930836, -41.219128],
+            [174.932276, -41.219128],
+            [174.932276, -41.218237],
+            [174.930836, -41.218237],
+            [174.930836, -41.219128]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "016deb6d-2a18-761a-917d-97b79d920adb",
+        "created_at": "2019-10-20T23:07:43Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 7710558,
+        "type": "building",
+        "subtype": "polytechnic",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.930832, -41.219131, 174.932281, -41.218235]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-7c9c-b5f6-b39eff60952a",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [177.167816, -38.839169],
+            [177.168378, -38.839169],
+            [177.168378, -38.83882],
+            [177.167816, -38.83882],
+            [177.167816, -38.839169]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-7c9c-b5f6-b39eff60952a",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 4930420,
+        "type": "building",
+        "subtype": "power_generation",
+        "status": null,
+        "name": "Piripaua Power Station",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [177.167816, -38.839172, 177.168381, -38.838814]
+    },
+    {
+      "type": "Feature",
+      "id": "01661cc7-89f8-78bf-ab16-487d53485f47",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.321419, -45.476761],
+            [169.323413, -45.476761],
+            [169.323413, -45.475775],
+            [169.321419, -45.475775],
+            [169.321419, -45.476761]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01661cc7-89f8-78bf-ab16-487d53485f47",
+        "created_at": "2018-09-27T20:45:31Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6730074,
+        "type": "building",
+        "subtype": "power_generation",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [169.321411, -45.476768, 169.323441, -45.475769]
+    },
+    {
+      "type": "Feature",
+      "id": "015a3668-6e10-7de9-9405-c37786d10f0d",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.783199, -39.665153],
+            [176.784705, -39.665153],
+            [176.784705, -39.664057],
+            [176.783199, -39.664057],
+            [176.783199, -39.665153]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015a3668-6e10-7de9-9405-c37786d10f0d",
+        "created_at": "2017-02-13T07:38:18Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6318572,
+        "type": "building",
+        "subtype": "prison",
+        "status": null,
+        "name": "Hawkes Bay Regional Prison",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.783173, -39.665154, 176.784729, -39.664055]
+    },
+    {
+      "type": "Feature",
+      "id": "015b4546-9000-78fa-87cf-fff2760fccf0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [172.446479, -43.529838],
+            [172.447839, -43.529838],
+            [172.447839, -43.528892],
+            [172.446479, -43.528892],
+            [172.446479, -43.529838]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015b4546-9000-78fa-87cf-fff2760fccf0",
+        "created_at": "2017-04-06T21:58:24Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6442071,
+        "type": "building",
+        "subtype": "prison",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.446472, -43.529839, 172.447845, -43.528889]
+    },
+    {
+      "type": "Feature",
+      "id": "015fc783-ab80-7052-beb7-d8819c1b1ef9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.134337, -41.720729],
+            [174.135519, -41.720729],
+            [174.135519, -41.71974],
+            [174.134337, -41.71974],
+            [174.134337, -41.720729]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015fc783-ab80-7052-beb7-d8819c1b1ef9",
+        "created_at": "2017-11-17T01:06:56Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6564618,
+        "type": "building",
+        "subtype": "salt_works",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.134323, -41.72073, 174.135544, -41.719734]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-7ea3-a917-19ef7777d640",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.392677, -46.417001],
+            [168.394956, -46.417001],
+            [168.394956, -46.415838],
+            [168.392677, -46.415838],
+            [168.392677, -46.417001]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-7ea3-a917-19ef7777d640",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6124739,
+        "type": "building",
+        "subtype": "school",
+        "status": null,
+        "name": "Te Wharekura o Arowhenua",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.39267, -46.417007, 168.394958, -46.415836]
+    },
+    {
+      "type": "Feature",
+      "id": "015fc783-ab80-78fa-9af1-77e6f9edbb53",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.594092, -40.374235],
+            [175.594749, -40.374235],
+            [175.594749, -40.37365],
+            [175.594092, -40.37365],
+            [175.594092, -40.374235]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015fc783-ab80-78fa-9af1-77e6f9edbb53",
+        "created_at": "2017-11-17T01:06:56Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6565164,
+        "type": "building",
+        "subtype": "school",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.594086, -40.374237, 175.594772, -40.37365]
+    },
+    {
+      "type": "Feature",
+      "id": "016be3f7-fe68-77c8-b317-d0dd302d3466",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.150661, -40.77051],
+            [175.151342, -40.77051],
+            [175.151342, -40.770106],
+            [175.150661, -40.770106],
+            [175.150661, -40.77051]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "016be3f7-fe68-77c8-b317-d0dd302d3466",
+        "created_at": "2019-07-12T02:16:49Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 7651289,
+        "type": "building",
+        "subtype": "shingle_works",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.150635, -40.770512, 175.151367, -40.7701]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-7aae-95e7-5c1f2ad62148",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.392299, -46.583595],
+            [168.392774, -46.583595],
+            [168.392774, -46.583267],
+            [168.392299, -46.583267],
+            [168.392299, -46.583595]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-7aae-95e7-5c1f2ad62148",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 4918428,
+        "type": "building",
+        "subtype": "silo",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.392273, -46.583595, 168.392776, -46.58326]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-766e-b321-b3eea8b3134d",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.392215, -46.589944],
+            [168.392519, -46.589944],
+            [168.392519, -46.589387],
+            [168.392215, -46.589387],
+            [168.392215, -46.589944]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-766e-b321-b3eea8b3134d",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6124785,
+        "type": "building",
+        "subtype": "substation",
+        "status": null,
+        "name": "Tiwai Substation",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.392212, -46.589951, 168.392532, -46.589386]
+    },
+    {
+      "type": "Feature",
+      "id": "016deb6d-2a18-7af0-8163-19560abad10d",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [167.787541, -46.070741],
+            [167.788293, -46.070741],
+            [167.788293, -46.070512],
+            [167.787541, -46.070512],
+            [167.787541, -46.070741]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "016deb6d-2a18-7af0-8163-19560abad10d",
+        "created_at": "2019-10-20T23:07:43Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 7709706,
+        "type": "building",
+        "subtype": "substation",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [167.787537, -46.070747, 167.7883, -46.070511]
+    },
+    {
+      "type": "Feature",
+      "id": "015b4546-9000-7b07-82de-532030740268",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.882107, -39.475425],
+            [176.882478, -39.475425],
+            [176.882478, -39.475036],
+            [176.882107, -39.475036],
+            [176.882107, -39.475425]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015b4546-9000-7b07-82de-532030740268",
+        "created_at": "2017-04-06T21:58:24Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6443363,
+        "type": "building",
+        "subtype": "surf_club",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.88208, -39.475426, 176.882492, -39.475033]
+    },
+    {
+      "type": "Feature",
+      "id": "015a3668-6e10-7cf2-b3be-2f65b6e6c04e",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [172.582137, -43.522385],
+            [172.585233, -43.522385],
+            [172.585233, -43.520288],
+            [172.582137, -43.520288],
+            [172.582137, -43.522385]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015a3668-6e10-7cf2-b3be-2f65b6e6c04e",
+        "created_at": "2017-02-13T07:38:18Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6318410,
+        "type": "building",
+        "subtype": "university",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.582123, -43.522388, 172.585236, -43.520287]
+    },
+    {
+      "type": "Feature",
+      "id": "015b4546-9000-7002-8aa2-1a1f132c65fe",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [172.465654, -43.644471],
+            [172.466993, -43.644471],
+            [172.466993, -43.643816],
+            [172.465654, -43.643816],
+            [172.465654, -43.644471]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015b4546-9000-7002-8aa2-1a1f132c65fe",
+        "created_at": "2017-04-06T21:58:24Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6441095,
+        "type": "building",
+        "subtype": "university",
+        "status": null,
+        "name": "Lincoln University",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.465652, -43.644478, 172.466995, -43.64381]
+    },
+    {
+      "type": "Feature",
+      "id": "0175d411-0698-716a-adde-32958de880a7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.095753, -39.270436],
+            [174.096188, -39.270436],
+            [174.096188, -39.27017],
+            [174.095753, -39.27017],
+            [174.095753, -39.270436]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0175d411-0698-716a-adde-32958de880a7",
+        "created_at": "2020-11-17T02:38:07Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 7884011,
+        "type": "building",
+        "subtype": "visitor_centre",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.095749, -39.270439, 174.096191, -39.270168]
+    },
+    {
+      "type": "Feature",
+      "id": "015fc783-ab80-7a1d-9b47-801f06bb3004",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.579814, -40.385596],
+            [175.580521, -40.385596],
+            [175.580521, -40.385083],
+            [175.579814, -40.385083],
+            [175.579814, -40.385596]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015fc783-ab80-7a1d-9b47-801f06bb3004",
+        "created_at": "2017-11-17T01:06:56Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6565039,
+        "type": "building",
+        "subtype": "water_treatment_plant",
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.579788, -40.385597, 175.580536, -40.385082]
+    },
+    {
+      "type": "Feature",
+      "id": "017bc806-ccb0-73e9-ad9a-beaf58ff9935",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.022309, -37.043175],
+            [175.024042, -37.043175],
+            [175.024042, -37.042094],
+            [175.022309, -37.042094],
+            [175.022309, -37.043175]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "017bc806-ccb0-73e9-ad9a-beaf58ff9935",
+        "created_at": "2021-09-09T00:48:14Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 8067219,
+        "type": "building",
+        "subtype": "water_treatment_plant",
+        "status": null,
+        "name": "Ardmore Water Treatment Plant",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.022308, -37.043179, 175.024048, -37.042091]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-7cd2-835f-a89f7f2e1d9d",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [177.192147, -37.526475],
+            [177.192689, -37.526475],
+            [177.192689, -37.525773],
+            [177.192147, -37.525773],
+            [177.192147, -37.526475]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-7cd2-835f-a89f7f2e1d9d",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 4929219,
+        "type": "building",
+        "subtype": null,
+        "status": "derelict",
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [177.192123, -37.526478, 177.192703, -37.525772]
+    },
+    {
+      "type": "Feature",
+      "id": "015b4546-9000-7ddc-80b9-bd61cf8b2994",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.630431, -39.650478],
+            [176.631077, -39.650478],
+            [176.631077, -39.650151],
+            [176.630431, -39.650151],
+            [176.630431, -39.650478]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015b4546-9000-7ddc-80b9-bd61cf8b2994",
+        "created_at": "2017-04-06T21:58:24Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6443090,
+        "type": "building",
+        "subtype": null,
+        "status": "historic",
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.630417, -39.650478, 176.631104, -39.65015]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-7d57-a149-025ef42edfe7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [167.271816, -45.522856],
+            [167.272565, -45.522856],
+            [167.272565, -45.522315],
+            [167.271816, -45.522315],
+            [167.271816, -45.522856]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-7d57-a149-025ef42edfe7",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 4918392,
+        "type": "building",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [167.27179, -45.522858, 167.272568, -45.522308]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d91-81f0-7b2e-acd8-ef2e321cc6ac",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.347497, -46.399221],
+            [168.348642, -46.399221],
+            [168.348642, -46.398761],
+            [168.347497, -46.398761],
+            [168.347497, -46.399221]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d91-81f0-7b2e-acd8-ef2e321cc6ac",
+        "created_at": "2015-11-19T02:27:34Z",
+        "updated_at": "2024-12-19T20:06:44Z",
+        "t50_fid": 6125237,
+        "type": "building",
+        "subtype": null,
+        "status": null,
+        "name": "St John's Girls' School (Invercargill)",
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.347473, -46.399227, 168.348648, -46.398754]
+    }
+  ]
+}

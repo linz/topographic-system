@@ -1,0 +1,1625 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "0151c5f0-e6b0-76a6-a5a3-4aee98999e74",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.69898, -41.278064],
+            [174.703924, -41.278064],
+            [174.703924, -41.269625],
+            [174.69898, -41.269625],
+            [174.69898, -41.278064]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c5f0-e6b0-76a6-a5a3-4aee98999e74",
+        "created_at": "2015-12-21T19:07:58Z",
+        "updated_at": "2019-07-12T02:16:42Z",
+        "t50_fid": 4942918,
+        "type": "cemetery",
+        "subtype": null,
+        "status": null,
+        "name": "Makara Cemetery",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [174.698975, -41.278065, 174.703949, -41.269619]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c5f0-e6b0-79ac-a357-a86ddef8605e",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [170.383255, -45.929687],
+            [170.388342, -45.929687],
+            [170.388342, -45.92562],
+            [170.383255, -45.92562],
+            [170.383255, -45.929687]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c5f0-e6b0-79ac-a357-a86ddef8605e",
+        "created_at": "2015-12-21T19:07:58Z",
+        "updated_at": "2015-12-21T19:07:58Z",
+        "t50_fid": 4942920,
+        "type": "cemetery",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [170.383255, -45.929688, 170.388367, -45.925613]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62e-ce58-7313-8544-6414e3942bcd",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.792601, -44.954882],
+            [168.827907, -44.954882],
+            [168.827907, -44.942605],
+            [168.792601, -44.942605],
+            [168.792601, -44.954882]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c62e-ce58-7313-8544-6414e3942bcd",
+        "created_at": "2015-12-21T20:15:35Z",
+        "updated_at": "2024-03-20T03:34:01Z",
+        "t50_fid": 4982073,
+        "type": "golf_course",
+        "subtype": null,
+        "status": null,
+        "name": "Millbrook Golf Course",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [168.792587, -44.954884, 168.827911, -44.942604]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62e-ce58-7852-a2e3-8091a5e9357e",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [170.923655, -42.752854],
+            [170.938118, -42.752854],
+            [170.938118, -42.737355],
+            [170.923655, -42.737355],
+            [170.923655, -42.752854]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c62e-ce58-7852-a2e3-8091a5e9357e",
+        "created_at": "2015-12-21T20:15:35Z",
+        "updated_at": "2026-09-30T23:07:36Z",
+        "t50_fid": 4982100,
+        "type": "golf_course",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [170.92363, -42.752861, 170.938141, -42.737354]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62f-9978-7ac8-9f96-8c2e67b5a5d0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [170.059799, -45.043032],
+            [170.062452, -45.043032],
+            [170.062452, -45.034964],
+            [170.059799, -45.034964],
+            [170.059799, -45.043032]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c62f-9978-7ac8-9f96-8c2e67b5a5d0",
+        "created_at": "2015-12-21T20:16:27Z",
+        "updated_at": "2015-12-21T20:16:27Z",
+        "t50_fid": 4982513,
+        "type": "gravel_pit",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [170.059799, -45.043034, 170.062454, -45.034958]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c725-24d8-77fb-8093-2171c3e22862",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.397667, -40.087526],
+            [175.402637, -40.087526],
+            [175.402637, -40.08206],
+            [175.397667, -40.08206],
+            [175.397667, -40.087526]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c725-24d8-77fb-8093-2171c3e22862",
+        "created_at": "2015-12-22T00:44:39Z",
+        "updated_at": "2025-01-02T19:17:50Z",
+        "t50_fid": 5177414,
+        "type": "horse_racetrack",
+        "subtype": "training",
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [175.397659, -40.087532, 175.402664, -40.082054]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c725-24d8-70dc-977d-cddfe62a1424",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.390931, -46.400554],
+            [168.400705, -46.400554],
+            [168.400705, -46.393958],
+            [168.390931, -46.393958],
+            [168.390931, -46.400554]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c725-24d8-70dc-977d-cddfe62a1424",
+        "created_at": "2015-12-22T00:44:39Z",
+        "updated_at": "2025-01-02T19:17:50Z",
+        "t50_fid": 5177377,
+        "type": "horse_racetrack",
+        "subtype": null,
+        "status": null,
+        "name": "Ascot Park Raceway",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [168.39093, -46.400555, 168.400711, -46.393951]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c725-24d8-7fcb-bb1d-28fb514bbbb7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [170.381509, -45.875023],
+            [170.391896, -45.875023],
+            [170.391896, -45.868344],
+            [170.381509, -45.868344],
+            [170.381509, -45.875023]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c725-24d8-7fcb-bb1d-28fb514bbbb7",
+        "created_at": "2015-12-22T00:44:39Z",
+        "updated_at": "2025-01-02T19:17:50Z",
+        "t50_fid": 5177383,
+        "type": "horse_racetrack",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [170.381485, -45.875031, 170.391922, -45.868343]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c715-36b8-7715-ad6f-d02f6faddefb",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [172.821463, -43.103361],
+            [172.837757, -43.103361],
+            [172.837757, -43.093937],
+            [172.821463, -43.093937],
+            [172.821463, -43.103361]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c715-36b8-7715-ad6f-d02f6faddefb",
+        "created_at": "2015-12-22T00:27:15Z",
+        "updated_at": "2021-09-09T00:53:24Z",
+        "t50_fid": 5377198,
+        "type": "landfill",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [172.821457, -43.103367, 172.837784, -43.093937]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c715-36b8-767f-9c4c-2ae2593d9f92",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.993511, -41.165862],
+            [175.002895, -41.165862],
+            [175.002895, -41.159255],
+            [174.993511, -41.159255],
+            [174.993511, -41.165862]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c715-36b8-767f-9c4c-2ae2593d9f92",
+        "created_at": "2015-12-22T00:27:15Z",
+        "updated_at": "2025-01-02T18:02:51Z",
+        "t50_fid": 5377207,
+        "type": "landfill",
+        "subtype": null,
+        "status": null,
+        "name": "Silverstream Landfill",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [174.993484, -41.165863, 175.002899, -41.159248]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-7df8-9967-ef5b193cebb1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.294969, -45.356419],
+            [169.299016, -45.356419],
+            [169.299016, -45.34439],
+            [169.294969, -45.34439],
+            [169.294969, -45.356419]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-7df8-9967-ef5b193cebb1",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2018-09-27T20:47:36Z",
+        "t50_fid": 5061932,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "disused",
+        "name": null,
+        "substance_extracted": "gold",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.294968, -45.356426, 169.299042, -45.344383]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-7eee-82f7-bf33f9461a14",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.69481, -45.463209],
+            [169.701187, -45.463209],
+            [169.701187, -45.458208],
+            [169.69481, -45.458208],
+            [169.69481, -45.463209]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-7eee-82f7-bf33f9461a14",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2020-09-22T23:01:26Z",
+        "t50_fid": 5061956,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "disused",
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.694809, -45.463211, 169.701202, -45.458206]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-7198-a575-3d4225cb2e36",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.705865, -45.407315],
+            [169.716572, -45.407315],
+            [169.716572, -45.39592],
+            [169.705865, -45.39592],
+            [169.705865, -45.407315]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-7198-a575-3d4225cb2e36",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2015-12-22T00:32:29Z",
+        "t50_fid": 5061957,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "disused",
+        "name": "Serpentine Diggings",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.705841, -45.407322, 169.716599, -45.39592]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-73d0-af43-7ea65ee792e5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [170.758101, -44.225143],
+            [170.763319, -44.225143],
+            [170.763319, -44.222941],
+            [170.758101, -44.222941],
+            [170.758101, -44.225143]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-73d0-af43-7ea65ee792e5",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2015-12-22T00:32:29Z",
+        "t50_fid": 5062059,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "disused",
+        "name": null,
+        "substance_extracted": "coal",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [170.758087, -44.225143, 170.763321, -44.222935]
+    },
+    {
+      "type": "Feature",
+      "id": "0153d159-8028-7ac8-9b8b-21aefbadab3c",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [171.285119, -43.645316],
+            [171.290759, -43.645316],
+            [171.290759, -43.638187],
+            [171.285119, -43.638187],
+            [171.285119, -43.645316]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0153d159-8028-7ac8-9b8b-21aefbadab3c",
+        "created_at": "2016-04-01T10:23:37Z",
+        "updated_at": "2022-03-08T01:42:02Z",
+        "t50_fid": 6219224,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "disused",
+        "name": "Mount Somers Coal Mine",
+        "substance_extracted": "coal",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.285095, -43.645317, 171.290771, -43.638184]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-7a94-be3d-aa3c45dbdecc",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.818112, -44.898345],
+            [169.83599, -44.898345],
+            [169.83599, -44.853541],
+            [169.818112, -44.853541],
+            [169.818112, -44.898345]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-7a94-be3d-aa3c45dbdecc",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2020-11-17T02:45:58Z",
+        "t50_fid": 5061924,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "old",
+        "name": null,
+        "substance_extracted": "gold",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.818085, -44.898346, 169.836014, -44.853535]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-78c0-8d69-18f286f24ddc",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.516314, -45.034899],
+            [169.522275, -45.034899],
+            [169.522275, -45.029658],
+            [169.516314, -45.029658],
+            [169.516314, -45.034899]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-78c0-8d69-18f286f24ddc",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2019-04-14T22:05:01Z",
+        "t50_fid": 5061968,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "old",
+        "name": "Devonshire Diggings",
+        "substance_extracted": "gold",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.516312, -45.034901, 169.522278, -45.029652]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-7895-87a4-60ab53595aab",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.155804, -44.784287],
+            [169.160343, -44.784287],
+            [169.160343, -44.781089],
+            [169.155804, -44.781089],
+            [169.155804, -44.784287]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-7895-87a4-60ab53595aab",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2022-06-29T02:11:07Z",
+        "t50_fid": 5062042,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "old",
+        "name": "The Criffel Diggings",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.155777, -44.784294, 169.16037, -44.781082]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-77a8-a043-007e715dbf2e",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.608624, -44.992089],
+            [169.627804, -44.992089],
+            [169.627804, -44.974439],
+            [169.608624, -44.974439],
+            [169.608624, -44.992089]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-77a8-a043-007e715dbf2e",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2019-10-20T23:10:22Z",
+        "t50_fid": 5061927,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": null,
+        "name": "Drybread Diggings",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.608597, -44.992096, 169.627808, -44.974438]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-7029-ab4a-dd3e4f7767bb",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.779587, -37.342585],
+            [175.795716, -37.342585],
+            [175.795716, -37.326233],
+            [175.779587, -37.326233],
+            [175.779587, -37.342585]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-7029-ab4a-dd3e4f7767bb",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2016-10-26T08:24:27Z",
+        "t50_fid": 5061930,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": null,
+        "name": null,
+        "substance_extracted": "gold",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [175.779587, -37.342587, 175.795731, -37.326233]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-78d6-98dc-03e82325514e",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.616227, -45.001304],
+            [169.624302, -45.001304],
+            [169.624302, -44.984096],
+            [169.616227, -44.984096],
+            [169.616227, -45.001304]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-78d6-98dc-03e82325514e",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2019-10-20T23:10:22Z",
+        "t50_fid": 5061934,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.616226, -45.001305, 169.624329, -44.984089]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-7ca5-a4a5-41a2df9635d7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [171.950435, -42.16944],
+            [171.966123, -42.16944],
+            [171.966123, -42.158296],
+            [171.950435, -42.158296],
+            [171.950435, -42.16944]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-7ca5-a4a5-41a2df9635d7",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2019-07-12T02:19:06Z",
+        "t50_fid": 5061944,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": null,
+        "name": null,
+        "substance_extracted": "coal",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.950409, -42.169441, 171.966125, -42.158295]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-7b5d-95a1-a7d4da8cb362",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [171.957457, -42.157245],
+            [171.970092, -42.157245],
+            [171.970092, -42.149077],
+            [171.957457, -42.149077],
+            [171.957457, -42.157245]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-7b5d-95a1-a7d4da8cb362",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2017-02-13T07:41:12Z",
+        "t50_fid": 5061945,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": null,
+        "name": "Garvey Creek Coal Mine",
+        "substance_extracted": "coal",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.957443, -42.157246, 171.970093, -42.149071]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-7937-a5d2-c9b5c1c5eeea",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [171.466228, -41.893671],
+            [171.469052, -41.893671],
+            [171.469052, -41.89034],
+            [171.466228, -41.89034],
+            [171.466228, -41.893671]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-7937-a5d2-c9b5c1c5eeea",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2018-04-19T08:28:44Z",
+        "t50_fid": 5062091,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": null,
+        "name": "Mitchells Gully Gold Mine",
+        "substance_extracted": "gold",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.466202, -41.893673, 171.469055, -41.890339]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71a-0148-7eb0-818e-5edf7fe682fa",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.699857, -38.169999],
+            [174.730979, -38.169999],
+            [174.730979, -38.150663],
+            [174.699857, -38.150663],
+            [174.699857, -38.169999]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c71a-0148-7eb0-818e-5edf7fe682fa",
+        "created_at": "2015-12-22T00:32:29Z",
+        "updated_at": "2022-06-29T02:11:07Z",
+        "t50_fid": 6168029,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": null,
+        "name": null,
+        "substance_extracted": "ironsand",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [174.699829, -38.170002, 174.731003, -38.150661]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d98-38b0-727b-bd44-c6ed867b1880",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.267223, -37.848211],
+            [176.312434, -37.848211],
+            [176.312434, -37.771969],
+            [176.267223, -37.771969],
+            [176.267223, -37.848211]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d98-38b0-727b-bd44-c6ed867b1880",
+        "created_at": "2015-11-19T02:34:54Z",
+        "updated_at": "2023-08-18T00:30:52Z",
+        "t50_fid": 5170002,
+        "type": "orchard",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [176.267197, -37.848213, 176.312439, -37.771965]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c721-bdc0-7f4d-9b36-95c63eba92a7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.073029, -38.736857],
+            [176.074161, -38.736857],
+            [176.074161, -38.734663],
+            [176.073029, -38.734663],
+            [176.073029, -38.736857]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c721-bdc0-7f4d-9b36-95c63eba92a7",
+        "created_at": "2015-12-22T00:40:56Z",
+        "updated_at": "2021-09-09T00:55:29Z",
+        "t50_fid": 5176298,
+        "type": "pumice_pit",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [176.073029, -38.736858, 176.074188, -38.734657]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-7593-b663-5807f333d25c",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.345264, -46.508502],
+            [169.351142, -46.508502],
+            [169.351142, -46.506361],
+            [169.345264, -46.506361],
+            [169.345264, -46.508502]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-7593-b663-5807f333d25c",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2015-12-22T00:41:28Z",
+        "t50_fid": 5176411,
+        "type": "quarry",
+        "subtype": null,
+        "status": "disused",
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.345261, -46.508503, 169.351166, -46.506359]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-7394-a996-e783abae179a",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.410685, -46.146747],
+            [168.414264, -46.146747],
+            [168.414264, -46.143641],
+            [168.410685, -46.143641],
+            [168.410685, -46.146747]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-7394-a996-e783abae179a",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2015-12-22T00:41:28Z",
+        "t50_fid": 5176416,
+        "type": "quarry",
+        "subtype": null,
+        "status": "disused",
+        "name": null,
+        "substance_extracted": "limestone",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [168.41066, -46.146748, 168.414276, -46.143635]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-76e9-b7ec-404fe8ce230d",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.252745, -44.966721],
+            [169.262647, -44.966721],
+            [169.262647, -44.958262],
+            [169.252745, -44.958262],
+            [169.252745, -44.966721]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-76e9-b7ec-404fe8ce230d",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2015-12-22T00:41:28Z",
+        "t50_fid": 5176307,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.252731, -44.966724, 169.26265, -44.958256]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-73f1-9157-1d6e52b3fc90",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.838903, -41.227731],
+            [174.850248, -41.227731],
+            [174.850248, -41.214549],
+            [174.838903, -41.214549],
+            [174.838903, -41.227731]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-73f1-9157-1d6e52b3fc90",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2019-07-12T02:19:51Z",
+        "t50_fid": 5176309,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": "Horokiwi Quarry",
+        "substance_extracted": "stone",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [174.838898, -41.227737, 174.85025, -41.214546]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-72a0-9d7e-884fbd71587a",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.067499, -38.342266],
+            [175.080313, -38.342266],
+            [175.080313, -38.333344],
+            [175.067499, -38.333344],
+            [175.067499, -38.342266]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-72a0-9d7e-884fbd71587a",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2023-12-18T21:49:11Z",
+        "t50_fid": 5176310,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": "limestone",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [175.067474, -38.34227, 175.080338, -38.333344]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-76a5-8c86-e2c5f6098e12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.286857, -35.766167],
+            [174.303362, -35.766167],
+            [174.303362, -35.758947],
+            [174.286857, -35.758947],
+            [174.286857, -35.766167]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-76a5-8c86-e2c5f6098e12",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2025-08-13T22:09:58Z",
+        "t50_fid": 5176323,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": "Otaika Quarry",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [174.28685, -35.766171, 174.303375, -35.758945]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-7e6b-995c-5430d19f0e81",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [177.653086, -39.050764],
+            [177.661616, -39.050764],
+            [177.661616, -39.048332],
+            [177.653086, -39.048332],
+            [177.653086, -39.050764]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-7e6b-995c-5430d19f0e81",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2016-10-26T08:24:49Z",
+        "t50_fid": 5176382,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": "shingle",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [177.653061, -39.05077, 177.661621, -39.048332]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-7a0a-880b-eb1258a4db0f",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [170.90246, -45.066831],
+            [170.908548, -45.066831],
+            [170.908548, -45.064232],
+            [170.90246, -45.064232],
+            [170.90246, -45.066831]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-7a0a-880b-eb1258a4db0f",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2020-09-22T23:14:46Z",
+        "t50_fid": 5176432,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": "stone",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [170.902435, -45.066837, 170.908554, -45.064232]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-7215-b146-f3b9b1a548eb",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [171.271117, -44.262185],
+            [171.275736, -44.262185],
+            [171.275736, -44.261182],
+            [171.271117, -44.261182],
+            [171.271117, -44.262185]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-7215-b146-f3b9b1a548eb",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2016-06-14T03:32:13Z",
+        "t50_fid": 5176437,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": "gravel",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.271103, -44.262192, 171.275742, -44.261181]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-7b8a-bcfd-30dcc1c352f6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.385348, -41.31762],
+            [175.388717, -41.31762],
+            [175.388717, -41.31441],
+            [175.385348, -41.31441],
+            [175.385348, -41.31762]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-7b8a-bcfd-30dcc1c352f6",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2015-12-22T00:41:28Z",
+        "t50_fid": 5176483,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": "Pakohe Limeworks",
+        "substance_extracted": "limestone",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [175.385345, -41.317623, 175.388718, -41.314404]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-74ca-9929-729b89e38618",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.004084, -38.533847],
+            [175.00713, -38.533847],
+            [175.00713, -38.531953],
+            [175.004084, -38.531953],
+            [175.004084, -38.533847]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-74ca-9929-729b89e38618",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2020-11-17T02:47:54Z",
+        "t50_fid": 5176552,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": "metal",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [175.004059, -38.533848, 175.007156, -38.531952]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-79f9-8587-30e931263108",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [170.267589, -45.30608],
+            [170.272917, -45.30608],
+            [170.272917, -45.30279],
+            [170.267589, -45.30279],
+            [170.267589, -45.30608]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-79f9-8587-30e931263108",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2020-11-17T02:47:54Z",
+        "t50_fid": 5176717,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": "silica_sand",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [170.267563, -45.306087, 170.272919, -45.302784]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-714f-83ec-db118cd33af5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [171.080951, -44.156705],
+            [171.082827, -44.156705],
+            [171.082827, -44.155615],
+            [171.080951, -44.155615],
+            [171.080951, -44.156705]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-714f-83ec-db118cd33af5",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2015-12-22T00:41:28Z",
+        "t50_fid": 5176725,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": "clay",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.080948, -44.156712, 171.08284, -44.155613]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-71e0-88ac-2bd0ab778d34",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.207885, -38.292831],
+            [176.210176, -38.292831],
+            [176.210176, -38.291007],
+            [176.207885, -38.291007],
+            [176.207885, -38.292831]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-71e0-88ac-2bd0ab778d34",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2021-02-19T06:20:46Z",
+        "t50_fid": 5176833,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": "zeolite",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [176.20787, -38.292831, 176.21019, -38.291004]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c722-3ac0-72c9-b276-286399332869",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.293506, -37.064461],
+            [175.303304, -37.064461],
+            [175.303304, -37.054714],
+            [175.293506, -37.054714],
+            [175.293506, -37.064461]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c722-3ac0-72c9-b276-286399332869",
+        "created_at": "2015-12-22T00:41:28Z",
+        "updated_at": "2025-01-02T19:12:52Z",
+        "t50_fid": 100004436,
+        "type": "quarry",
+        "subtype": null,
+        "status": null,
+        "name": "Kaiaua Quarry",
+        "substance_extracted": "metal",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [175.293503, -37.064461, 175.303329, -37.05471]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c725-24d8-7b1f-b59b-3f2206e28917",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.84506, -46.32271],
+            [168.85133, -46.32271],
+            [168.85133, -46.317519],
+            [168.84506, -46.317519],
+            [168.84506, -46.32271]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c725-24d8-7b1f-b59b-3f2206e28917",
+        "created_at": "2015-12-22T00:44:39Z",
+        "updated_at": "2025-01-02T19:17:50Z",
+        "t50_fid": 5177379,
+        "type": "racetrack",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [168.845047, -46.322716, 168.851334, -46.317513]
+    },
+    {
+      "type": "Feature",
+      "id": "015b4549-1870-7953-899d-62ef4ae7891b",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [172.5377, -43.532011],
+            [172.550033, -43.532011],
+            [172.550033, -43.521665],
+            [172.5377, -43.521665],
+            [172.5377, -43.532011]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "015b4549-1870-7953-899d-62ef4ae7891b",
+        "created_at": "2017-04-06T22:01:10Z",
+        "updated_at": "2025-01-02T19:17:50Z",
+        "t50_fid": 6444681,
+        "type": "racetrack",
+        "subtype": null,
+        "status": null,
+        "name": "Riccarton Racecourse",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [172.537674, -43.532017, 172.550034, -43.521664]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c729-dfc8-7b8b-af7e-725215299c8a",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.795045, -37.006107],
+            [174.910928, -37.006107],
+            [174.910928, -36.945231],
+            [174.795045, -36.945231],
+            [174.795045, -37.006107]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c729-dfc8-7b8b-af7e-725215299c8a",
+        "created_at": "2015-12-22T00:49:49Z",
+        "updated_at": "2023-11-21T02:38:30Z",
+        "t50_fid": 5177671,
+        "type": "residential_area",
+        "subtype": null,
+        "status": null,
+        "name": "Auckland",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [174.795044, -37.006107, 174.910934, -36.945229]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c729-dfc8-719a-a97a-12c38564e089",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.483872, -37.791862],
+            [176.529869, -37.791862],
+            [176.529869, -37.76067],
+            [176.483872, -37.76067],
+            [176.483872, -37.791862]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c729-dfc8-719a-a97a-12c38564e089",
+        "created_at": "2015-12-22T00:49:49Z",
+        "updated_at": "2021-09-09T00:56:34Z",
+        "t50_fid": 5177777,
+        "type": "residential_area",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [176.483871, -37.791862, 176.529892, -37.76067]
+    },
+    {
+      "type": "Feature",
+      "id": "01a17f28-a6c8-7287-9f18-5d235974206b",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.66887, -39.526552],
+            [176.028633, -39.526552],
+            [176.028633, -39.257639],
+            [175.66887, -39.257639],
+            [175.66887, -39.526552]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01a17f28-a6c8-7287-9f18-5d235974206b",
+        "created_at": "2026-10-27T20:58:53Z",
+        "updated_at": "2026-10-27T20:58:53Z",
+        "t50_fid": null,
+        "type": "restricted_area",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [175.668869, -39.526554, 176.028641, -39.257637]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c72a-58e0-71d7-9e90-6f61e0b4b393",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.034944, -41.155126],
+            [175.042959, -41.155126],
+            [175.042959, -41.145974],
+            [175.034944, -41.145974],
+            [175.034944, -41.155126]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c72a-58e0-71d7-9e90-6f61e0b4b393",
+        "created_at": "2015-12-22T00:50:20Z",
+        "updated_at": "2022-06-29T02:08:21Z",
+        "t50_fid": 5180311,
+        "type": "rifle_range",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [175.034943, -41.155132, 175.042984, -41.145973]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c738-85c8-79c5-ba7f-9a736c42a4b1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [171.649872, -43.633298],
+            [171.657506, -43.633298],
+            [171.657506, -43.629401],
+            [171.649872, -43.629401],
+            [171.649872, -43.633298]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c738-85c8-79c5-ba7f-9a736c42a4b1",
+        "created_at": "2015-12-22T01:05:49Z",
+        "updated_at": "2016-08-30T02:41:54Z",
+        "t50_fid": 5362046,
+        "type": "showground",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.649872, -43.633305, 171.657532, -43.629395]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c73b-6bf8-7efc-88bf-9336cfccbc37",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.734008, -45.018008],
+            [168.742468, -45.018008],
+            [168.742468, -45.013301],
+            [168.734008, -45.013301],
+            [168.734008, -45.018008]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c73b-6bf8-7efc-88bf-9336cfccbc37",
+        "created_at": "2015-12-22T01:08:59Z",
+        "updated_at": "2025-01-02T21:36:23Z",
+        "t50_fid": 5365519,
+        "type": "sportsfield",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [168.733994, -45.018009, 168.742493, -45.013294]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c73b-6bf8-7b84-9410-a67f09844d3c",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.910653, -39.503232],
+            [176.914854, -39.503232],
+            [176.914854, -39.500603],
+            [176.910653, -39.500603],
+            [176.910653, -39.503232]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c73b-6bf8-7b84-9410-a67f09844d3c",
+        "created_at": "2015-12-22T01:08:59Z",
+        "updated_at": "2017-02-13T07:44:24Z",
+        "t50_fid": 5365520,
+        "type": "sportsfield",
+        "subtype": null,
+        "status": null,
+        "name": "McLean Park",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [176.910629, -39.503239, 176.914856, -39.500603]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c725-24d8-7c5d-aed1-ec2e70be4700",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.628772, -40.982379],
+            [175.636635, -40.982379],
+            [175.636635, -40.977211],
+            [175.628772, -40.977211],
+            [175.628772, -40.982379]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c725-24d8-7c5d-aed1-ec2e70be4700",
+        "created_at": "2015-12-22T00:44:39Z",
+        "updated_at": "2025-01-02T19:17:50Z",
+        "t50_fid": 5177407,
+        "type": "vehicle_racetrack",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [175.628769, -40.98238, 175.636642, -40.977207]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c725-24d8-7c14-944b-e34a9d8eb0ae",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.552553, -40.240329],
+            [175.561954, -40.240329],
+            [175.561954, -40.234849],
+            [175.552553, -40.234849],
+            [175.552553, -40.240329]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c725-24d8-7c14-944b-e34a9d8eb0ae",
+        "created_at": "2015-12-22T00:44:39Z",
+        "updated_at": "2025-01-02T19:17:50Z",
+        "t50_fid": 5177410,
+        "type": "vehicle_racetrack",
+        "subtype": null,
+        "status": null,
+        "name": "Manfeild Raceway",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [175.552551, -40.24033, 175.561981, -40.234848]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c742-78a8-76eb-b0bb-efee1e37fa7e",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [173.817475, -41.527057],
+            [173.87796, -41.527057],
+            [173.87796, -41.495668],
+            [173.817475, -41.495668],
+            [173.817475, -41.527057]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c742-78a8-76eb-b0bb-efee1e37fa7e",
+        "created_at": "2015-12-22T01:16:41Z",
+        "updated_at": "2025-12-04T09:54:50Z",
+        "t50_fid": 5376171,
+        "type": "vineyard",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [173.817474, -41.527058, 173.87796, -41.495667]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "0175d411-f0f8-7c96-80a0-dcb441d5e752",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [177.235574, -37.991031],
+          [177.504931, -37.929451]
+        ]
+      },
+      "properties": {
+        "id": "0175d411-f0f8-7c96-80a0-dcb441d5e752",
+        "created_at": "2020-11-17T02:39:07Z",
+        "updated_at": "2025-04-28T00:37:43Z",
+        "t50_fid": 659044,
+        "type": "coastline",
+        "elevation": 0,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [177.23555, -37.993824, 177.504959, -37.929447]
+    }
+  ]
+}

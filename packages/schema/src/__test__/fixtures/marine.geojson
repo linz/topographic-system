@@ -1,0 +1,201 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "01511d97-0418-7080-a74d-1f8092836955",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.419603, -36.56972],
+            [174.460826, -36.56972],
+            [174.460826, -36.553033],
+            [174.419603, -36.553033],
+            [174.419603, -36.56972]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d97-0418-7080-a74d-1f8092836955",
+        "created_at": "2015-11-19T02:33:35Z",
+        "updated_at": "2025-01-02T18:07:23Z",
+        "t50_fid": 5059532,
+        "type": "mangrove",
+        "subtype": null,
+        "name": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [174.419601, -36.569721, 174.460831, -36.553032]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c727-b130-7233-ac4d-569ad71d5fa1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [176.35745, -37.58366],
+            [176.365392, -37.58366],
+            [176.365392, -37.580711],
+            [176.35745, -37.580711],
+            [176.35745, -37.58366]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c727-b130-7233-ac4d-569ad71d5fa1",
+        "created_at": "2015-12-22T00:47:26Z",
+        "updated_at": "2015-12-22T00:47:26Z",
+        "t50_fid": 5177650,
+        "type": "reef",
+        "subtype": null,
+        "name": "Okaparu Reef",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [176.357422, -37.583664, 176.365417, -37.580708]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c727-b130-747e-bf61-c69279f14cb6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.26276, -47.063571],
+            [168.264212, -47.063571],
+            [168.264212, -47.06226],
+            [168.26276, -47.06226],
+            [168.26276, -47.063571]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c727-b130-747e-bf61-c69279f14cb6",
+        "created_at": "2015-12-22T00:47:26Z",
+        "updated_at": "2015-12-22T00:47:26Z",
+        "t50_fid": 5177657,
+        "type": "reef",
+        "subtype": null,
+        "name": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [168.262756, -47.063572, 168.264236, -47.06226]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c730-ec78-7ebd-9dac-4e9867a51025",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [178.048486, -37.550318],
+            [178.144883, -37.550318],
+            [178.144883, -37.539889],
+            [178.048486, -37.539889],
+            [178.048486, -37.550318]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c730-ec78-7ebd-9dac-4e9867a51025",
+        "created_at": "2015-12-22T00:57:31Z",
+        "updated_at": "2025-01-02T20:17:58Z",
+        "t50_fid": 5186472,
+        "type": "rock",
+        "subtype": null,
+        "name": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [178.048462, -37.55032, 178.144897, -37.539883]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c730-ec78-7df1-b29f-5ebc118f6261",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.422835, -36.882017],
+            [174.437678, -36.882017],
+            [174.437678, -36.832911],
+            [174.422835, -36.832911],
+            [174.422835, -36.882017]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c730-ec78-7df1-b29f-5ebc118f6261",
+        "created_at": "2015-12-22T00:57:31Z",
+        "updated_at": "2025-01-02T20:17:58Z",
+        "t50_fid": 5186487,
+        "type": "rock",
+        "subtype": null,
+        "name": "Jonkers Rock",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [174.422821, -36.882019, 174.437683, -36.832905]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c738-2fd8-756b-be5e-2b4590591cf9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [172.648098, -34.427651],
+            [172.672712, -34.427651],
+            [172.672712, -34.415716],
+            [172.648098, -34.415716],
+            [172.648098, -34.427651]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c738-2fd8-756b-be5e-2b4590591cf9",
+        "created_at": "2015-12-22T01:05:27Z",
+        "updated_at": "2016-04-01T11:00:54Z",
+        "t50_fid": 5362038,
+        "type": "shoal",
+        "subtype": null,
+        "name": "Columbia Bank/Te Nuku-o-Mourea",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [172.648071, -34.427654, 172.672714, -34.41571]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c738-2fd8-779a-979d-1e8d801ff18b",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.104253, -47.135695],
+            [168.105429, -47.135695],
+            [168.105429, -47.135203],
+            [168.104253, -47.135203],
+            [168.104253, -47.135695]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "0151c738-2fd8-779a-979d-1e8d801ff18b",
+        "created_at": "2015-12-22T01:05:27Z",
+        "updated_at": "2015-12-22T01:05:27Z",
+        "t50_fid": 5362043,
+        "type": "shoal",
+        "subtype": null,
+        "name": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [168.104248, -47.135696, 168.105453, -47.135197]
+    }
+  ]
+}

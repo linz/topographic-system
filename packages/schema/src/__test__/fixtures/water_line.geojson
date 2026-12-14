@@ -1,0 +1,247 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "0167a484-fc30-77f9-ae79-2896a57eadf1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [172.780817, -42.764188],
+          [172.671854, -42.791236]
+        ]
+      },
+      "properties": {
+        "id": "0167a484-fc30-77f9-ae79-2896a57eadf1",
+        "created_at": "2018-12-12T22:23:58Z",
+        "updated_at": "2024-12-19T20:25:08Z",
+        "t50_fid": 6768087,
+        "type": "canal",
+        "name": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [172.671829, -42.793533, 172.780823, -42.761433]
+    },
+    {
+      "type": "Feature",
+      "id": "0167a484-fc30-762d-8954-71f808346a67",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.612027, -37.450981],
+          [175.578313, -37.398838]
+        ]
+      },
+      "properties": {
+        "id": "0167a484-fc30-762d-8954-71f808346a67",
+        "created_at": "2018-12-12T22:23:58Z",
+        "updated_at": "2024-12-19T20:25:08Z",
+        "t50_fid": 6768089,
+        "type": "canal",
+        "name": "Elstow Canal",
+        "theme": "land_cover",
+        "metadata": "[{\"imported_at\":\"2026-12-10T23:50:53Z\",\"source\":\"nzgb_gazetteer\",\"source_column\":\"name\",\"source_key_name\":\"feat_id\",\"source_key_value\":105289,\"source_table\":\"nzgb_gaz\",\"source_updated_at\":\"2026-12-10T23:50:53Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [175.578308, -37.450981, 175.61203, -37.398838]
+    },
+    {
+      "type": "Feature",
+      "id": "0167a484-fc30-73a3-b8ad-b50b8f262189",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.503079, -37.418492],
+          [175.507573, -37.425]
+        ]
+      },
+      "properties": {
+        "id": "0167a484-fc30-73a3-b8ad-b50b8f262189",
+        "created_at": "2018-12-12T22:23:58Z",
+        "updated_at": "2024-12-19T20:25:08Z",
+        "t50_fid": 6768211,
+        "type": "canal",
+        "name": "Maukoro Canal",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [175.503052, -37.425003, 175.507599, -37.418491]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c765-69f8-715f-9e60-2d589577525c",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-176.578586, -43.73635],
+          [-176.568026, -43.742295]
+        ]
+      },
+      "properties": {
+        "id": "0151c765-69f8-715f-9e60-2d589577525c",
+        "created_at": "2015-12-22T01:54:51Z",
+        "updated_at": "2015-12-22T01:54:51Z",
+        "t50_fid": 5449508,
+        "type": "drain",
+        "name": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [-176.578613, -43.742298, -176.568024, -43.736343]
+    },
+    {
+      "type": "Feature",
+      "id": "0167a486-82d0-7c4a-91f6-2deeb66fa825",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [168.210352, -46.099428],
+          [168.265878, -46.140129]
+        ]
+      },
+      "properties": {
+        "id": "0167a486-82d0-7c4a-91f6-2deeb66fa825",
+        "created_at": "2018-12-12T22:25:38Z",
+        "updated_at": "2018-12-12T22:25:38Z",
+        "t50_fid": 6768495,
+        "type": "drain",
+        "name": "Terrace Creek",
+        "theme": "land_cover",
+        "metadata": "[{\"imported_at\":\"2026-12-10T23:51:00Z\",\"source\":\"nzgb_gazetteer\",\"source_column\":\"name\",\"source_key_name\":\"feat_id\",\"source_key_value\":128471,\"source_table\":\"nzgb_gaz\",\"source_updated_at\":\"2026-12-10T23:51:00Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [168.210327, -46.140129, 168.265884, -46.099426]
+    },
+    {
+      "type": "Feature",
+      "id": "0167a486-82d0-7652-9d76-cee67afacbb9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.13018, -37.406122],
+          [175.137961, -37.400493]
+        ]
+      },
+      "properties": {
+        "id": "0167a486-82d0-7652-9d76-cee67afacbb9",
+        "created_at": "2018-12-12T22:25:38Z",
+        "updated_at": "2025-04-28T00:39:43Z",
+        "t50_fid": 6778702,
+        "type": "drain",
+        "name": "Rukuwai",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [175.130173, -37.406128, 175.137985, -37.40049]
+    },
+    {
+      "type": "Feature",
+      "id": "018a0604-c6f8-7144-882b-aeac99fd66ad",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [168.669687, -46.519809],
+          [168.66995, -46.522077]
+        ]
+      },
+      "properties": {
+        "id": "018a0604-c6f8-7144-882b-aeac99fd66ad",
+        "created_at": "2023-08-18T00:21:31Z",
+        "updated_at": "2023-08-18T00:21:31Z",
+        "t50_fid": 8308987,
+        "type": "drain",
+        "name": null,
+        "theme": "land_cover",
+        "metadata": "[{\"imported_at\":\"2026-12-10T23:51:00Z\",\"source\":\"nzgb_gazetteer\",\"source_column\":\"name\",\"source_key_name\":\"feat_id\",\"source_key_value\":17248,\"source_table\":\"nzgb_gaz\",\"source_updated_at\":\"2026-12-10T23:51:00Z\",\"table_column\":null}]"
+      },
+      "bbox": [168.669418, -46.522095, 168.669952, -46.519802]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c76c-3c10-7744-9539-6d87d2a78b20",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-176.475165, -44.008773],
+          [-176.486961, -44.06032]
+        ]
+      },
+      "properties": {
+        "id": "0151c76c-3c10-7744-9539-6d87d2a78b20",
+        "created_at": "2015-12-22T02:02:18Z",
+        "updated_at": "2015-12-22T02:02:18Z",
+        "t50_fid": 5450707,
+        "type": "river",
+        "name": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [-176.489685, -44.060322, -176.475159, -44.008766]
+    },
+    {
+      "type": "Feature",
+      "id": "0167a51a-1fe0-757b-b755-1431fc0ab1f6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [168.479129, -44.043738],
+          [168.373658, -44.009457]
+        ]
+      },
+      "properties": {
+        "id": "0167a51a-1fe0-757b-b755-1431fc0ab1f6",
+        "created_at": "2018-12-13T01:06:52Z",
+        "updated_at": "2025-01-02T19:59:42Z",
+        "t50_fid": 6813632,
+        "type": "river",
+        "name": "Dougal Creek",
+        "theme": "land_cover",
+        "metadata": "[{\"imported_at\":\"2026-12-11T00:02:36Z\",\"source\":\"nzgb_gazetteer\",\"source_column\":\"name\",\"source_key_name\":\"feat_id\",\"source_key_value\":104800,\"source_table\":\"nzgb_gaz\",\"source_updated_at\":\"2026-12-11T00:02:36Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [168.373657, -44.043739, 168.479156, -44.009453]
+    },
+    {
+      "type": "Feature",
+      "id": "0167a51a-1fe0-7d8a-ae7a-2994657cfc7e",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [169.007711, -46.475119],
+          [168.962741, -46.476508]
+        ]
+      },
+      "properties": {
+        "id": "0167a51a-1fe0-7d8a-ae7a-2994657cfc7e",
+        "created_at": "2018-12-13T01:06:52Z",
+        "updated_at": "2025-01-02T19:59:42Z",
+        "t50_fid": 6814483,
+        "type": "river",
+        "name": null,
+        "theme": "land_cover",
+        "metadata": "[{\"imported_at\":\"2026-12-11T00:02:36Z\",\"source\":\"nzgb_gazetteer\",\"source_column\":\"name\",\"source_key_name\":\"feat_id\",\"source_key_value\":131080,\"source_table\":\"nzgb_gaz\",\"source_updated_at\":\"2026-12-11T00:02:36Z\",\"table_column\":null}]"
+      },
+      "bbox": [168.962738, -46.481823, 169.007736, -46.475029]
+    },
+    {
+      "type": "Feature",
+      "id": "0167a51a-1fe0-7f10-8394-75e648ff9bd0",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.091675, -37.63162],
+          [175.08495, -37.605613]
+        ]
+      },
+      "properties": {
+        "id": "0167a51a-1fe0-7f10-8394-75e648ff9bd0",
+        "created_at": "2018-12-13T01:06:52Z",
+        "updated_at": "2025-01-02T19:59:42Z",
+        "t50_fid": 6820479,
+        "type": "river",
+        "name": "Mangakotukutuku Stream",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [175.084259, -37.631626, 175.09169, -37.60561]
+    }
+  ]
+}
