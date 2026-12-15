@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "01511d9f-9f38-78c5-9061-eafc61ffa759",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [176.534466, -38.346886],
+          [176.497571, -38.348834]
+        ]
+      },
+      "properties": {
+        "id": "01511d9f-9f38-78c5-9061-eafc61ffa759",
+        "created_at": "2015-11-19T02:42:59Z",
+        "updated_at": "2022-09-23T04:27:54Z",
+        "t50_fid": 3339015,
+        "type": "shelter_belt",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [176.497543, -38.351547, 176.53447, -38.346886]
+    }
+  ]
+}

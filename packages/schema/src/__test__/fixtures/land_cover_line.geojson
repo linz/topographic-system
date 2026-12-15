@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "0151c620-7a60-757b-8a70-17d81c3c0012",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [169.357909, -45.231906],
+          [169.354273, -45.241514]
+        ]
+      },
+      "properties": {
+        "id": "0151c620-7a60-757b-8a70-17d81c3c0012",
+        "created_at": "2015-12-21T19:59:56Z",
+        "updated_at": "2015-12-21T19:59:56Z",
+        "t50_fid": 5377338,
+        "type": "dredge_tailing",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [169.353973, -45.241516, 169.35791, -45.231899]
+    }
+  ]
+}

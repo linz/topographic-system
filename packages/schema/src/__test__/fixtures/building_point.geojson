@@ -1,0 +1,1924 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "01580016-1cd8-72e8-8f4c-2399521c309d",
+      "geometry": { "type": "Point", "coordinates": [177.428735, -39.031792] },
+      "properties": {
+        "id": "01580016-1cd8-72e8-8f4c-2399521c309d",
+        "created_at": "2016-10-26T08:23:19Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6259589,
+        "type": "building",
+        "subtype": "abattoir",
+        "status": null,
+        "name": null,
+        "orientation": 88,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [177.428711, -39.031796, 177.428741, -39.031792]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-75f6-8654-ac130ce656d4",
+      "geometry": { "type": "Point", "coordinates": [168.259663, -46.434367] },
+      "properties": {
+        "id": "01511d93-bc40-75f6-8654-ac130ce656d4",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 23840,
+        "type": "building",
+        "subtype": "camp",
+        "status": null,
+        "name": null,
+        "orientation": 340,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.259659, -46.434368, 168.259689, -46.434361]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7f44-bd0b-fe299e4b20c6",
+      "geometry": { "type": "Point", "coordinates": [168.139165, -44.760303] },
+      "properties": {
+        "id": "01511d93-bc40-7f44-bd0b-fe299e4b20c6",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 68474,
+        "type": "building",
+        "subtype": "camp",
+        "status": null,
+        "name": "Gunns Camp",
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.13916, -44.760303, 168.139191, -44.760296]
+    },
+    {
+      "type": "Feature",
+      "id": "0167a48e-b090-7b57-b756-3e51792f2c5f",
+      "geometry": { "type": "Point", "coordinates": [171.285439, -44.115364] },
+      "properties": {
+        "id": "0167a48e-b090-7b57-b756-3e51792f2c5f",
+        "created_at": "2018-12-12T22:34:34Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6742468,
+        "type": "building",
+        "subtype": "cement_works",
+        "status": null,
+        "name": null,
+        "orientation": 48,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [171.285416, -44.115368, 171.285446, -44.115364]
+    },
+    {
+      "type": "Feature",
+      "id": "016be3fb-bb70-7c5e-a50a-21d79ba514a0",
+      "geometry": { "type": "Point", "coordinates": [169.678993, -46.321984] },
+      "properties": {
+        "id": "016be3fb-bb70-7c5e-a50a-21d79ba514a0",
+        "created_at": "2019-07-12T02:20:54Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 7600364,
+        "type": "building",
+        "subtype": "church",
+        "status": "derelict",
+        "name": null,
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [169.67897, -46.321991, 169.679001, -46.321983]
+    },
+    {
+      "type": "Feature",
+      "id": "016deb71-0a48-7589-80ba-96763f2d4f76",
+      "geometry": { "type": "Point", "coordinates": [170.482474, -44.003342] },
+      "properties": {
+        "id": "016deb71-0a48-7589-80ba-96763f2d4f76",
+        "created_at": "2019-10-20T23:11:57Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 7671091,
+        "type": "building",
+        "subtype": "church",
+        "status": "historic",
+        "name": null,
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [170.482468, -44.003349, 170.482498, -44.003342]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-79ba-ae83-2a9b728bf88c",
+      "geometry": { "type": "Point", "coordinates": [168.128274, -46.900128] },
+      "properties": {
+        "id": "01511d93-bc40-79ba-ae83-2a9b728bf88c",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 21510,
+        "type": "building",
+        "subtype": "church",
+        "status": null,
+        "name": null,
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.12825, -46.900135, 168.128281, -46.900127]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3b10-7025-8ae3-7c4234f6eded",
+      "geometry": { "type": "Point", "coordinates": [-176.236883, -44.242717] },
+      "properties": {
+        "id": "014f4eb1-3b10-7025-8ae3-7c4234f6eded",
+        "created_at": "2015-08-21T05:18:02Z",
+        "updated_at": "2015-08-21T05:18:02Z",
+        "t50_fid": 5448185,
+        "type": "building",
+        "subtype": "church",
+        "status": null,
+        "name": null,
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.236908, -44.242718, -176.236877, -44.242714]
+    },
+    {
+      "type": "Feature",
+      "id": "016be3fb-bb70-7902-a27b-d3b8e11fb80b",
+      "geometry": { "type": "Point", "coordinates": [174.734337, -41.286302] },
+      "properties": {
+        "id": "016be3fb-bb70-7902-a27b-d3b8e11fb80b",
+        "created_at": "2019-07-12T02:20:54Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 7610227,
+        "type": "building",
+        "subtype": "church",
+        "status": null,
+        "name": "St Teresa's School (Karori)",
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.734329, -41.286308, 174.73436, -41.286301]
+    },
+    {
+      "type": "Feature",
+      "id": "016be3fb-bb70-7687-8358-dd3c3ee59781",
+      "geometry": { "type": "Point", "coordinates": [173.813724, -39.402152] },
+      "properties": {
+        "id": "016be3fb-bb70-7687-8358-dd3c3ee59781",
+        "created_at": "2019-07-12T02:20:54Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 7612314,
+        "type": "building",
+        "subtype": "energy_facility",
+        "status": null,
+        "name": "Maui Production Station",
+        "orientation": 159,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [173.813721, -39.402153, 173.813751, -39.402149]
+    },
+    {
+      "type": "Feature",
+      "id": "01760185-12b8-7504-bf23-6ee5560ff8a6",
+      "geometry": { "type": "Point", "coordinates": [174.185055, -39.525971] },
+      "properties": {
+        "id": "01760185-12b8-7504-bf23-6ee5560ff8a6",
+        "created_at": "2020-11-25T22:27:47Z",
+        "updated_at": "2020-11-25T22:27:47Z",
+        "t50_fid": 7813276,
+        "type": "building",
+        "subtype": "energy_facility",
+        "status": null,
+        "name": null,
+        "orientation": 225,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.185028, -39.525974, 174.185059, -39.52597]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3b10-785c-ab89-e511bbcd61ef",
+      "geometry": { "type": "Point", "coordinates": [-176.561245, -43.950652] },
+      "properties": {
+        "id": "014f4eb1-3b10-785c-ab89-e511bbcd61ef",
+        "created_at": "2015-08-21T05:18:02Z",
+        "updated_at": "2015-08-21T05:18:02Z",
+        "t50_fid": 5448479,
+        "type": "building",
+        "subtype": "factory",
+        "status": null,
+        "name": null,
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.561249, -43.950653, -176.561218, -43.950645]
+    },
+    {
+      "type": "Feature",
+      "id": "015a366a-0068-7f7c-893a-4b51a7be94b8",
+      "geometry": { "type": "Point", "coordinates": [176.904544, -39.659141] },
+      "properties": {
+        "id": "015a366a-0068-7f7c-893a-4b51a7be94b8",
+        "created_at": "2017-02-13T07:40:01Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6297869,
+        "type": "building",
+        "subtype": "factory",
+        "status": null,
+        "name": null,
+        "orientation": 222,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.904541, -39.659142, 176.904572, -39.659138]
+    },
+    {
+      "type": "Feature",
+      "id": "01760185-12b8-708b-95b4-5ad0561692e7",
+      "geometry": { "type": "Point", "coordinates": [175.864785, -40.42327] },
+      "properties": {
+        "id": "01760185-12b8-708b-95b4-5ad0561692e7",
+        "created_at": "2020-11-25T22:27:47Z",
+        "updated_at": "2020-11-25T22:27:47Z",
+        "t50_fid": 7769864,
+        "type": "building",
+        "subtype": "factory",
+        "status": null,
+        "name": "Mangatainoka Brewery",
+        "orientation": 267,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.864761, -40.423271, 175.864792, -40.423267]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7c10-a324-783aa8b1c989",
+      "geometry": { "type": "Point", "coordinates": [168.386891, -46.492325] },
+      "properties": {
+        "id": "01511d93-bc40-7c10-a324-783aa8b1c989",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6099375,
+        "type": "building",
+        "subtype": "fertiliser_works",
+        "status": null,
+        "name": null,
+        "orientation": 326,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.386887, -46.492332, 168.386917, -46.492325]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7cce-b299-4c2f3f586210",
+      "geometry": { "type": "Point", "coordinates": [172.678168, -41.441212] },
+      "properties": {
+        "id": "01511d93-bc40-7cce-b299-4c2f3f586210",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2021-02-19T06:15:30Z",
+        "t50_fid": 160549,
+        "type": "building",
+        "subtype": "fire_lookout",
+        "status": null,
+        "name": null,
+        "orientation": 86,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.678162, -41.441212, 172.678192, -41.441208]
+    },
+    {
+      "type": "Feature",
+      "id": "01580016-1cd8-7903-b8bb-a1ed1a3ef983",
+      "geometry": { "type": "Point", "coordinates": [177.023275, -39.066465] },
+      "properties": {
+        "id": "01580016-1cd8-7903-b8bb-a1ed1a3ef983",
+        "created_at": "2016-10-26T08:23:19Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6258661,
+        "type": "building",
+        "subtype": "forest_headquarters",
+        "status": null,
+        "name": null,
+        "orientation": 40,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [177.02327, -39.066471, 177.0233, -39.066463]
+    },
+    {
+      "type": "Feature",
+      "id": "015b4548-4d50-78ff-88e8-8d095333d92e",
+      "geometry": { "type": "Point", "coordinates": [176.444723, -39.729781] },
+      "properties": {
+        "id": "015b4548-4d50-78ff-88e8-8d095333d92e",
+        "created_at": "2017-04-06T22:00:18Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6415499,
+        "type": "building",
+        "subtype": "forest_headquarters",
+        "status": null,
+        "name": "Gwavas Forest Headquarters",
+        "orientation": 156,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.444717, -39.729782, 176.444748, -39.729774]
+    },
+    {
+      "type": "Feature",
+      "id": "016be3fb-bb70-7386-9e09-fe355e167629",
+      "geometry": { "type": "Point", "coordinates": [175.256638, -40.625303] },
+      "properties": {
+        "id": "016be3fb-bb70-7386-9e09-fe355e167629",
+        "created_at": "2019-07-12T02:20:54Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 7621011,
+        "type": "building",
+        "subtype": "gas_compound",
+        "status": null,
+        "name": null,
+        "orientation": 31,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.256638, -40.625305, 175.256653, -40.625298]
+    },
+    {
+      "type": "Feature",
+      "id": "01649152-3428-71f0-9abc-7b092c690e4d",
+      "geometry": { "type": "Point", "coordinates": [175.649375, -37.629567] },
+      "properties": {
+        "id": "01649152-3428-71f0-9abc-7b092c690e4d",
+        "created_at": "2018-07-13T01:47:21Z",
+        "updated_at": "2022-09-23T04:19:31Z",
+        "t50_fid": 6669022,
+        "type": "building",
+        "subtype": "greenhouse",
+        "status": null,
+        "name": null,
+        "orientation": 338,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.649368, -37.62957, 175.649399, -37.629566]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-78c1-b4fd-5127d2a7d9fa",
+      "geometry": { "type": "Point", "coordinates": [172.309576, -43.768858] },
+      "properties": {
+        "id": "01511d93-bc40-78c1-b4fd-5127d2a7d9fa",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 155783,
+        "type": "building",
+        "subtype": "gun_club",
+        "status": null,
+        "name": null,
+        "orientation": 271,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.30957, -43.768864, 172.309601, -43.768856]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3b10-7503-a0a7-52ca29b6a9e1",
+      "geometry": { "type": "Point", "coordinates": [-176.525029, -43.928823] },
+      "properties": {
+        "id": "014f4eb1-3b10-7503-a0a7-52ca29b6a9e1",
+        "created_at": "2015-08-21T05:18:02Z",
+        "updated_at": "2015-08-21T05:18:02Z",
+        "t50_fid": 5448549,
+        "type": "building",
+        "subtype": "gun_club",
+        "status": null,
+        "name": null,
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.525055, -43.928829, -176.525024, -43.928822]
+    },
+    {
+      "type": "Feature",
+      "id": "0167a48e-b090-7c21-a830-1ef331922441",
+      "geometry": { "type": "Point", "coordinates": [171.227917, -44.306355] },
+      "properties": {
+        "id": "0167a48e-b090-7c21-a830-1ef331922441",
+        "created_at": "2018-12-12T22:34:34Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6739609,
+        "type": "building",
+        "subtype": "gun_club",
+        "status": null,
+        "name": "Timaru Gun Club",
+        "orientation": 221,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [171.22789, -44.306358, 171.227921, -44.306355]
+    },
+    {
+      "type": "Feature",
+      "id": "015a366a-0068-761a-9a6d-c3a0e380d2e0",
+      "geometry": { "type": "Point", "coordinates": [172.735589, -43.591913] },
+      "properties": {
+        "id": "015a366a-0068-761a-9a6d-c3a0e380d2e0",
+        "created_at": "2017-02-13T07:40:01Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6293096,
+        "type": "building",
+        "subtype": "gun_emplacement",
+        "status": null,
+        "name": null,
+        "orientation": 299,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.735565, -43.591919, 172.735596, -43.591911]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7836-a0ab-fc6d4bb18620",
+      "geometry": { "type": "Point", "coordinates": [168.302464, -46.546257] },
+      "properties": {
+        "id": "01511d93-bc40-7836-a0ab-fc6d4bb18620",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 24160,
+        "type": "building",
+        "subtype": "hall",
+        "status": null,
+        "name": null,
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.30246, -46.546257, 168.30249, -46.546249]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7c22-855d-2e522843cff8",
+      "geometry": { "type": "Point", "coordinates": [168.416795, -46.378072] },
+      "properties": {
+        "id": "01511d93-bc40-7c22-855d-2e522843cff8",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 27065,
+        "type": "building",
+        "subtype": "hall",
+        "status": null,
+        "name": "Myross Bush Hall",
+        "orientation": 357,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.416794, -46.378078, 168.416809, -46.378071]
+    },
+    {
+      "type": "Feature",
+      "id": "01760185-12b8-717d-9eb3-fc4e395c3f54",
+      "geometry": { "type": "Point", "coordinates": [170.480465, -45.917877] },
+      "properties": {
+        "id": "01760185-12b8-717d-9eb3-fc4e395c3f54",
+        "created_at": "2020-11-25T22:27:47Z",
+        "updated_at": "2020-11-25T22:27:47Z",
+        "t50_fid": 7804854,
+        "type": "building",
+        "subtype": "homestead",
+        "status": "derelict",
+        "name": "Cargill Castle",
+        "orientation": 265,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [170.480438, -45.917877, 170.480469, -45.91787]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7374-ba74-d8ca3b3559b0",
+      "geometry": { "type": "Point", "coordinates": [167.796212, -46.926277] },
+      "properties": {
+        "id": "01511d93-bc40-7374-ba74-d8ca3b3559b0",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 21435,
+        "type": "building",
+        "subtype": "homestead",
+        "status": "historic",
+        "name": "Island Hill Homestead",
+        "orientation": 30,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [167.796188, -46.926277, 167.796219, -46.92627]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7f64-8e6b-31991e2ea1c3",
+      "geometry": { "type": "Point", "coordinates": [167.73582, -46.327291] },
+      "properties": {
+        "id": "01511d93-bc40-7f64-8e6b-31991e2ea1c3",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 22564,
+        "type": "building",
+        "subtype": "homestead",
+        "status": null,
+        "name": "Willow Bank",
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [167.735794, -46.327297, 167.735825, -46.32729]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3b10-7ee3-b889-3d31fef39628",
+      "geometry": { "type": "Point", "coordinates": [-176.641232, -44.047721] },
+      "properties": {
+        "id": "014f4eb1-3b10-7ee3-b889-3d31fef39628",
+        "created_at": "2015-08-21T05:18:02Z",
+        "updated_at": "2015-08-21T05:18:02Z",
+        "t50_fid": 5448160,
+        "type": "building",
+        "subtype": "homestead",
+        "status": null,
+        "name": "Tuku",
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.641235, -44.047722, -176.641205, -44.047714]
+    },
+    {
+      "type": "Feature",
+      "id": "015a366a-0068-78b2-9141-978193ad3539",
+      "geometry": { "type": "Point", "coordinates": [172.586955, -43.734257] },
+      "properties": {
+        "id": "015a366a-0068-78b2-9141-978193ad3539",
+        "created_at": "2017-02-13T07:40:01Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6286330,
+        "type": "building",
+        "subtype": "homestead",
+        "status": null,
+        "name": null,
+        "orientation": 124,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.586929, -43.734257, 172.58696, -43.734253]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7b8c-a301-64278ba08629",
+      "geometry": { "type": "Point", "coordinates": [168.354908, -46.438856] },
+      "properties": {
+        "id": "01511d93-bc40-7b8c-a301-64278ba08629",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6100049,
+        "type": "building",
+        "subtype": "hospital",
+        "status": null,
+        "name": null,
+        "orientation": 267,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.354904, -46.438862, 168.354935, -46.438854]
+    },
+    {
+      "type": "Feature",
+      "id": "01634713-a5a0-7f29-9194-d48d7638abc8",
+      "geometry": { "type": "Point", "coordinates": [173.943231, -41.53725] },
+      "properties": {
+        "id": "01634713-a5a0-7f29-9194-d48d7638abc8",
+        "created_at": "2018-05-09T22:44:20Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6607688,
+        "type": "building",
+        "subtype": "hospital",
+        "status": null,
+        "name": "Wairau Hospital",
+        "orientation": 266,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [173.943207, -41.537251, 173.943237, -41.537247]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7a3f-a163-007c7c5dd052",
+      "geometry": { "type": "Point", "coordinates": [168.289762, -44.897324] },
+      "properties": {
+        "id": "01511d93-bc40-7a3f-a163-007c7c5dd052",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 67733,
+        "type": "building",
+        "subtype": "hut",
+        "status": "derelict",
+        "name": null,
+        "orientation": 45,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.289749, -44.897324, 168.289764, -44.89732]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7530-89ca-5f1c7e67aeed",
+      "geometry": { "type": "Point", "coordinates": [172.996474, -42.288865] },
+      "properties": {
+        "id": "01511d93-bc40-7530-89ca-5f1c7e67aeed",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-11-25T22:27:47Z",
+        "t50_fid": 168094,
+        "type": "building",
+        "subtype": "hut",
+        "status": "derelict",
+        "name": "Yarra Hut",
+        "orientation": 32,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.99646, -42.288872, 172.996475, -42.288864]
+    },
+    {
+      "type": "Feature",
+      "id": "014c57f9-4440-74a0-9cec-a14f0633a295",
+      "geometry": { "type": "Point", "coordinates": [166.067795, -50.810492] },
+      "properties": {
+        "id": "014c57f9-4440-74a0-9cec-a14f0633a295",
+        "created_at": "2015-03-26T21:24:56Z",
+        "updated_at": "2015-03-26T21:24:56Z",
+        "t50_fid": null,
+        "type": "building",
+        "subtype": "hut",
+        "status": "derelict",
+        "name": "Tagua Coastwatch Station",
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [166.067795, -50.810493, 166.06781, -50.810486]
+    },
+    {
+      "type": "Feature",
+      "id": "014ddbac-78d8-7335-8828-8e64eb8c30df",
+      "geometry": { "type": "Point", "coordinates": [169.142385, -52.544] },
+      "properties": {
+        "id": "014ddbac-78d8-7335-8828-8e64eb8c30df",
+        "created_at": "2015-06-10T04:13:43Z",
+        "updated_at": "2015-06-10T04:13:43Z",
+        "t50_fid": null,
+        "type": "building",
+        "subtype": "hut",
+        "status": "derelict",
+        "name": null,
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [169.14238, -52.544006, 169.14241, -52.543999]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-78dc-b4d7-1c33e6c4b88a",
+      "geometry": { "type": "Point", "coordinates": [167.318597, -45.784541] },
+      "properties": {
+        "id": "01511d93-bc40-78dc-b4d7-1c33e6c4b88a",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 21302,
+        "type": "building",
+        "subtype": "hut",
+        "status": "historic",
+        "name": "Clark Hut",
+        "orientation": 355,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [167.318573, -45.784542, 167.318604, -45.784534]
+    },
+    {
+      "type": "Feature",
+      "id": "014c57f9-4440-761e-bc67-941cd0367879",
+      "geometry": { "type": "Point", "coordinates": [166.271912, -50.540126] },
+      "properties": {
+        "id": "014c57f9-4440-761e-bc67-941cd0367879",
+        "created_at": "2015-03-26T21:24:56Z",
+        "updated_at": "2015-03-26T21:24:56Z",
+        "t50_fid": null,
+        "type": "building",
+        "subtype": "hut",
+        "status": "historic",
+        "name": "Ranui Coastwatch Station",
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [166.271896, -50.540127, 166.271912, -50.540119]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7ba3-911c-d4edae456b39",
+      "geometry": { "type": "Point", "coordinates": [172.091759, -43.103716] },
+      "properties": {
+        "id": "01511d93-bc40-7ba3-911c-d4edae456b39",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2025-04-28T00:35:05Z",
+        "t50_fid": 124745,
+        "type": "building",
+        "subtype": "hut",
+        "status": "private",
+        "name": "Cunningham Stream Hut",
+        "orientation": 30,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.091736, -43.103722, 172.091766, -43.103714]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7ee5-9a53-7b7313b41bcd",
+      "geometry": { "type": "Point", "coordinates": [166.629294, -46.142954] },
+      "properties": {
+        "id": "01511d93-bc40-7ee5-9a53-7b7313b41bcd",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2024-12-19T20:12:26Z",
+        "t50_fid": 21284,
+        "type": "building",
+        "subtype": "hut",
+        "status": null,
+        "name": "Landing Shed",
+        "orientation": 327,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [166.629288, -46.142956, 166.629318, -46.142948]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7160-bec8-1d6985e9f726",
+      "geometry": { "type": "Point", "coordinates": [167.236408, -46.210247] },
+      "properties": {
+        "id": "01511d93-bc40-7160-bec8-1d6985e9f726",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 21290,
+        "type": "building",
+        "subtype": "hut",
+        "status": null,
+        "name": null,
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [167.236404, -46.210251, 167.236435, -46.210247]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3b10-75bb-bcc4-89e02ce0ad1f",
+      "geometry": { "type": "Point", "coordinates": [-176.621102, -44.105806] },
+      "properties": {
+        "id": "014f4eb1-3b10-75bb-bcc4-89e02ce0ad1f",
+        "created_at": "2015-08-21T05:18:02Z",
+        "updated_at": "2015-08-21T05:18:02Z",
+        "t50_fid": 5448153,
+        "type": "building",
+        "subtype": "hut",
+        "status": null,
+        "name": null,
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.621109, -44.105808, -176.621078, -44.105801]
+    },
+    {
+      "type": "Feature",
+      "id": "014c57f9-4440-7188-a1ed-8ccd910c6ca2",
+      "geometry": { "type": "Point", "coordinates": [166.220813, -50.524447] },
+      "properties": {
+        "id": "014c57f9-4440-7188-a1ed-8ccd910c6ca2",
+        "created_at": "2015-03-26T21:24:56Z",
+        "updated_at": "2015-03-26T21:24:56Z",
+        "t50_fid": null,
+        "type": "building",
+        "subtype": "hut",
+        "status": null,
+        "name": "Deas Head Hut",
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [166.22081, -50.524448, 166.220825, -50.524441]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7a3c-9e95-12ea87a241c2",
+      "geometry": { "type": "Point", "coordinates": [166.717822, -46.108452] },
+      "properties": {
+        "id": "01511d93-bc40-7a3c-9e95-12ea87a241c2",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2024-12-19T20:12:26Z",
+        "t50_fid": 21286,
+        "type": "building",
+        "subtype": "lodge",
+        "status": null,
+        "name": "Kisbee Lodge",
+        "orientation": 296,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [166.717819, -46.108456, 166.717834, -46.108452]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7c16-bd3d-b110a85ae57e",
+      "geometry": { "type": "Point", "coordinates": [168.775153, -44.496619] },
+      "properties": {
+        "id": "01511d93-bc40-7c16-bd3d-b110a85ae57e",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 122452,
+        "type": "building",
+        "subtype": "lodge",
+        "status": null,
+        "name": null,
+        "orientation": 34,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.775146, -44.49662, 168.775177, -44.496613]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3b10-715e-8916-01d07b33dac8",
+      "geometry": { "type": "Point", "coordinates": [-176.548028, -43.847282] },
+      "properties": {
+        "id": "014f4eb1-3b10-715e-8916-01d07b33dac8",
+        "created_at": "2015-08-21T05:18:02Z",
+        "updated_at": "2015-08-21T05:18:02Z",
+        "t50_fid": 5448650,
+        "type": "building",
+        "subtype": "lodge",
+        "status": null,
+        "name": "Chatham Lodge",
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.548035, -43.847282, -176.548004, -43.847275]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7d6d-96f7-f0affc8c89a2",
+      "geometry": { "type": "Point", "coordinates": [168.388959, -46.43003] },
+      "properties": {
+        "id": "01511d93-bc40-7d6d-96f7-f0affc8c89a2",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 25731,
+        "type": "building",
+        "subtype": "marae",
+        "status": null,
+        "name": "Murihiku Marae",
+        "orientation": 230,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.388931, -46.430031, 168.388962, -46.430023]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-703f-80c3-45ef7f29434e",
+      "geometry": { "type": "Point", "coordinates": [177.645037, -37.810478] },
+      "properties": {
+        "id": "01511d93-bc40-703f-80c3-45ef7f29434e",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2021-09-09T00:54:42Z",
+        "t50_fid": 247502,
+        "type": "building",
+        "subtype": "marae",
+        "status": null,
+        "name": null,
+        "orientation": 244,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [177.645035, -37.810478, 177.645065, -37.810474]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3b10-749f-9f0b-5b61935ec4fa",
+      "geometry": { "type": "Point", "coordinates": [-176.527509, -43.931238] },
+      "properties": {
+        "id": "014f4eb1-3b10-749f-9f0b-5b61935ec4fa",
+        "created_at": "2015-08-21T05:18:02Z",
+        "updated_at": "2015-08-21T05:18:02Z",
+        "t50_fid": 5448539,
+        "type": "building",
+        "subtype": "marae",
+        "status": null,
+        "name": "Whakamaharatanga Marae",
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.527512, -43.93124, -176.527481, -43.931232]
+    },
+    {
+      "type": "Feature",
+      "id": "01760185-12b8-73b7-b813-fa6f93b1f77b",
+      "geometry": { "type": "Point", "coordinates": [173.463586, -41.30613] },
+      "properties": {
+        "id": "01760185-12b8-73b7-b813-fa6f93b1f77b",
+        "created_at": "2020-11-25T22:27:47Z",
+        "updated_at": "2020-11-25T22:27:47Z",
+        "t50_fid": 7749140,
+        "type": "building",
+        "subtype": "mill",
+        "status": "derelict",
+        "name": null,
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [173.463562, -41.306137, 173.463593, -41.306129]
+    },
+    {
+      "type": "Feature",
+      "id": "016be3fb-bb70-77ff-a1fd-6d3004256f20",
+      "geometry": { "type": "Point", "coordinates": [172.118466, -41.172201] },
+      "properties": {
+        "id": "016be3fb-bb70-77ff-a1fd-6d3004256f20",
+        "created_at": "2019-07-12T02:20:54Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 7605659,
+        "type": "building",
+        "subtype": "mill",
+        "status": "historic",
+        "name": null,
+        "orientation": 312,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.118439, -41.172203, 172.118469, -41.172195]
+    },
+    {
+      "type": "Feature",
+      "id": "01729bc2-ee58-76ec-9513-b1bee87b49a0",
+      "geometry": { "type": "Point", "coordinates": [175.386624, -38.606126] },
+      "properties": {
+        "id": "01729bc2-ee58-76ec-9513-b1bee87b49a0",
+        "created_at": "2020-06-10T01:05:43Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 7722549,
+        "type": "building",
+        "subtype": "mill",
+        "status": "historic",
+        "name": "Endean's Mill",
+        "orientation": 280,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.386597, -38.606133, 175.386627, -38.606125]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-76f7-9d83-94db80e68cd4",
+      "geometry": { "type": "Point", "coordinates": [168.381921, -46.488783] },
+      "properties": {
+        "id": "01511d93-bc40-76f7-9d83-94db80e68cd4",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 24321,
+        "type": "building",
+        "subtype": "mill",
+        "status": null,
+        "name": null,
+        "orientation": 282,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.381897, -46.488785, 168.381927, -46.488777]
+    },
+    {
+      "type": "Feature",
+      "id": "01760185-12b8-7348-a6ed-35b33804699d",
+      "geometry": { "type": "Point", "coordinates": [176.962652, -37.956552] },
+      "properties": {
+        "id": "01760185-12b8-7348-a6ed-35b33804699d",
+        "created_at": "2020-11-25T22:27:47Z",
+        "updated_at": "2020-11-25T22:27:47Z",
+        "t50_fid": 7774889,
+        "type": "building",
+        "subtype": "mill",
+        "status": null,
+        "name": "Board Mill",
+        "orientation": 279,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.962646, -37.956558, 176.962677, -37.956551]
+    },
+    {
+      "type": "Feature",
+      "id": "015b4548-4d50-7c72-8340-08372bb2c088",
+      "geometry": { "type": "Point", "coordinates": [172.349756, -43.498773] },
+      "properties": {
+        "id": "015b4548-4d50-7c72-8340-08372bb2c088",
+        "created_at": "2017-04-06T22:00:18Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6405474,
+        "type": "building",
+        "subtype": "observatory",
+        "status": null,
+        "name": null,
+        "orientation": 187,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.349731, -43.498779, 172.349762, -43.498772]
+    },
+    {
+      "type": "Feature",
+      "id": "016deb71-0a48-7252-b181-ab74cd1b2214",
+      "geometry": { "type": "Point", "coordinates": [170.46407, -43.985537] },
+      "properties": {
+        "id": "016deb71-0a48-7252-b181-ab74cd1b2214",
+        "created_at": "2019-10-20T23:11:57Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 7671068,
+        "type": "building",
+        "subtype": "observatory",
+        "status": null,
+        "name": "Mount John Observatory",
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [170.464066, -43.985538, 170.464096, -43.985531]
+    },
+    {
+      "type": "Feature",
+      "id": "016deb71-0a48-7251-8946-79955ce783cf",
+      "geometry": { "type": "Point", "coordinates": [174.930019, -41.219274] },
+      "properties": {
+        "id": "016deb71-0a48-7251-8946-79955ce783cf",
+        "created_at": "2019-10-20T23:11:57Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 7676719,
+        "type": "building",
+        "subtype": "polytechnic",
+        "status": null,
+        "name": null,
+        "orientation": 197,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.929993, -41.21928, 174.930023, -41.219273]
+    },
+    {
+      "type": "Feature",
+      "id": "01760185-12b8-7b7f-b593-6e7f39537339",
+      "geometry": { "type": "Point", "coordinates": [176.24321, -38.167969] },
+      "properties": {
+        "id": "01760185-12b8-7b7f-b593-6e7f39537339",
+        "created_at": "2020-11-25T22:27:47Z",
+        "updated_at": "2020-11-25T22:27:47Z",
+        "t50_fid": 7778321,
+        "type": "building",
+        "subtype": "polytechnic",
+        "status": null,
+        "name": "Waiariki Institute of Technology",
+        "orientation": 32,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.243195, -38.167969, 176.24321, -38.167965]
+    },
+    {
+      "type": "Feature",
+      "id": "016be3fb-bb70-7e79-bd37-5eca5ddbf139",
+      "geometry": { "type": "Point", "coordinates": [171.945955, -42.318684] },
+      "properties": {
+        "id": "016be3fb-bb70-7e79-bd37-5eca5ddbf139",
+        "created_at": "2019-07-12T02:20:54Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 7604489,
+        "type": "building",
+        "subtype": "power_generation",
+        "status": "derelict",
+        "name": null,
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [171.945953, -42.318687, 171.945969, -42.318684]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7398-9b43-7e87bd8f5b7a",
+      "geometry": { "type": "Point", "coordinates": [167.617075, -45.776526] },
+      "properties": {
+        "id": "01511d93-bc40-7398-9b43-7e87bd8f5b7a",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 45767,
+        "type": "building",
+        "subtype": "power_generation",
+        "status": null,
+        "name": null,
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [167.61705, -45.776527, 167.617081, -45.77652]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7666-9b6d-43c44925f0a7",
+      "geometry": { "type": "Point", "coordinates": [169.944592, -45.348693] },
+      "properties": {
+        "id": "01511d93-bc40-7666-9b6d-43c44925f0a7",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 84340,
+        "type": "building",
+        "subtype": "power_generation",
+        "status": null,
+        "name": "Paerau Power Station",
+        "orientation": 221,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [169.944565, -45.348694, 169.944595, -45.348686]
+    },
+    {
+      "type": "Feature",
+      "id": "015a366a-0068-7702-9f01-ccc894fd8bb1",
+      "geometry": { "type": "Point", "coordinates": [176.782671, -39.664901] },
+      "properties": {
+        "id": "015a366a-0068-7702-9f01-ccc894fd8bb1",
+        "created_at": "2017-02-13T07:40:01Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6295518,
+        "type": "building",
+        "subtype": "prison",
+        "status": null,
+        "name": "Hawkes Bay Regional Prison",
+        "orientation": 56,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [176.782669, -39.664902, 176.7827, -39.664898]
+    },
+    {
+      "type": "Feature",
+      "id": "015b4548-4d50-7222-93a4-aa94f91e3cfd",
+      "geometry": { "type": "Point", "coordinates": [172.446025, -43.529051] },
+      "properties": {
+        "id": "015b4548-4d50-7222-93a4-aa94f91e3cfd",
+        "created_at": "2017-04-06T22:00:18Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6412024,
+        "type": "building",
+        "subtype": "prison",
+        "status": null,
+        "name": null,
+        "orientation": 270,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.445999, -43.529057, 172.44603, -43.529049]
+    },
+    {
+      "type": "Feature",
+      "id": "014c57f9-4440-7a8d-a82d-10bc66d6afaf",
+      "geometry": { "type": "Point", "coordinates": [166.278806, -50.5001] },
+      "properties": {
+        "id": "014c57f9-4440-7a8d-a82d-10bc66d6afaf",
+        "created_at": "2015-03-26T21:24:56Z",
+        "updated_at": "2015-03-26T21:24:56Z",
+        "t50_fid": null,
+        "type": "building",
+        "subtype": "research_centre",
+        "status": null,
+        "name": "Enderby Huts",
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [166.278793, -50.500107, 166.278809, -50.500099]
+    },
+    {
+      "type": "Feature",
+      "id": "015fc788-df88-7d4f-a4b4-84e39f3b55bb",
+      "geometry": { "type": "Point", "coordinates": [174.133934, -41.720023] },
+      "properties": {
+        "id": "015fc788-df88-7d4f-a4b4-84e39f3b55bb",
+        "created_at": "2017-11-17T01:12:37Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6494785,
+        "type": "building",
+        "subtype": "salt_works",
+        "status": null,
+        "name": null,
+        "orientation": 101,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.133911, -41.720024, 174.133942, -41.720016]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7248-8b4e-17d75a3f79a7",
+      "geometry": { "type": "Point", "coordinates": [168.127918, -46.898895] },
+      "properties": {
+        "id": "01511d93-bc40-7248-8b4e-17d75a3f79a7",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 21529,
+        "type": "building",
+        "subtype": "school",
+        "status": null,
+        "name": "Halfmoon Bay School",
+        "orientation": 292,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.127914, -46.898895, 168.127945, -46.898888]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7cfc-8b45-7b4b4bfce9b5",
+      "geometry": { "type": "Point", "coordinates": [168.299277, -46.545766] },
+      "properties": {
+        "id": "01511d93-bc40-7cfc-8b45-7b4b4bfce9b5",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 24139,
+        "type": "building",
+        "subtype": "school",
+        "status": null,
+        "name": null,
+        "orientation": 282,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.299271, -46.545773, 168.299301, -46.545765]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3b10-7d53-a2f7-33cbc7b3470c",
+      "geometry": { "type": "Point", "coordinates": [-176.234994, -44.243672] },
+      "properties": {
+        "id": "014f4eb1-3b10-7d53-a2f7-33cbc7b3470c",
+        "created_at": "2015-08-21T05:18:02Z",
+        "updated_at": "2015-08-21T05:18:02Z",
+        "t50_fid": 5448181,
+        "type": "building",
+        "subtype": "school",
+        "status": null,
+        "name": null,
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.235001, -44.243679, -176.23497, -44.243671]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7e4d-9161-ea9ae303a2c4",
+      "geometry": { "type": "Point", "coordinates": [172.536392, -41.066129] },
+      "properties": {
+        "id": "01511d93-bc40-7e4d-9161-ea9ae303a2c4",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 166251,
+        "type": "building",
+        "subtype": "shelter",
+        "status": "historic",
+        "name": "Tent Camp",
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.536377, -41.066135, 172.536392, -41.066128]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-73e1-8f8d-188c6a256cca",
+      "geometry": { "type": "Point", "coordinates": [167.374166, -45.586295] },
+      "properties": {
+        "id": "01511d93-bc40-73e1-8f8d-188c6a256cca",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 21312,
+        "type": "building",
+        "subtype": "shelter",
+        "status": null,
+        "name": null,
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [167.374161, -45.586296, 167.374191, -45.586288]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7e88-80ef-5145c892fcb0",
+      "geometry": { "type": "Point", "coordinates": [167.536179, -45.382828] },
+      "properties": {
+        "id": "01511d93-bc40-7e88-80ef-5145c892fcb0",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 53065,
+        "type": "building",
+        "subtype": "shelter",
+        "status": null,
+        "name": "Hanging Valley Shelter",
+        "orientation": 359,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [167.536179, -45.382835, 167.536194, -45.382828]
+    },
+    {
+      "type": "Feature",
+      "id": "01634713-a5a0-728d-b21b-4f8df9cadd6f",
+      "geometry": { "type": "Point", "coordinates": [175.4431, -40.116532] },
+      "properties": {
+        "id": "01634713-a5a0-728d-b21b-4f8df9cadd6f",
+        "created_at": "2018-05-09T22:44:20Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6612074,
+        "type": "building",
+        "subtype": "shingle_works",
+        "status": null,
+        "name": null,
+        "orientation": 14,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.443085, -40.116539, 175.4431, -40.116531]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7a19-a68a-2c78bc28ff90",
+      "geometry": { "type": "Point", "coordinates": [168.238818, -46.31432] },
+      "properties": {
+        "id": "01511d93-bc40-7a19-a68a-2c78bc28ff90",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 29337,
+        "type": "building",
+        "subtype": "silo",
+        "status": null,
+        "name": null,
+        "orientation": 328,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.238815, -46.314323, 168.238846, -46.31432]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3b10-7b0d-b72d-c20045763a27",
+      "geometry": { "type": "Point", "coordinates": [-176.497955, -43.971495] },
+      "properties": {
+        "id": "014f4eb1-3b10-7b0d-b72d-c20045763a27",
+        "created_at": "2015-08-21T05:18:02Z",
+        "updated_at": "2015-08-21T05:18:02Z",
+        "t50_fid": 5448405,
+        "type": "building",
+        "subtype": "silo",
+        "status": null,
+        "name": null,
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.497955, -43.971497, -176.49794, -43.971489]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7791-ac70-2d5f7938b139",
+      "geometry": { "type": "Point", "coordinates": [172.567451, -41.479052] },
+      "properties": {
+        "id": "01511d93-bc40-7791-ac70-2d5f7938b139",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 159431,
+        "type": "building",
+        "subtype": "stamping_battery",
+        "status": "derelict",
+        "name": null,
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.567444, -41.479053, 172.567474, -41.479046]
+    },
+    {
+      "type": "Feature",
+      "id": "018c7ef2-baf0-72af-a680-8d4a5c3c09d9",
+      "geometry": { "type": "Point", "coordinates": [168.791261, -44.853427] },
+      "properties": {
+        "id": "018c7ef2-baf0-72af-a680-8d4a5c3c09d9",
+        "created_at": "2023-12-18T22:01:26Z",
+        "updated_at": "2023-12-18T22:01:26Z",
+        "t50_fid": 8365911,
+        "type": "building",
+        "subtype": "stamping_battery",
+        "status": "derelict",
+        "name": "Homeward Bound Battery",
+        "orientation": 337,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.79126, -44.853428, 168.791275, -44.85342]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-77fb-a802-31dbd8cedacf",
+      "geometry": { "type": "Point", "coordinates": [172.071458, -41.791615] },
+      "properties": {
+        "id": "01511d93-bc40-77fb-a802-31dbd8cedacf",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 126849,
+        "type": "building",
+        "subtype": "stamping_battery",
+        "status": null,
+        "name": "Croesus Battery",
+        "orientation": 270,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.071457, -41.791618, 172.071472, -41.791615]
+    },
+    {
+      "type": "Feature",
+      "id": "016a1de0-7f08-7330-ae0f-91d19368bad4",
+      "geometry": { "type": "Point", "coordinates": [175.754962, -37.55987] },
+      "properties": {
+        "id": "016a1de0-7f08-7330-ae0f-91d19368bad4",
+        "created_at": "2019-04-14T22:03:33Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 7574175,
+        "type": "building",
+        "subtype": "stamping_battery",
+        "status": null,
+        "name": null,
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.754959, -37.559872, 175.75499, -37.559864]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-71e2-a15e-12d2777201b8",
+      "geometry": { "type": "Point", "coordinates": [167.276644, -45.52111] },
+      "properties": {
+        "id": "01511d93-bc40-71e2-a15e-12d2777201b8",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 21322,
+        "type": "building",
+        "subtype": "substation",
+        "status": null,
+        "name": "Manapouri Substation",
+        "orientation": 0,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [167.276642, -45.521111, 167.276657, -45.521103]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-71d6-bbd6-621c9de3c880",
+      "geometry": { "type": "Point", "coordinates": [168.303769, -46.584897] },
+      "properties": {
+        "id": "01511d93-bc40-71d6-bbd6-621c9de3c880",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 21759,
+        "type": "building",
+        "subtype": "substation",
+        "status": null,
+        "name": null,
+        "orientation": 37,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.303741, -46.584904, 168.303772, -46.584896]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3b10-77c3-b20b-4c549ae6c4f8",
+      "geometry": { "type": "Point", "coordinates": [-176.489967, -43.972937] },
+      "properties": {
+        "id": "014f4eb1-3b10-77c3-b20b-4c549ae6c4f8",
+        "created_at": "2015-08-21T05:18:02Z",
+        "updated_at": "2015-08-21T05:18:02Z",
+        "t50_fid": 5448413,
+        "type": "building",
+        "subtype": "substation",
+        "status": null,
+        "name": null,
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.48999, -43.972939, -176.48996, -43.972931]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7804-8c4d-83b80a9784ae",
+      "geometry": { "type": "Point", "coordinates": [168.234301, -46.439273] },
+      "properties": {
+        "id": "01511d93-bc40-7804-8c4d-83b80a9784ae",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 23708,
+        "type": "building",
+        "subtype": "surf_club",
+        "status": null,
+        "name": null,
+        "orientation": 37,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.234299, -46.439274, 168.234314, -46.439266]
+    },
+    {
+      "type": "Feature",
+      "id": "01836892-7038-710e-9347-9ccd54c1b77e",
+      "geometry": { "type": "Point", "coordinates": [174.75636, -36.738869] },
+      "properties": {
+        "id": "01836892-7038-710e-9347-9ccd54c1b77e",
+        "created_at": "2022-09-23T04:19:31Z",
+        "updated_at": "2022-09-23T04:19:31Z",
+        "t50_fid": 8207439,
+        "type": "building",
+        "subtype": "surf_club",
+        "status": null,
+        "name": "Mairangi Bay Surf Life Saving Club",
+        "orientation": 152,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.756332, -36.738869, 174.756363, -36.738865]
+    },
+    {
+      "type": "Feature",
+      "id": "015a366a-0068-7563-a5ec-234048b4f3ce",
+      "geometry": { "type": "Point", "coordinates": [172.585569, -43.523767] },
+      "properties": {
+        "id": "015a366a-0068-7563-a5ec-234048b4f3ce",
+        "created_at": "2017-02-13T07:40:01Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6289860,
+        "type": "building",
+        "subtype": "university",
+        "status": null,
+        "name": null,
+        "orientation": 121,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.585541, -43.523773, 172.585571, -43.523766]
+    },
+    {
+      "type": "Feature",
+      "id": "015b4548-4d50-77d4-b33c-32f3d87c5abf",
+      "geometry": { "type": "Point", "coordinates": [172.461307, -43.645088] },
+      "properties": {
+        "id": "015b4548-4d50-77d4-b33c-32f3d87c5abf",
+        "created_at": "2017-04-06T22:00:18Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6407503,
+        "type": "building",
+        "subtype": "university",
+        "status": null,
+        "name": "Lincoln University",
+        "orientation": 79,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.461304, -43.645088, 172.461334, -43.645084]
+    },
+    {
+      "type": "Feature",
+      "id": "01760185-12b8-7ecf-b50d-857e57e6dac1",
+      "geometry": { "type": "Point", "coordinates": [174.103365, -39.32365] },
+      "properties": {
+        "id": "01760185-12b8-7ecf-b50d-857e57e6dac1",
+        "created_at": "2020-11-25T22:27:47Z",
+        "updated_at": "2020-11-25T22:27:47Z",
+        "t50_fid": 7812986,
+        "type": "building",
+        "subtype": "visitor_centre",
+        "status": null,
+        "name": null,
+        "orientation": 315,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.103363, -39.32365, 174.103378, -39.323647]
+    },
+    {
+      "type": "Feature",
+      "id": "0181ad2b-6800-73f7-a8ca-627062f70ba8",
+      "geometry": { "type": "Point", "coordinates": [175.122997, -40.987268] },
+      "properties": {
+        "id": "0181ad2b-6800-73f7-a8ca-627062f70ba8",
+        "created_at": "2022-06-29T01:55:12Z",
+        "updated_at": "2022-06-29T01:55:12Z",
+        "t50_fid": 8150364,
+        "type": "building",
+        "subtype": "visitor_centre",
+        "status": null,
+        "name": "Staglands",
+        "orientation": 169,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.122971, -40.987274, 175.123001, -40.987267]
+    },
+    {
+      "type": "Feature",
+      "id": "015fc788-df88-737a-83bb-8b9001069159",
+      "geometry": { "type": "Point", "coordinates": [174.433031, -35.871831] },
+      "properties": {
+        "id": "015fc788-df88-737a-83bb-8b9001069159",
+        "created_at": "2017-11-17T01:12:37Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 6513414,
+        "type": "building",
+        "subtype": "water_treatment_plant",
+        "status": null,
+        "name": null,
+        "orientation": 328,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [174.433029, -35.871834, 174.43306, -35.87183]
+    },
+    {
+      "type": "Feature",
+      "id": "016deb71-0a48-7cc2-b3ff-448d1de318de",
+      "geometry": { "type": "Point", "coordinates": [175.743883, -36.848855] },
+      "properties": {
+        "id": "016deb71-0a48-7cc2-b3ff-448d1de318de",
+        "created_at": "2019-10-20T23:11:57Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 7694702,
+        "type": "building",
+        "subtype": "water_treatment_plant",
+        "status": null,
+        "name": "Cooks Beach Water Treatment Plant",
+        "orientation": 182,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [175.743881, -36.848858, 175.743896, -36.848854]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7f05-813e-2fd069eefe4e",
+      "geometry": { "type": "Point", "coordinates": [168.876811, -45.326948] },
+      "properties": {
+        "id": "01511d93-bc40-7f05-813e-2fd069eefe4e",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-11-25T22:27:47Z",
+        "t50_fid": 66091,
+        "type": "building",
+        "subtype": null,
+        "status": "derelict",
+        "name": null,
+        "orientation": 113,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [168.876785, -45.326954, 168.876816, -45.326946]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-705b-a1aa-e1ffb9b84bc4",
+      "geometry": { "type": "Point", "coordinates": [170.389337, -43.681683] },
+      "properties": {
+        "id": "01511d93-bc40-705b-a1aa-e1ffb9b84bc4",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 105872,
+        "type": "building",
+        "subtype": null,
+        "status": "derelict",
+        "name": "Birdcage Hut",
+        "orientation": 131,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [170.389313, -43.681686, 170.389343, -43.681683]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-712a-821d-1c7e4bf4ac85",
+      "geometry": { "type": "Point", "coordinates": [169.823768, -44.169491] },
+      "properties": {
+        "id": "01511d93-bc40-712a-821d-1c7e4bf4ac85",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 123596,
+        "type": "building",
+        "subtype": null,
+        "status": "historic",
+        "name": null,
+        "orientation": 101,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [169.823761, -44.169495, 169.823792, -44.169491]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-75c8-bffd-76c3062cfd8a",
+      "geometry": { "type": "Point", "coordinates": [171.144446, -42.962874] },
+      "properties": {
+        "id": "01511d93-bc40-75c8-bffd-76c3062cfd8a",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 138523,
+        "type": "building",
+        "subtype": null,
+        "status": "historic",
+        "name": "Cedar Flat Hut",
+        "orientation": 24,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [171.14444, -42.962875, 171.14447, -42.962868]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3b10-7d0e-8d9e-19b484673806",
+      "geometry": { "type": "Point", "coordinates": [-176.202577, -44.319328] },
+      "properties": {
+        "id": "014f4eb1-3b10-7d0e-8d9e-19b484673806",
+        "created_at": "2015-08-21T05:18:02Z",
+        "updated_at": "2015-08-21T05:18:02Z",
+        "t50_fid": 5448164,
+        "type": "building",
+        "subtype": null,
+        "status": "historic",
+        "name": null,
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.202591, -44.319332, -176.202576, -44.319328]
+    },
+    {
+      "type": "Feature",
+      "id": "014c57f9-4440-734e-870b-56fcce731e23",
+      "geometry": { "type": "Point", "coordinates": [166.280847, -50.49865] },
+      "properties": {
+        "id": "014c57f9-4440-734e-870b-56fcce731e23",
+        "created_at": "2015-03-26T21:24:56Z",
+        "updated_at": "2015-03-26T21:24:56Z",
+        "t50_fid": null,
+        "type": "building",
+        "subtype": null,
+        "status": "historic",
+        "name": "Stella Hut",
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [166.280823, -50.498657, 166.280853, -50.49865]
+    },
+    {
+      "type": "Feature",
+      "id": "0167a48e-b090-73b7-b779-f9b90698fa31",
+      "geometry": { "type": "Point", "coordinates": [172.296534, -42.907775] },
+      "properties": {
+        "id": "0167a48e-b090-73b7-b779-f9b90698fa31",
+        "created_at": "2018-12-12T22:34:34Z",
+        "updated_at": "2026-09-30T23:03:41Z",
+        "t50_fid": 6758047,
+        "type": "building",
+        "subtype": null,
+        "status": "private",
+        "name": "Seldom Inn Hut",
+        "orientation": 49,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [172.296509, -42.907776, 172.296539, -42.907768]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7c76-8111-1dcd34440804",
+      "geometry": { "type": "Point", "coordinates": [166.612269, -46.15559] },
+      "properties": {
+        "id": "01511d93-bc40-7c76-8111-1dcd34440804",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 21281,
+        "type": "building",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "orientation": 10,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [166.612244, -46.15559, 166.612274, -46.155586]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d93-bc40-7eeb-888b-457b7971b549",
+      "geometry": { "type": "Point", "coordinates": [167.267133, -45.526501] },
+      "properties": {
+        "id": "01511d93-bc40-7eeb-888b-457b7971b549",
+        "created_at": "2015-11-19T02:30:00Z",
+        "updated_at": "2020-06-10T01:05:43Z",
+        "t50_fid": 21315,
+        "type": "building",
+        "subtype": null,
+        "status": null,
+        "name": "ECNZ Hostel",
+        "orientation": 45,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [167.267105, -45.526505, 167.267136, -45.526501]
+    },
+    {
+      "type": "Feature",
+      "id": "014f4eb1-3b10-75ff-8ec0-1e42c7ec88f1",
+      "geometry": { "type": "Point", "coordinates": [-176.625394, -44.111017] },
+      "properties": {
+        "id": "014f4eb1-3b10-75ff-8ec0-1e42c7ec88f1",
+        "created_at": "2015-08-21T05:18:02Z",
+        "updated_at": "2015-08-21T05:18:02Z",
+        "t50_fid": 5448149,
+        "type": "building",
+        "subtype": null,
+        "status": null,
+        "name": null,
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [-176.625397, -44.111023, -176.625366, -44.111015]
+    },
+    {
+      "type": "Feature",
+      "id": "014c57f9-4440-7784-842c-e207902db69b",
+      "geometry": { "type": "Point", "coordinates": [166.279368, -50.500159] },
+      "properties": {
+        "id": "014c57f9-4440-7784-842c-e207902db69b",
+        "created_at": "2015-03-26T21:24:56Z",
+        "updated_at": "2015-03-26T21:24:56Z",
+        "t50_fid": null,
+        "type": "building",
+        "subtype": null,
+        "status": null,
+        "name": "Castaway boatshed",
+        "orientation": null,
+        "theme": "buildings",
+        "metadata": null
+      },
+      "bbox": [166.279343, -50.50016, 166.279373, -50.500153]
+    }
+  ]
+}

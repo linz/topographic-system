@@ -1,0 +1,119 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "0151c73b-1608-7ded-bbc5-813ae43ef393",
+      "geometry": { "type": "Point", "coordinates": [166.642229, -46.172895] },
+      "properties": {
+        "id": "0151c73b-1608-7ded-bbc5-813ae43ef393",
+        "created_at": "2015-12-22T01:08:37Z",
+        "updated_at": "2020-06-10T00:46:29Z",
+        "t50_fid": 3499711,
+        "type": "soakhole",
+        "name": null,
+        "height": null,
+        "orientation": 200,
+        "temperature_indicator": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [166.642227, -46.172901, 166.642242, -46.172894]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c76f-83e8-7fe3-8fd7-5044b1617e07",
+      "geometry": { "type": "Point", "coordinates": [-176.510955, -43.92094] },
+      "properties": {
+        "id": "0151c76f-83e8-7fe3-8fd7-5044b1617e07",
+        "created_at": "2015-12-22T02:05:53Z",
+        "updated_at": "2015-12-22T02:05:53Z",
+        "t50_fid": 5451615,
+        "type": "soakhole",
+        "name": null,
+        "height": null,
+        "orientation": null,
+        "temperature_indicator": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [-176.510956, -43.92094, -176.510941, -43.920933]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c73b-96f0-711e-a117-44b2a1d6fb66",
+      "geometry": { "type": "Point", "coordinates": [168.688841, -45.434854] },
+      "properties": {
+        "id": "0151c73b-96f0-711e-a117-44b2a1d6fb66",
+        "created_at": "2015-12-22T01:09:10Z",
+        "updated_at": "2015-12-22T01:09:10Z",
+        "t50_fid": 3503854,
+        "type": "spring",
+        "name": "Bright Water Spring",
+        "height": null,
+        "orientation": null,
+        "temperature_indicator": "cold",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [168.688828, -45.43486, 168.688843, -45.434853]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c73b-96f0-7595-854e-ed658911e891",
+      "geometry": { "type": "Point", "coordinates": [170.664612, -44.373746] },
+      "properties": {
+        "id": "0151c73b-96f0-7595-854e-ed658911e891",
+        "created_at": "2015-12-22T01:09:10Z",
+        "updated_at": "2015-12-22T01:09:10Z",
+        "t50_fid": 3503855,
+        "type": "spring",
+        "name": null,
+        "height": null,
+        "orientation": null,
+        "temperature_indicator": "cold",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [170.664597, -44.373753, 170.664612, -44.373745]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c73b-96f0-741e-8794-f8dd2c8c98a7",
+      "geometry": { "type": "Point", "coordinates": [170.571567, -43.37565] },
+      "properties": {
+        "id": "0151c73b-96f0-741e-8794-f8dd2c8c98a7",
+        "created_at": "2015-12-22T01:09:10Z",
+        "updated_at": "2015-12-22T01:09:10Z",
+        "t50_fid": 3503857,
+        "type": "spring",
+        "name": null,
+        "height": null,
+        "orientation": null,
+        "temperature_indicator": "hot",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [170.571564, -43.375656, 170.571594, -43.375648]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c73b-96f0-7d1d-adcc-2d2db6de0070",
+      "geometry": { "type": "Point", "coordinates": [172.674361, -42.426025] },
+      "properties": {
+        "id": "0151c73b-96f0-7d1d-adcc-2d2db6de0070",
+        "created_at": "2015-12-22T01:09:10Z",
+        "updated_at": "2017-04-06T22:02:55Z",
+        "t50_fid": 3503875,
+        "type": "spring",
+        "name": "Cow Stream Hot Pools",
+        "height": null,
+        "orientation": null,
+        "temperature_indicator": "hot",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [172.674347, -42.426025, 172.674362, -42.426022]
+    }
+  ]
+}

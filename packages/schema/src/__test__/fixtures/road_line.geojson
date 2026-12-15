@@ -1,0 +1,1661 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "018e59fd-c0d0-74c6-a9b8-0f87e28fd58d",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.771571, -40.307059],
+          [175.817875, -40.33288]
+        ]
+      },
+      "properties": {
+        "id": "018e59fd-c0d0-74c6-a9b8-0f87e28fd58d",
+        "created_at": "2024-03-20T03:53:06Z",
+        "updated_at": "2026-11-01T20:08:41Z",
+        "t50_fid": 8403852,
+        "type": "road",
+        "name": null,
+        "status": "closed",
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2026-11-01T20:08:41Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3044263,\"source_table\":\"roads\",\"source_updated_at\":\"2026-11-01T20:08:41Z\",\"table_column\":null}]"
+      },
+      "bbox": [175.771545, -40.332886, 175.81842, -40.307053]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7d81-962d-0ea2f841fec3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.308366, -37.808598],
+          [175.315058, -37.812727]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7d81-962d-0ea2f841fec3",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3238122,
+        "type": "road",
+        "name": "WESTON LEA DRIVE",
+        "status": "under_construction",
+        "surface": "unmetalled",
+        "lane_count": 2,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1813071,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [175.308365, -37.812733, 175.315063, -37.807968]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7462-b4a8-13285747fbdf",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [171.801523, -43.883656],
+          [171.79628, -43.881998]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7462-b4a8-13285747fbdf",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3246161,
+        "type": "road",
+        "name": "CRUM STREET",
+        "status": "under_construction",
+        "surface": "sealed",
+        "lane_count": 2,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3049941,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [171.796265, -43.884544, 171.801529, -43.881992]
+    },
+    {
+      "type": "Feature",
+      "id": "017f6738-8640-76fe-b4a7-f5e223f43a2f",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.350888, -37.823187],
+          [175.33091, -37.771233]
+        ]
+      },
+      "properties": {
+        "id": "017f6738-8640-76fe-b4a7-f5e223f43a2f",
+        "created_at": "2022-03-08T01:50:32Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 8114225,
+        "type": "road",
+        "name": null,
+        "status": "under_construction",
+        "surface": "unmetalled",
+        "lane_count": 4,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [175.330887, -37.823189, 175.350891, -37.771233]
+    },
+    {
+      "type": "Feature",
+      "id": "017f6738-8640-7632-9b1b-471b57c7d655",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.33503, -37.777172],
+          [175.341652, -37.774491]
+        ]
+      },
+      "properties": {
+        "id": "017f6738-8640-7632-9b1b-471b57c7d655",
+        "created_at": "2022-03-08T01:50:32Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 8114534,
+        "type": "road",
+        "name": null,
+        "status": "under_construction",
+        "surface": "sealed",
+        "lane_count": 2,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [175.335007, -37.777172, 175.341675, -37.774418]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7b24-bd32-23f520cc1f6a",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [171.851545, -42.101157],
+          [171.936995, -41.857867]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7b24-bd32-23f520cc1f6a",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3197173,
+        "type": "road",
+        "name": "STATE HIGHWAY 69",
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 2,
+        "highway_number": "69",
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3061525,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [171.836777, -42.101158, 171.936996, -41.857861]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7775-9d1f-2772b40fef13",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [169.915037, -44.778842],
+          [169.838631, -44.893942]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7775-9d1f-2772b40fef13",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3197178,
+        "type": "road",
+        "name": "HAWKDUN RUNS ROAD",
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1771150,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [169.838608, -44.893944, 169.915085, -44.777138]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-79d8-9244-d8c6ff6d286b",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [169.943189, -45.420876],
+          [169.900035, -45.593867]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-79d8-9244-d8c6ff6d286b",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3197179,
+        "type": "road",
+        "name": "OLD DUNSTAN ROAD",
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3055956,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [169.898727, -45.593868, 169.96904, -45.420876]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7b9a-9764-f32855699eb0",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [171.598795, -43.733334],
+          [171.549948, -43.599458]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7b9a-9764-f32855699eb0",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-08-13T22:16:10Z",
+        "t50_fid": 3197182,
+        "type": "road",
+        "name": "ASHBURTON RIVER ROAD",
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-08-13T22:16:10Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1787809,\"source_table\":\"roads\",\"source_updated_at\":\"2025-08-13T22:16:10Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [171.54953, -43.733337, 171.598801, -43.599457]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-71b4-87eb-c026a9cd8bf9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [169.975641, -44.905377],
+          [169.92014, -44.779109]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-71b4-87eb-c026a9cd8bf9",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3197183,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [169.920135, -44.90538, 169.975647, -44.779102]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7aa7-8b38-93eb1896a266",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [170.199047, -44.570878],
+          [170.259536, -44.415715]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7aa7-8b38-93eb1896a266",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3197184,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": "mp",
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [170.198532, -44.580597, 170.294312, -44.415714]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7b54-8ee5-5d4aad8c5da1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [168.175229, -45.782858],
+          [168.128989, -45.85854]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7b54-8ee5-5d4aad8c5da1",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-12-04T01:04:51Z",
+        "t50_fid": 3197194,
+        "type": "road",
+        "name": "WREYS BUSH MOSSBURN ROAD",
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 2,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-12-04T01:04:51Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3062800,\"source_table\":\"roads\",\"source_updated_at\":\"2025-12-04T01:04:51Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [168.127975, -45.858547, 168.175232, -45.782852]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7609-9775-ce0ba22a3a2a",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [176.027309, -38.076054],
+          [176.083596, -37.972211]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7609-9775-ce0ba22a3a2a",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3197278,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [176.027283, -38.076057, 176.083603, -37.97221]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7814-bf2e-98a696771eb2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [170.820613, -45.389518],
+          [170.730238, -45.472688]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7814-bf2e-98a696771eb2",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3197393,
+        "type": "road",
+        "name": "HORSE RANGE ROAD",
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3043167,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [170.730225, -45.472694, 170.820618, -45.389511]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7153-973c-3f78aff51cc9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [176.691904, -38.457569],
+          [176.572553, -38.521586]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7153-973c-3f78aff51cc9",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3197857,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 2,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [176.572525, -38.521587, 176.69191, -38.457565]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7128-af5d-d9f2fb8686ef",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [177.151447, -38.756428],
+          [177.132296, -38.818105]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7128-af5d-d9f2fb8686ef",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3197873,
+        "type": "road",
+        "name": "LAKE ROAD",
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": "38",
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3070647,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [177.123001, -38.818111, 177.151474, -38.756424]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-779a-a0bb-80559d4e0824",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [170.844511, -44.771821],
+          [170.843493, -44.81128]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-779a-a0bb-80559d4e0824",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3198511,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1782173,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]"
+      },
+      "bbox": [170.835342, -44.811287, 170.844574, -44.77182]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7762-9ef6-d4e58a9ac2b6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [168.226933, -45.860374],
+          [168.247977, -45.819951]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7762-9ef6-d4e58a9ac2b6",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3198681,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [168.226913, -45.867428, 168.26268, -45.81995]
+    },
+    {
+      "type": "Feature",
+      "id": "0174b85b-d460-7d22-b827-7cddacf82d93",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.843057, -41.138243],
+          [175.835879, -41.083024]
+        ]
+      },
+      "properties": {
+        "id": "0174b85b-d460-7d22-b827-7cddacf82d93",
+        "created_at": "2020-09-23T00:27:40Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3199357,
+        "type": "road",
+        "name": "NGAUMU ROAD",
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [175.829819, -41.138245, 175.843063, -41.083023]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7859-83cc-70ebd2f06739",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [176.160171, -39.448326],
+          [176.117907, -39.408505]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7859-83cc-70ebd2f06739",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3199790,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": "mp",
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [176.116287, -39.44833, 176.160172, -39.408504]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-73e3-a4e3-85994c7cf71e",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [169.901989, -46.246289],
+          [169.855083, -46.260055]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-73e3-a4e3-85994c7cf71e",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3201252,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1773588,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]"
+      },
+      "bbox": [169.855057, -46.260056, 169.902054, -46.246288]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7e00-9ced-80af21206042",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.993396, -38.327398],
+          [175.956317, -38.299152]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7e00-9ced-80af21206042",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3205531,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [175.956299, -38.327404, 175.993423, -38.299149]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7f0d-a03e-2b6243a51021",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [174.464433, -36.218775],
+          [174.442108, -36.199517]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7f0d-a03e-2b6243a51021",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3205658,
+        "type": "road",
+        "name": "POLLARD ROAD",
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [174.436127, -36.219105, 174.464447, -36.199516]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7924-a925-771088b82dd4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [177.663593, -38.495956],
+          [177.672204, -38.493161]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7924-a925-771088b82dd4",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3207226,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": "mp",
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3034981,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]"
+      },
+      "bbox": [177.663589, -38.496155, 177.672211, -38.49316]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7516-bae1-86fed70e6071",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [169.378379, -45.96675],
+          [169.391064, -45.951729]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7516-bae1-86fed70e6071",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3210388,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [169.378372, -45.966751, 169.391068, -45.951725]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-78b3-b024-0684cce5c669",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [173.291848, -41.290978],
+          [173.290921, -41.282937]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-78b3-b024-0684cce5c669",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3213146,
+        "type": "road",
+        "name": "WESTBROOK TERRACE",
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": "one_way",
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1789642,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [173.290863, -41.290981, 173.291855, -41.282936]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7b35-ab99-a965c28a604a",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [173.400084, -41.238163],
+          [173.396414, -41.251309]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7b35-ab99-a965c28a604a",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3213661,
+        "type": "road",
+        "name": "TEAL VALLEY ROAD",
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1788375,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [173.396408, -41.251312, 173.400955, -41.238163]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7c6e-99a5-e3fedb8fbf08",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [176.880884, -39.207746],
+          [176.864801, -39.214254]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7c6e-99a5-e3fedb8fbf08",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3214980,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 2,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3024234,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]"
+      },
+      "bbox": [176.863983, -39.214607, 176.88089, -39.207745]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-72c4-b8d7-447d5f95645f",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [176.539277, -38.635455],
+          [176.554107, -38.637474]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-72c4-b8d7-447d5f95645f",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3215639,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1808149,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]"
+      },
+      "bbox": [176.539276, -38.642368, 176.554108, -38.635452]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-76c5-af93-be5ddd40f715",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [174.143145, -39.03782],
+          [174.13847, -39.038912]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-76c5-af93-be5ddd40f715",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3216261,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": "3",
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [174.138443, -39.038914, 174.143173, -39.037792]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7578-b104-901e9185b277",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [173.996187, -36.171655],
+          [174.012927, -36.164949]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7578-b104-901e9185b277",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3219557,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": "mp",
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1819300,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]"
+      },
+      "bbox": [173.996185, -36.171669, 174.013245, -36.164948]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7a5c-b981-e9ca20459110",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [168.327118, -46.3778],
+          [168.347348, -46.377772]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7a5c-b981-e9ca20459110",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2026-11-01T20:08:41Z",
+        "t50_fid": 3222806,
+        "type": "road",
+        "name": "RENFREW STREET",
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 2,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [168.327118, -46.377808, 168.347351, -46.377766]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-73ed-bba1-694ac215ec39",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [174.772052, -41.293847],
+          [174.782267, -41.29714]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-73ed-bba1-694ac215ec39",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3228495,
+        "type": "road",
+        "name": "VIVIAN STREET",
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 2,
+        "highway_number": "1",
+        "way_count": "one_way",
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3040307,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [174.772049, -41.297146, 174.782272, -41.293846]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7606-9272-1c6ece5fd83e",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [174.805572, -41.235847],
+          [174.808015, -41.232104]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7606-9272-1c6ece5fd83e",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3228569,
+        "type": "road",
+        "name": "STATE HIGHWAY 1",
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": "1",
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3027687,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [174.805557, -41.235847, 174.808029, -41.232098]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7390-a594-967a4683f705",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [173.189439, -41.415218],
+          [173.181379, -41.420369]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7390-a594-967a4683f705",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3229141,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3072148,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]"
+      },
+      "bbox": [173.181015, -41.42099, 173.190033, -41.415215]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-79cb-b358-34e8c802f598",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [177.96179, -38.54482],
+          [177.958139, -38.537015]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-79cb-b358-34e8c802f598",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3235187,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": "mp",
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [177.958115, -38.544823, 177.961792, -38.537014]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-722d-8b1e-052b7c67efea",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [178.037334, -38.644201],
+          [178.042705, -38.643668]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-722d-8b1e-052b7c67efea",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3235234,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": "mp",
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [178.037308, -38.644207, 178.042709, -38.643661]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-713f-87d6-7f9bf46d44d6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [174.579432, -36.839544],
+          [174.571456, -36.838077]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-713f-87d6-7f9bf46d44d6",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-12-04T01:04:51Z",
+        "t50_fid": 3235330,
+        "type": "road",
+        "name": "HASZARD ROAD",
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": "mp",
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-12-04T01:04:51Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1818610,\"source_table\":\"roads\",\"source_updated_at\":\"2025-12-04T01:04:51Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [174.571442, -36.839622, 174.579437, -36.838074]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7fed-8b2c-8789d607862c",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [168.335388, -46.602477],
+          [168.329169, -46.601797]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7fed-8b2c-8789d607862c",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3241286,
+        "type": "road",
+        "name": "LAGAN STREET",
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 2,
+        "highway_number": null,
+        "way_count": "one_way",
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":1776247,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [168.329163, -46.602478, 168.335388, -46.601791]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7a62-aab7-8c1d116f1d43",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [168.30823, -46.431755],
+          [168.307529, -46.435136]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7a62-aab7-8c1d116f1d43",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2026-11-01T20:08:41Z",
+        "t50_fid": 3241422,
+        "type": "road",
+        "name": "OAKRIDGE WAY",
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": "mp",
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [168.3069, -46.435143, 168.308243, -46.431755]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7e92-b33a-c9d1039ab6da",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [172.642159, -42.879886],
+          [172.646823, -42.883587]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7e92-b33a-c9d1039ab6da",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3247030,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3031197,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]"
+      },
+      "bbox": [172.642136, -42.883587, 172.646851, -42.879879]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7b7d-ab9c-a6b655b7ab99",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.889246, -37.524308],
+          [175.893039, -37.52042]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7b7d-ab9c-a6b655b7ab99",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3258884,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": "mp",
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [175.889221, -37.524345, 175.893066, -37.520416]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7339-9c57-cee86f228b20",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [177.956601, -38.692428],
+          [177.95346, -38.690093]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7339-9c57-cee86f228b20",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3259058,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": "mp",
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [177.953445, -38.692429, 177.956604, -38.69009]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7a55-ad33-9648e88d1efd",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.704776, -36.832197],
+          [175.704004, -36.834432]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7a55-ad33-9648e88d1efd",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3263117,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": "one_way",
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [175.703918, -36.834435, 175.704803, -36.832191]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7773-b6b8-dab817830ce9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [170.366822, -45.884793],
+          [170.367322, -45.883638]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7773-b6b8-dab817830ce9",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3269117,
+        "type": "road",
+        "name": "PINFOLD PLACE",
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [170.366318, -45.8848, 170.367325, -45.883636]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7809-baa7-7fa57e2e32a1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [176.494075, -39.333098],
+          [176.502388, -39.340688]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7809-baa7-7fa57e2e32a1",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3278709,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": "one_way",
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [176.493408, -39.340694, 176.502396, -39.333092]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7420-9348-8cced18101b5",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [174.769788, -36.856257],
+          [174.767689, -36.858293]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7420-9348-8cced18101b5",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3288955,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": "1",
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [174.767685, -36.858299, 174.769791, -36.856251]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7281-a431-b9e99e5e1ca2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [170.499372, -45.886766],
+          [170.499942, -45.886706]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7281-a431-b9e99e5e1ca2",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3295209,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": "1",
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3056477,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":null}]"
+      },
+      "bbox": [170.499359, -45.886868, 170.499969, -45.8867]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7862-b68d-3115242bbfbc",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [174.836406, -41.325065],
+          [174.836924, -41.325163]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7862-b68d-3115242bbfbc",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3302800,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": "one_way",
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": "w",
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [174.83638, -41.325169, 174.836929, -41.32476]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7cf3-8ba1-aa5bffb65195",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.111696, -38.261509],
+          [175.110754, -38.260532]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7cf3-8ba1-aa5bffb65195",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3306595,
+        "type": "road",
+        "name": "WAITOMO VILLAGE ROAD",
+        "status": null,
+        "surface": "metalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": "one_way",
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3053601,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [175.110748, -38.261513, 175.11171, -38.260529]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-7e29-8139-ed18fbaf3361",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [176.876759, -39.510715],
+          [176.876373, -39.510624],
+          [176.876147, -39.510916],
+          [176.876673, -39.511105],
+          [176.876759, -39.510715]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-7e29-8139-ed18fbaf3361",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3308145,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 2,
+        "highway_number": "2",
+        "way_count": "one_way",
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [176.876129, -39.51115, 176.876877, -39.510601]
+    },
+    {
+      "type": "Feature",
+      "id": "015fc78d-6b98-7afa-b509-71e9e5abd1f9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [174.132038, -35.652703],
+          [174.132021, -35.652529]
+        ]
+      },
+      "properties": {
+        "id": "015fc78d-6b98-7afa-b509-71e9e5abd1f9",
+        "created_at": "2017-11-17T01:17:35Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 3323785,
+        "type": "road",
+        "name": "KERSHAW ROAD",
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 1,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [174.132019, -35.652706, 174.132065, -35.652527]
+    },
+    {
+      "type": "Feature",
+      "id": "01518d75-a848-710a-816c-e744472a4431",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [174.753506, -36.915534],
+          [174.760895, -36.9181],
+          [174.764007, -36.920005],
+          [174.75664, -36.917555],
+          [174.753506, -36.915534]
+        ]
+      },
+      "properties": {
+        "id": "01518d75-a848-710a-816c-e744472a4431",
+        "created_at": "2015-12-10T19:54:37Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 6082131,
+        "type": "road",
+        "name": "SOUTH-WESTERN MOTORWAY",
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 1,
+        "highway_number": "20",
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": null,
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [174.753479, -36.920006, 174.764008, -36.915527]
+    },
+    {
+      "type": "Feature",
+      "id": "019428a6-2a30-774d-b131-98627429a995",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.056943, -41.161216],
+          [175.051834, -41.156151]
+        ]
+      },
+      "properties": {
+        "id": "019428a6-2a30-774d-b131-98627429a995",
+        "created_at": "2025-01-02T20:12:46Z",
+        "updated_at": "2025-01-02T20:12:46Z",
+        "t50_fid": 8462717,
+        "type": "road",
+        "name": "MARGARET MAHY DRIVE",
+        "status": null,
+        "surface": "sealed",
+        "lane_count": 2,
+        "highway_number": null,
+        "way_count": null,
+        "hierarchy": null,
+        "road_access": "mp",
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": "[{\"imported_at\":\"2025-01-02T20:12:46Z\",\"source\":\"linz_aims\",\"source_column\":\"name\",\"source_key_name\":\"road_id\",\"source_key_value\":3080996,\"source_table\":\"roads\",\"source_updated_at\":\"2025-01-02T20:12:46Z\",\"table_column\":\"name\"}]"
+      },
+      "bbox": [175.051605, -41.161217, 175.056946, -41.156151]
+    },
+    {
+      "type": "Feature",
+      "id": "0198a581-4810-72cf-9999-ca42abc58eb6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [174.307145, -35.345612],
+          [174.309352, -35.345828]
+        ]
+      },
+      "properties": {
+        "id": "0198a581-4810-72cf-9999-ca42abc58eb6",
+        "created_at": "2025-08-13T22:16:10Z",
+        "updated_at": "2025-08-13T22:16:10Z",
+        "t50_fid": 8510045,
+        "type": "road",
+        "name": null,
+        "status": null,
+        "surface": "unmetalled",
+        "lane_count": 0,
+        "highway_number": null,
+        "way_count": "one_way",
+        "hierarchy": null,
+        "road_access": "mp",
+        "width_indicator": null,
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [174.307144, -35.345829, 174.309357, -35.345394]
+    }
+  ]
+}

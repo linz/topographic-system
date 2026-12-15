@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "01511d9b-1ee0-7d98-8eb1-db26a13ec36d",
+      "geometry": { "type": "Point", "coordinates": [168.862767, -46.196314] },
+      "properties": {
+        "id": "01511d9b-1ee0-7d98-8eb1-db26a13ec36d",
+        "created_at": "2015-11-19T02:38:04Z",
+        "updated_at": "2015-11-19T02:38:04Z",
+        "t50_fid": 2462499,
+        "type": "station",
+        "name": "Mataura Station",
+        "theme": "transport",
+        "metadata": null
+      },
+      "bbox": [168.862762, -46.196316, 168.862793, -46.196308]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "01511d97-0fd0-7680-9e58-efc811cd96db",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [169.224616, -45.056284],
+          [169.322099, -45.058565]
+        ]
+      },
+      "properties": {
+        "id": "01511d97-0fd0-7680-9e58-efc811cd96db",
+        "created_at": "2015-11-19T02:33:38Z",
+        "updated_at": "2015-11-19T02:33:38Z",
+        "t50_fid": 1399397,
+        "type": "fence",
+        "theme": "structures",
+        "metadata": null
+      },
+      "bbox": [169.224609, -45.063488, 169.322113, -45.056278]
+    }
+  ]
+}
