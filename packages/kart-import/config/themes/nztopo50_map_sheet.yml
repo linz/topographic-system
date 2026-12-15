@@ -50,18 +50,18 @@ datasets:
     feature_key: auto_pk
     depends_on_themes: [trig_point, geographic_name]
     mapping:
-      t50_fid: null
+      t50_fid: { fixup: true }
       type: nztopo50_map_sheet
       sheet_code: $
       sheet_name: $
       epsg: 3788 # Auckland Islands TM2000
       origin_x: { fixup: true }
       origin_y: { fixup: true }
-      cover_front_origin_x: null
-      cover_front_origin_y: null
-      cover_back_origin_x: null
-      cover_back_origin_y: null
-      barcode: null
+      cover_front_origin_x: $
+      cover_front_origin_y: $
+      cover_back_origin_x: $
+      cover_back_origin_y: $
+      barcode: $
       example_point_id: { fixup: true }
       example_name: { source: $ex_name, fixup: true }
       example_class: { source: $ex_class, fixup: true }
@@ -69,6 +69,168 @@ datasets:
       published_at: { fixup: true }
       metadata: null
     fixups:
+      - fn: map_sheet_drop_index_sheets
+      - fn: map_sheet_t50_fid
+      - fn: map_sheet_origin
+      - fn: map_sheet_example_point_id
+      - fn: map_sheet_published
+
+  - source:
+      url: git@github.com:linz/topographic-source-data
+      dataset: antipodes_bounty_map_sheet
+    name: antipodes_bounty_map_sheet
+    feature_key: auto_pk
+    depends_on_themes: [trig_point, geographic_name]
+    mapping:
+      t50_fid: { fixup: true }
+      type: nztopo50_map_sheet
+      sheet_code: $
+      sheet_name: $
+      epsg: 3790
+      origin_x: { fixup: true }
+      origin_y: { fixup: true }
+      cover_front_origin_x: $
+      cover_front_origin_y: $
+      cover_back_origin_x: $
+      cover_back_origin_y: $
+      barcode: $
+      example_point_id: { fixup: true }
+      example_name: { source: $ex_name, fixup: true }
+      example_class: { source: $ex_class, fixup: true }
+      published_version: { source: $edition, fixup: true }
+      published_at: { fixup: true }
+      metadata: null
+    fixups:
+      - fn: map_sheet_drop_index_sheets
+      - fn: map_sheet_t50_fid
+      - fn: map_sheet_origin
+      - fn: map_sheet_example_point_id
+      - fn: map_sheet_published
+
+  - source:
+      url: git@github.com:linz/topographic-source-data
+      dataset: auckland_map_sheet
+    name: auckland_map_sheet
+    feature_key: auto_pk
+    depends_on_themes: [trig_point, geographic_name]
+    mapping:
+      t50_fid: { source: $, fixup: true }
+      type: nztopo50_map_sheet
+      sheet_code: $
+      sheet_name: $
+      epsg: 3788
+      origin_x: { fixup: true }
+      origin_y: { fixup: true }
+      cover_front_origin_x: $
+      cover_front_origin_y: $
+      cover_back_origin_x: $
+      cover_back_origin_y: $
+      barcode: $
+      example_point_id: { fixup: true }
+      example_name: { source: $ex_name, fixup: true }
+      example_class: { source: $ex_class, fixup: true }
+      published_version: { source: $edition, fixup: true }
+      published_at: { fixup: true }
+      metadata: null
+    fixups:
+      - fn: map_sheet_drop_index_sheets
+      - fn: map_sheet_t50_fid
+      - fn: map_sheet_origin
+      - fn: map_sheet_example_point_id
+      - fn: map_sheet_published
+
+  - source:
+      url: git@github.com:linz/topographic-source-data
+      dataset: campbell_map_sheet
+    name: campbell_map_sheet
+    feature_key: auto_pk
+    depends_on_themes: [trig_point, geographic_name]
+    mapping:
+      t50_fid: { fixup: true }
+      type: nztopo50_map_sheet
+      sheet_code: $
+      sheet_name: $
+      epsg: 3789
+      origin_x: { fixup: true }
+      origin_y: { fixup: true }
+      cover_front_origin_x: $
+      cover_front_origin_y: $
+      cover_back_origin_x: $
+      cover_back_origin_y: $
+      barcode: $
+      example_point_id: { fixup: true }
+      example_name: { source: $ex_name, fixup: true }
+      example_class: { source: $ex_class, fixup: true }
+      published_version: { source: $edition, fixup: true }
+      published_at: { fixup: true }
+      metadata: null
+    fixups:
+      - fn: map_sheet_drop_index_sheets
+      - fn: map_sheet_t50_fid
+      - fn: map_sheet_origin
+      - fn: map_sheet_example_point_id
+      - fn: map_sheet_published
+
+  - source:
+      url: git@github.com:linz/topographic-source-data
+      dataset: chatham_map_sheet
+    name: chatham_map_sheet
+    feature_key: auto_pk
+    depends_on_themes: [trig_point, geographic_name]
+    mapping:
+      t50_fid: { source: $, fixup: true }
+      type: nztopo50_map_sheet
+      sheet_code: $
+      sheet_name: $
+      epsg: 3793
+      origin_x: { fixup: true }
+      origin_y: { fixup: true }
+      cover_front_origin_x: $
+      cover_front_origin_y: $
+      cover_back_origin_x: $
+      cover_back_origin_y: $
+      barcode: $
+      example_point_id: { fixup: true }
+      example_name: { source: $ex_name, fixup: true }
+      example_class: { source: $ex_class, fixup: true }
+      published_version: { source: $edition, fixup: true }
+      published_at: { fixup: true }
+      metadata: null
+    fixups:
+      - fn: map_sheet_drop_index_sheets
+      - fn: map_sheet_t50_fid
+      - fn: map_sheet_origin
+      - fn: map_sheet_example_point_id
+      - fn: map_sheet_published
+      
+  - source:
+      url: git@github.com:linz/topographic-source-data
+      dataset: kermadec_map_sheet
+    name: kermadec_map_sheet
+    feature_key: auto_pk
+    depends_on_themes: [trig_point, geographic_name]
+    mapping:
+      t50_fid: { fixup: true }
+      type: nztopo50_map_sheet
+      sheet_code: $
+      sheet_name: $
+      epsg: 3791
+      origin_x: { fixup: true }
+      origin_y: { fixup: true }
+      cover_front_origin_x: $
+      cover_front_origin_y: $
+      cover_back_origin_x: $
+      cover_back_origin_y: $
+      barcode: $
+      example_point_id: { fixup: true }
+      example_name: { source: $ex_name, fixup: true }
+      example_class: { source: $ex_class, fixup: true }
+      published_version: { source: $edition, fixup: true }
+      published_at: { fixup: true }
+      metadata: null
+    fixups:
+      - fn: map_sheet_drop_index_sheets
+      - fn: map_sheet_t50_fid
       - fn: map_sheet_origin
       - fn: map_sheet_example_point_id
       - fn: map_sheet_published
