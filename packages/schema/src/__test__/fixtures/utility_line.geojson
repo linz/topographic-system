@@ -1,0 +1,330 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "0151c71f-d578-7349-a490-96c80971a0d6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [174.707215, -38.173528],
+          [174.665229, -38.176472]
+        ]
+      },
+      "properties": {
+        "id": "0151c71f-d578-7349-a490-96c80971a0d6",
+        "created_at": "2015-12-22T00:38:51Z",
+        "updated_at": "2025-01-02T18:57:52Z",
+        "t50_fid": 2428303,
+        "type": "pipeline",
+        "subtype": "ironsand",
+        "support_type": null,
+        "status": null,
+        "visibility": null,
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [174.665222, -38.176476, 174.70723, -38.173527]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71f-d578-73eb-8b0d-926f4cb17851",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.534939, -37.133791],
+          [175.526207, -37.137009]
+        ]
+      },
+      "properties": {
+        "id": "0151c71f-d578-73eb-8b0d-926f4cb17851",
+        "created_at": "2015-12-22T00:38:51Z",
+        "updated_at": "2025-01-02T18:57:52Z",
+        "t50_fid": 2428412,
+        "type": "pipeline",
+        "subtype": "sewage",
+        "support_type": null,
+        "status": null,
+        "visibility": null,
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [175.526199, -37.137012, 175.534943, -37.133785]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71f-d578-7918-876e-4db7a430ff09",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [168.328777, -46.307042],
+          [168.328787, -46.309539]
+        ]
+      },
+      "properties": {
+        "id": "0151c71f-d578-7918-876e-4db7a430ff09",
+        "created_at": "2015-12-22T00:38:51Z",
+        "updated_at": "2025-01-02T18:57:52Z",
+        "t50_fid": 6114655,
+        "type": "pipeline",
+        "subtype": "sewage",
+        "support_type": null,
+        "status": null,
+        "visibility": "underground",
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [168.328751, -46.30954, 168.328812, -46.307041]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71f-d578-767b-91d4-27d967731581",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [176.068945, -38.656293],
+          [176.048687, -38.622669]
+        ]
+      },
+      "properties": {
+        "id": "0151c71f-d578-767b-91d4-27d967731581",
+        "created_at": "2015-12-22T00:38:51Z",
+        "updated_at": "2025-01-02T18:57:52Z",
+        "t50_fid": 2428290,
+        "type": "pipeline",
+        "subtype": "steam",
+        "support_type": null,
+        "status": null,
+        "visibility": null,
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [176.045425, -38.656296, 176.06897, -38.622669]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71f-d578-723a-b783-fd48577444f6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [176.185015, -38.613005],
+          [176.184518, -38.612819]
+        ]
+      },
+      "properties": {
+        "id": "0151c71f-d578-723a-b783-fd48577444f6",
+        "created_at": "2015-12-22T00:38:51Z",
+        "updated_at": "2025-01-02T18:57:52Z",
+        "t50_fid": 2428604,
+        "type": "pipeline",
+        "subtype": "steam",
+        "support_type": null,
+        "status": null,
+        "visibility": "underground",
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [176.184494, -38.613007, 176.185028, -38.612816]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71f-d578-7255-8f89-9ca8cc20936d",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [175.768582, -39.377075],
+          [175.777326, -39.211976]
+        ]
+      },
+      "properties": {
+        "id": "0151c71f-d578-7255-8f89-9ca8cc20936d",
+        "created_at": "2015-12-22T00:38:51Z",
+        "updated_at": "2025-01-02T18:57:52Z",
+        "t50_fid": 2428285,
+        "type": "pipeline",
+        "subtype": "water",
+        "support_type": null,
+        "status": null,
+        "visibility": "underground",
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [175.768555, -39.377079, 175.799469, -39.211975]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71f-d578-7936-8e59-f0a06e3df0e7",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [169.905863, -45.63901],
+          [169.929539, -45.641425]
+        ]
+      },
+      "properties": {
+        "id": "0151c71f-d578-7936-8e59-f0a06e3df0e7",
+        "created_at": "2015-12-22T00:38:51Z",
+        "updated_at": "2025-01-02T18:57:52Z",
+        "t50_fid": 2428309,
+        "type": "pipeline",
+        "subtype": "water",
+        "support_type": null,
+        "status": null,
+        "visibility": null,
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [169.905838, -45.642986, 169.929565, -45.639004]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71f-d578-7c1c-a095-7e6207771a6a",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [168.955659, -44.872405],
+          [169.005443, -44.877289]
+        ]
+      },
+      "properties": {
+        "id": "0151c71f-d578-7c1c-a095-7e6207771a6a",
+        "created_at": "2015-12-22T00:38:51Z",
+        "updated_at": "2025-01-02T18:57:52Z",
+        "t50_fid": 2428294,
+        "type": "pipeline",
+        "subtype": null,
+        "support_type": null,
+        "status": null,
+        "visibility": null,
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [168.955658, -44.880589, 169.005447, -44.871342]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c71f-d578-759a-9e3d-8082e5f1601b",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [170.006486, -45.920675],
+          [170.021123, -45.925247]
+        ]
+      },
+      "properties": {
+        "id": "0151c71f-d578-759a-9e3d-8082e5f1601b",
+        "created_at": "2015-12-22T00:38:51Z",
+        "updated_at": "2025-01-02T18:57:52Z",
+        "t50_fid": 2428352,
+        "type": "pipeline",
+        "subtype": null,
+        "support_type": null,
+        "status": null,
+        "visibility": "underground",
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [170.006485, -45.925247, 170.021149, -45.920673]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c721-6fa0-7978-8e0c-24f70f269291",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [170.238598, -44.134341],
+          [170.188557, -44.269649]
+        ]
+      },
+      "properties": {
+        "id": "0151c721-6fa0-7978-8e0c-24f70f269291",
+        "created_at": "2015-12-22T00:40:36Z",
+        "updated_at": "2025-01-02T19:03:51Z",
+        "t50_fid": 2428674,
+        "type": "powerline",
+        "subtype": null,
+        "support_type": "pylon",
+        "status": null,
+        "visibility": null,
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [170.181366, -44.26965, 170.238602, -44.134335]
+    },
+    {
+      "type": "Feature",
+      "id": "01580017-6110-7a8f-979f-8aa92b93e2bb",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [171.953781, -41.857025],
+          [171.844812, -42.082439]
+        ]
+      },
+      "properties": {
+        "id": "01580017-6110-7a8f-979f-8aa92b93e2bb",
+        "created_at": "2016-10-26T08:24:42Z",
+        "updated_at": "2025-01-02T19:03:51Z",
+        "t50_fid": 2428741,
+        "type": "powerline",
+        "subtype": null,
+        "support_type": "pole",
+        "status": null,
+        "visibility": null,
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [171.844757, -42.082439, 171.953796, -41.857021]
+    },
+    {
+      "type": "Feature",
+      "id": "019679bd-e410-7600-af79-86766e97bf0f",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [177.327996, -38.024121],
+          [177.330032, -38.023606]
+        ]
+      },
+      "properties": {
+        "id": "019679bd-e410-7600-af79-86766e97bf0f",
+        "created_at": "2025-04-28T00:13:30Z",
+        "updated_at": "2025-04-28T00:13:30Z",
+        "t50_fid": 8491104,
+        "type": "powerline",
+        "subtype": null,
+        "support_type": null,
+        "status": null,
+        "visibility": null,
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [177.327972, -38.024124, 177.330032, -38.023605]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c73f-7338-790d-93f3-f07a70193df2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [170.548449, -45.522823],
+          [170.553409, -45.476154]
+        ]
+      },
+      "properties": {
+        "id": "0151c73f-7338-790d-93f3-f07a70193df2",
+        "created_at": "2015-12-22T01:13:23Z",
+        "updated_at": "2015-12-22T01:13:23Z",
+        "t50_fid": 3511266,
+        "type": "telephone",
+        "subtype": null,
+        "support_type": "pole",
+        "status": null,
+        "visibility": null,
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [170.548447, -45.522823, 170.554749, -45.476147]
+    }
+  ]
+}

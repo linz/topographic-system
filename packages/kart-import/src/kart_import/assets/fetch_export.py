@@ -4,7 +4,9 @@ import shutil
 import time
 import urllib.error
 import urllib.request
+from collections.abc import Callable
 from pathlib import Path
+from typing import Any
 
 from opentelemetry.trace import SpanKind
 
@@ -28,13 +30,12 @@ NETWORK_RETRIES = 3
 HTTP_TIMEOUT_SECONDS = 60
 
 
-def _http_download(url: str, dest: Path) -> None:
-    """Stream an HTTP(S) URL to `dest`, retrying transient network/5xx errors."""
+def _http_request[T](url: str, handler: Callable[[Any], T]) -> T:
+    """Open an HTTP(S) URL and pass the response to `handler`, retrying transient network/5xx errors."""
     for attempt in range(NETWORK_RETRIES + 1):
         try:
-            with urllib.request.urlopen(url, timeout=HTTP_TIMEOUT_SECONDS) as resp, open(dest, "wb") as out:
-                shutil.copyfileobj(resp, out)
-            return
+            with urllib.request.urlopen(url, timeout=HTTP_TIMEOUT_SECONDS) as resp:
+                return handler(resp)
         except urllib.error.HTTPError as exc:
             if exc.code < 500 or attempt == NETWORK_RETRIES:
                 raise
@@ -48,6 +49,22 @@ def _http_download(url: str, dest: Path) -> None:
                 "transient download error, retrying", extra={"url": url, "error": str(exc), "attempt": attempt + 1}
             )
         time.sleep(2**attempt)
+    raise AssertionError("unreachable")
+
+
+def http_fetch_bytes(url: str) -> bytes:
+    """Fetch an HTTP(S) URL into memory, retrying transient network/5xx errors."""
+    return _http_request(url, lambda resp: resp.read())
+
+
+def _http_download(url: str, dest: Path) -> None:
+    """Stream an HTTP(S) URL to `dest`, retrying transient network/5xx errors."""
+
+    def _write(resp: Any) -> None:
+        with open(dest, "wb") as out:
+            shutil.copyfileobj(resp, out)
+
+    _http_request(url, _write)
 
 
 def download_file(url: str, dest: Path) -> None:

@@ -33,7 +33,6 @@ enum water_type {
   River: "river",
   Soakhole: "soakhole",
   Spring: "spring",
-  Waterfall: "waterfall",
 }
 
 enum water_subtype {

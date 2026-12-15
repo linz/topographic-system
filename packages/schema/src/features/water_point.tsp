@@ -10,7 +10,7 @@ namespace Linz.Topography;
 @extension("additionalProperties", false)
 model water_point {
   ...TopographicFeature;
-  type: water_type;
+  type: water_point_type;
   name: string | null;
   height: float64 | null;
   orientation: int32 | null;
@@ -18,4 +18,9 @@ model water_point {
   theme: Theme.Landcover;
   ...TopographicMetadata;
   ...GeoParquet;
+}
+
+enum water_point_type {
+  Soakhole: "soakhole",
+  Spring: "spring",
 }

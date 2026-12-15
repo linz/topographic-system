@@ -1,0 +1,140 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "01511d94-be10-7d6f-ad92-c0711724be19",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.889959, -38.084929],
+            [176.053592, -38.084929],
+            [176.053592, -38.025931],
+            [175.889959, -38.025931],
+            [175.889959, -38.084929]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d94-be10-7d6f-ad92-c0711724be19",
+        "created_at": "2015-11-19T02:31:06Z",
+        "updated_at": "2025-03-06T18:01:33Z",
+        "t50_fid": 4943108,
+        "type": "exotic",
+        "subtype": "coniferous",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [175.889954, -38.08493, 176.053619, -38.025928]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d94-be10-7a0e-b6f0-de0dbb6c9444",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [172.597947, -43.280052],
+            [172.714848, -43.280052],
+            [172.714848, -43.271747],
+            [172.597947, -43.271747],
+            [172.597947, -43.280052]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d94-be10-7a0e-b6f0-de0dbb6c9444",
+        "created_at": "2015-11-19T02:31:06Z",
+        "updated_at": "2025-03-06T18:01:33Z",
+        "t50_fid": 4943144,
+        "type": "exotic",
+        "subtype": "non-coniferous",
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [172.597946, -43.280052, 172.714874, -43.27174]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d9d-f188-7ab7-9bf0-def301bc8a6e",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [168.938483, -45.633476],
+            [169.119302, -45.633476],
+            [169.119302, -45.48276],
+            [168.938483, -45.48276],
+            [168.938483, -45.633476]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d9d-f188-7ab7-9bf0-def301bc8a6e",
+        "created_at": "2015-11-19T02:41:09Z",
+        "updated_at": "2025-01-24T01:35:22Z",
+        "t50_fid": 5064720,
+        "type": "native",
+        "subtype": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [168.938477, -45.63348, 169.119308, -45.482754]
+    },
+    {
+      "type": "Feature",
+      "id": "01511d9e-9980-7d92-a3ba-11124d980fdd",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [169.563444, -44.771568],
+            [169.619258, -44.771568],
+            [169.619258, -44.752788],
+            [169.563444, -44.752788],
+            [169.563444, -44.771568]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511d9e-9980-7d92-a3ba-11124d980fdd",
+        "created_at": "2015-11-19T02:41:52Z",
+        "updated_at": "2015-11-19T02:41:52Z",
+        "t50_fid": 5201896,
+        "type": "scattered_scrub",
+        "subtype": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [169.563431, -44.771572, 169.619263, -44.752781]
+    },
+    {
+      "type": "Feature",
+      "id": "01511da1-73f8-7b13-b2c9-60f1617df82d",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [175.986649, -40.120762],
+            [176.127695, -40.120762],
+            [176.127695, -39.872671],
+            [175.986649, -39.872671],
+            [175.986649, -40.120762]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "01511da1-73f8-7b13-b2c9-60f1617df82d",
+        "created_at": "2015-11-19T02:44:59Z",
+        "updated_at": "2023-08-18T00:30:50Z",
+        "t50_fid": 5241851,
+        "type": "scrub",
+        "subtype": null,
+        "theme": "land_cover",
+        "metadata": null
+      },
+      "bbox": [175.986633, -40.120766, 176.127701, -39.872669]
+    }
+  ]
+}

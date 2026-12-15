@@ -1,0 +1,480 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-790d-9612-a5b6ae56fbcc",
+      "geometry": { "type": "Point", "coordinates": [167.987916, -46.930158] },
+      "properties": {
+        "id": "0151c719-bee0-790d-9612-a5b6ae56fbcc",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425487,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "disused",
+        "name": "Silvertown",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [167.987915, -46.930164, 167.98793, -46.930157]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7d5d-b99e-0c92d0ab4aa1",
+      "geometry": { "type": "Point", "coordinates": [168.901111, -45.308084] },
+      "properties": {
+        "id": "0151c719-bee0-7d5d-b99e-0c92d0ab4aa1",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425499,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "disused",
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [168.901108, -45.30809, 168.901138, -45.308083]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7eea-aa34-a0b2ea4495b2",
+      "geometry": { "type": "Point", "coordinates": [168.334616, -44.705579] },
+      "properties": {
+        "id": "0151c719-bee0-7eea-aa34-a0b2ea4495b2",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425523,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "disused",
+        "name": null,
+        "substance_extracted": "scheelite",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [168.33461, -44.705585, 168.334641, -44.705578]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-758a-b852-3596e01fbbed",
+      "geometry": { "type": "Point", "coordinates": [169.219351, -45.295099] },
+      "properties": {
+        "id": "0151c719-bee0-758a-b852-3596e01fbbed",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425528,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "disused",
+        "name": null,
+        "substance_extracted": "gold",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.219345, -45.295105, 169.219376, -45.295097]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7498-b3f5-4c471bc4f189",
+      "geometry": { "type": "Point", "coordinates": [175.42828, -36.242003] },
+      "properties": {
+        "id": "0151c719-bee0-7498-b3f5-4c471bc4f189",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425868,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "disused",
+        "name": null,
+        "substance_extracted": "silver",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [175.428253, -36.242004, 175.428284, -36.241997]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7b33-a9d6-589268d46e03",
+      "geometry": { "type": "Point", "coordinates": [169.937392, -45.001067] },
+      "properties": {
+        "id": "0151c719-bee0-7b33-a9d6-589268d46e03",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2020-11-17T02:45:32Z",
+        "t50_fid": 2425606,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": "old",
+        "name": "Golden Progress Mine",
+        "substance_extracted": "gold",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.937378, -45.001068, 169.937393, -45.00106]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7031-922d-570f1039654a",
+      "geometry": { "type": "Point", "coordinates": [169.307433, -45.477348] },
+      "properties": {
+        "id": "0151c719-bee0-7031-922d-570f1039654a",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425505,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [169.307419, -45.477348, 169.307434, -45.477341]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7718-822f-0f00d55c28c0",
+      "geometry": { "type": "Point", "coordinates": [170.453757, -45.423483] },
+      "properties": {
+        "id": "0151c719-bee0-7718-822f-0f00d55c28c0",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425596,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": null,
+        "name": null,
+        "substance_extracted": "gold",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [170.453751, -45.423485, 170.453781, -45.423477]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7823-bbb1-513dcf52c541",
+      "geometry": { "type": "Point", "coordinates": [171.886949, -42.205603] },
+      "properties": {
+        "id": "0151c719-bee0-7823-bbb1-513dcf52c541",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425721,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": null,
+        "name": "Wills claim",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.886948, -42.205605, 171.886963, -42.205597]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7306-ab15-70621ed39a4e",
+      "geometry": { "type": "Point", "coordinates": [175.39218, -38.513876] },
+      "properties": {
+        "id": "0151c719-bee0-7306-ab15-70621ed39a4e",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425813,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": null,
+        "name": "Benneydale Coal Mine",
+        "substance_extracted": "coal",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [175.392166, -38.513878, 175.392181, -38.51387]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-72ea-a766-ffacb8aee9e8",
+      "geometry": { "type": "Point", "coordinates": [178.018667, -38.344339] },
+      "properties": {
+        "id": "0151c719-bee0-72ea-a766-ffacb8aee9e8",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 6040755,
+        "type": "mine",
+        "subtype": "opencast",
+        "status": null,
+        "name": null,
+        "substance_extracted": "bentonite",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [178.018661, -38.344341, 178.018692, -38.344337]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-71d2-85a8-965a01b5e9fe",
+      "geometry": { "type": "Point", "coordinates": [170.313698, -45.664978] },
+      "properties": {
+        "id": "0151c719-bee0-71d2-85a8-965a01b5e9fe",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425595,
+        "type": "mine",
+        "subtype": "underground",
+        "status": "dangerous",
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [170.313675, -45.664978, 170.313705, -45.66497]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-78b8-a40e-eaaf19065703",
+      "geometry": { "type": "Point", "coordinates": [167.748072, -47.138222] },
+      "properties": {
+        "id": "0151c719-bee0-78b8-a40e-eaaf19065703",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425486,
+        "type": "mine",
+        "subtype": "underground",
+        "status": "disused",
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [167.748047, -47.138229, 167.748077, -47.138222]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7e05-b51a-aaa7cb2a9276",
+      "geometry": { "type": "Point", "coordinates": [168.916248, -45.75395] },
+      "properties": {
+        "id": "0151c719-bee0-7e05-b51a-aaa7cb2a9276",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425497,
+        "type": "mine",
+        "subtype": "underground",
+        "status": "disused",
+        "name": "King Solomon Mine",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [168.916245, -45.753952, 168.916275, -45.753944]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7a01-88de-e1f068aeb50e",
+      "geometry": { "type": "Point", "coordinates": [168.435401, -44.861755] },
+      "properties": {
+        "id": "0151c719-bee0-7a01-88de-e1f068aeb50e",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425514,
+        "type": "mine",
+        "subtype": "underground",
+        "status": "disused",
+        "name": null,
+        "substance_extracted": "scheelite",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [168.435394, -44.861755, 168.435425, -44.861752]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7046-b250-682bb95adc21",
+      "geometry": { "type": "Point", "coordinates": [171.641487, -43.504742] },
+      "properties": {
+        "id": "0151c719-bee0-7046-b250-682bb95adc21",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425659,
+        "type": "mine",
+        "subtype": "underground",
+        "status": "disused",
+        "name": "Snowdon Coalmine",
+        "substance_extracted": "coal",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.641464, -43.504749, 171.641495, -43.504742]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7f8c-bc94-46b40d6b8959",
+      "geometry": { "type": "Point", "coordinates": [171.611095, -43.389983] },
+      "properties": {
+        "id": "0151c719-bee0-7f8c-bc94-46b40d6b8959",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425660,
+        "type": "mine",
+        "subtype": "underground",
+        "status": "disused",
+        "name": null,
+        "substance_extracted": "coal",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.611069, -43.389984, 171.611099, -43.389977]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7731-873e-4c353c5ee718",
+      "geometry": { "type": "Point", "coordinates": [171.824411, -42.29479] },
+      "properties": {
+        "id": "0151c719-bee0-7731-873e-4c353c5ee718",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425713,
+        "type": "mine",
+        "subtype": "underground",
+        "status": "disused",
+        "name": "Blackwater Shaft",
+        "substance_extracted": "gold",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.824387, -42.294796, 171.824417, -42.294788]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-77fe-9d80-add82c4667c6",
+      "geometry": { "type": "Point", "coordinates": [170.836756, -42.970423] },
+      "properties": {
+        "id": "0151c719-bee0-77fe-9d80-add82c4667c6",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425776,
+        "type": "mine",
+        "subtype": "underground",
+        "status": "disused",
+        "name": null,
+        "substance_extracted": "quartz",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [170.836731, -42.970425, 170.836761, -42.970417]
+    },
+    {
+      "type": "Feature",
+      "id": "016deb6f-83a8-7bfe-a543-29ab656617dc",
+      "geometry": { "type": "Point", "coordinates": [171.328943, -42.432356] },
+      "properties": {
+        "id": "016deb6f-83a8-7bfe-a543-29ab656617dc",
+        "created_at": "2019-10-20T23:10:17Z",
+        "updated_at": "2020-02-16T22:44:04Z",
+        "t50_fid": 7704963,
+        "type": "mine",
+        "subtype": "underground",
+        "status": "old",
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.328918, -42.432358, 171.328949, -42.43235]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-788b-b89e-68b2e0755355",
+      "geometry": { "type": "Point", "coordinates": [167.937554, -45.930893] },
+      "properties": {
+        "id": "0151c719-bee0-788b-b89e-68b2e0755355",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425495,
+        "type": "mine",
+        "subtype": "underground",
+        "status": null,
+        "name": null,
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [167.937531, -45.930897, 167.937561, -45.930893]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-7ef4-af87-972d1662b8be",
+      "geometry": { "type": "Point", "coordinates": [171.947541, -42.333904] },
+      "properties": {
+        "id": "0151c719-bee0-7ef4-af87-972d1662b8be",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425711,
+        "type": "mine",
+        "subtype": "underground",
+        "status": null,
+        "name": "Alexander gold mine",
+        "substance_extracted": "gold",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.94754, -42.333904, 171.947556, -42.3339]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-76eb-ad38-d1d73ffc648b",
+      "geometry": { "type": "Point", "coordinates": [171.885807, -42.268303] },
+      "properties": {
+        "id": "0151c719-bee0-76eb-ad38-d1d73ffc648b",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425715,
+        "type": "mine",
+        "subtype": "underground",
+        "status": null,
+        "name": "Saint George Mine",
+        "substance_extracted": null,
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.885803, -42.268307, 171.885834, -42.268303]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-78b2-a437-85c6376adfab",
+      "geometry": { "type": "Point", "coordinates": [171.909399, -42.184495] },
+      "properties": {
+        "id": "0151c719-bee0-78b2-a437-85c6376adfab",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425733,
+        "type": "mine",
+        "subtype": "underground",
+        "status": null,
+        "name": "Royal Coal Mine",
+        "substance_extracted": "coal",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.909393, -42.184502, 171.909424, -42.184494]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c719-bee0-79c4-a779-eafa0601bf25",
+      "geometry": { "type": "Point", "coordinates": [171.903022, -42.0872] },
+      "properties": {
+        "id": "0151c719-bee0-79c4-a779-eafa0601bf25",
+        "created_at": "2015-12-22T00:32:12Z",
+        "updated_at": "2015-12-22T00:32:12Z",
+        "t50_fid": 2425748,
+        "type": "mine",
+        "subtype": "underground",
+        "status": null,
+        "name": null,
+        "substance_extracted": "coal",
+        "theme": "land_use",
+        "metadata": null
+      },
+      "bbox": [171.903015, -42.0872, 171.903046, -42.087196]
+    }
+  ]
+}

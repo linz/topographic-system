@@ -1,0 +1,1229 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-759c-ae7e-2968d87b8f84",
+      "geometry": { "type": "Point", "coordinates": [168.101352, -46.899617] },
+      "properties": {
+        "id": "0151c62d-efb0-759c-ae7e-2968d87b8f84",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2017-06-08T22:13:08Z",
+        "t50_fid": 5378888,
+        "type": "airport",
+        "name": "Ryan's Creek Aerodrome",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.101349, -46.899624, 168.101379, -46.899616]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-776c-b951-df08792c1e12",
+      "geometry": { "type": "Point", "coordinates": [176.026774, -38.828444] },
+      "properties": {
+        "id": "0151c62d-efb0-776c-b951-df08792c1e12",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5411944,
+        "type": "bank",
+        "name": "Otutere Bank",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [176.026749, -38.828445, 176.026779, -38.828438]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7067-9253-dfdc831cab62",
+      "geometry": { "type": "Point", "coordinates": [166.896916, -46.57686] },
+      "properties": {
+        "id": "0151c62d-efb0-7067-9253-dfdc831cab62",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2025-01-02T17:20:01Z",
+        "t50_fid": 5377504,
+        "type": "bay",
+        "name": "South-west Bay",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.896912, -46.576866, 166.896942, -46.576859]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7b8e-9f6a-da714d23c75d",
+      "geometry": { "type": "Point", "coordinates": [166.586033, -46.081216] },
+      "properties": {
+        "id": "0151c62d-efb0-7b8e-9f6a-da714d23c75d",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377528,
+        "type": "beach",
+        "name": "Prices Beach",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.586029, -46.081223, 166.58606, -46.081215]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7a2f-a6c7-9da2af913204",
+      "geometry": { "type": "Point", "coordinates": [167.26992, -46.23617] },
+      "properties": {
+        "id": "0151c62d-efb0-7a2f-a6c7-9da2af913204",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2020-02-16T22:43:23Z",
+        "t50_fid": 5377617,
+        "type": "bridge",
+        "name": "Francis Burn Viaduct",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.269913, -46.236176, 167.269943, -46.236168]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7a99-b4d2-c522c5b163d2",
+      "geometry": { "type": "Point", "coordinates": [169.013311, -46.665612] },
+      "properties": {
+        "id": "0151c62d-efb0-7a99-b4d2-c522c5b163d2",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5379419,
+        "type": "building",
+        "name": "Auroral radar site",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [169.013306, -46.665619, 169.013336, -46.665611]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7d12-8578-c411655c2e20",
+      "geometry": { "type": "Point", "coordinates": [173.792772, -35.212623] },
+      "properties": {
+        "id": "0151c62d-efb0-7d12-8578-c411655c2e20",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2019-10-20T23:09:29Z",
+        "t50_fid": 5433476,
+        "type": "camping_ground",
+        "name": "Puketi Campsite",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [173.79277, -35.212624, 173.792786, -35.21262]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-755f-8179-7d4859612f4e",
+      "geometry": { "type": "Point", "coordinates": [166.901132, -46.573243] },
+      "properties": {
+        "id": "0151c62d-efb0-755f-8179-7d4859612f4e",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2025-01-02T17:20:01Z",
+        "t50_fid": 5377509,
+        "type": "cave",
+        "name": "Sealers Cave",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.901108, -46.57325, 166.901138, -46.573242]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7c5c-b246-58690e94a095",
+      "geometry": { "type": "Point", "coordinates": [168.369517, -46.601938] },
+      "properties": {
+        "id": "0151c62d-efb0-7c5c-b246-58690e94a095",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5379065,
+        "type": "cemetery",
+        "name": "Captain Stirling Grave",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.369492, -46.601944, 168.369522, -46.601936]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7a1c-a8dc-ee15713a3211",
+      "geometry": { "type": "Point", "coordinates": [166.524392, -46.063127] },
+      "properties": {
+        "id": "0151c62d-efb0-7a1c-a8dc-ee15713a3211",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377525,
+        "type": "cliff",
+        "name": "White Cliffs",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.524368, -46.063133, 166.524399, -46.063126]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7538-b34a-d3d64bda806c",
+      "geometry": { "type": "Point", "coordinates": [170.24459, -45.449942] },
+      "properties": {
+        "id": "0151c62d-efb0-7538-b34a-d3d64bda806c",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5385739,
+        "type": "crater",
+        "name": "The Crater",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [170.244583, -45.449944, 170.244614, -45.449936]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7b4f-a02f-1c062b31febe",
+      "geometry": { "type": "Point", "coordinates": [169.306308, -45.179294] },
+      "properties": {
+        "id": "0151c62d-efb0-7b4f-a02f-1c062b31febe",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2017-11-17T01:11:58Z",
+        "t50_fid": 5383968,
+        "type": "dam",
+        "name": "Clyde Dam",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [169.306305, -45.179295, 169.30632, -45.179287]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7fa3-a247-92d709492dfa",
+      "geometry": { "type": "Point", "coordinates": [168.322627, -46.467515] },
+      "properties": {
+        "id": "0151c62d-efb0-7fa3-a247-92d709492dfa",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5379248,
+        "type": "estuary",
+        "name": "New River Estuary",
+        "size": 6.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.322601, -46.467522, 168.322632, -46.467514]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7bd6-ad81-668a0c16bd21",
+      "geometry": { "type": "Point", "coordinates": [168.584384, -46.363794] },
+      "properties": {
+        "id": "0151c62d-efb0-7bd6-ad81-668a0c16bd21",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2016-06-14T03:25:35Z",
+        "t50_fid": 5379376,
+        "type": "farm",
+        "name": "Woodlands Research Farm",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.584381, -46.3638, 168.584412, -46.363792]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-79a3-bd07-6323e5dc61a3",
+      "geometry": { "type": "Point", "coordinates": [167.017488, -45.70668] },
+      "properties": {
+        "id": "0151c62d-efb0-79a3-bd07-6323e5dc61a3",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377927,
+        "type": "flat",
+        "name": "Burt Flat",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.017487, -45.70668, 167.017502, -45.706676]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7a01-97ad-d14539338d3c",
+      "geometry": { "type": "Point", "coordinates": [169.716608, -45.81974] },
+      "properties": {
+        "id": "0151c62d-efb0-7a01-97ad-d14539338d3c",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5381836,
+        "type": "ford",
+        "name": "Antimony Crossing",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [169.716583, -45.81974, 169.716614, -45.819736]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7cfe-a864-b903c5c3be2c",
+      "geometry": { "type": "Point", "coordinates": [167.104168, -46.195565] },
+      "properties": {
+        "id": "0151c62d-efb0-7cfe-a864-b903c5c3be2c",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377611,
+        "type": "forest",
+        "name": "WAITUTU FOREST",
+        "size": 5.5,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.104141, -46.195572, 167.104172, -46.195564]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7126-bc68-b30f614a35ee",
+      "geometry": { "type": "Point", "coordinates": [176.067789, -38.646844] },
+      "properties": {
+        "id": "0151c62d-efb0-7126-bc68-b30f614a35ee",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5412395,
+        "type": "geothermal_area",
+        "name": "Craters of the Moon",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [176.067764, -38.646851, 176.067795, -38.646843]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-79f7-816c-64d75d899c9e",
+      "geometry": { "type": "Point", "coordinates": [167.783308, -44.783576] },
+      "properties": {
+        "id": "0151c62d-efb0-79f7-816c-64d75d899c9e",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5383022,
+        "type": "glacier",
+        "name": "Jervois Glacier",
+        "size": 4.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.783295, -44.783577, 167.78331, -44.783569]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7f82-a828-636239a6aadd",
+      "geometry": { "type": "Point", "coordinates": [168.095927, -46.890129] },
+      "properties": {
+        "id": "0151c62d-efb0-7f82-a828-636239a6aadd",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5378964,
+        "type": "gorge",
+        "name": "Fern Gully",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.095901, -46.890129, 168.095932, -46.890125]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-77b5-9be9-6ce5204ea487",
+      "geometry": { "type": "Point", "coordinates": [166.704707, -46.145632] },
+      "properties": {
+        "id": "0151c62d-efb0-77b5-9be9-6ce5204ea487",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377546,
+        "type": "hill",
+        "name": "The Knob",
+        "size": 4.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.704681, -46.145634, 166.704712, -46.145626]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7ba5-b8db-7ff2ac48ee5d",
+      "geometry": { "type": "Point", "coordinates": [168.142949, -46.909437] },
+      "properties": {
+        "id": "0151c62d-efb0-7ba5-b8db-7ff2ac48ee5d",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5378907,
+        "type": "historic",
+        "name": "Wohlers Monument",
+        "size": 3.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.142944, -46.909443, 168.142975, -46.909435]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7918-b4e2-4b6f25e0a2b8",
+      "geometry": { "type": "Point", "coordinates": [167.796216, -46.926277] },
+      "properties": {
+        "id": "0151c62d-efb0-7918-b4e2-4b6f25e0a2b8",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2020-02-16T22:43:23Z",
+        "t50_fid": 5378727,
+        "type": "homestead",
+        "name": "Island Hill Homestead",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.796188, -46.926277, 167.796219, -46.92627]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7a0b-ae07-8df165b2b17e",
+      "geometry": { "type": "Point", "coordinates": [166.672402, -46.12249] },
+      "properties": {
+        "id": "0151c62d-efb0-7a0b-ae07-8df165b2b17e",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2025-01-02T17:20:01Z",
+        "t50_fid": 5377544,
+        "type": "hut",
+        "name": "Te Oneroa Hut",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.672379, -46.12249, 166.672409, -46.122482]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-72f9-8df5-94362993751d",
+      "geometry": { "type": "Point", "coordinates": [166.599606, -46.096514] },
+      "properties": {
+        "id": "0151c62d-efb0-72f9-8df5-94362993751d",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2020-02-16T22:43:23Z",
+        "t50_fid": 5377548,
+        "type": "inlet",
+        "name": "Rakituma/Preservation Inlet",
+        "size": 6.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.599579, -46.096516, 166.599609, -46.096508]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-76b9-816c-b814e7fc3f3b",
+      "geometry": { "type": "Point", "coordinates": [166.862772, -46.569512] },
+      "properties": {
+        "id": "0151c62d-efb0-76b9-816c-b814e7fc3f3b",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2025-01-02T17:20:01Z",
+        "t50_fid": 5377505,
+        "type": "island",
+        "name": "Little Solander Island",
+        "size": 4.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.862747, -46.569519, 166.862778, -46.569511]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7cfe-908c-217a4e219106",
+      "geometry": { "type": "Point", "coordinates": [166.909162, -45.429161] },
+      "properties": {
+        "id": "0151c62d-efb0-7cfe-908c-217a4e219106",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5378061,
+        "type": "isthmus",
+        "name": "Narrow Neck",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.909149, -45.429161, 166.909164, -45.429157]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7147-93b2-8ea6973c91be",
+      "geometry": { "type": "Point", "coordinates": [166.804822, -46.160159] },
+      "properties": {
+        "id": "0151c62d-efb0-7147-93b2-8ea6973c91be",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2022-09-23T04:17:03Z",
+        "t50_fid": 5377591,
+        "type": "lake",
+        "name": "Lake Kiwi",
+        "size": 5.5,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.80481, -46.16016, 166.804825, -46.160152]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7315-8b3d-a1f529296ab5",
+      "geometry": { "type": "Point", "coordinates": [174.403274, -36.61324] },
+      "properties": {
+        "id": "0151c62d-efb0-7315-8b3d-a1f529296ab5",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2020-09-22T21:04:42Z",
+        "t50_fid": 5427639,
+        "type": "lighthouse",
+        "name": "Helensville River Light",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [174.403259, -36.613243, 174.403275, -36.613239]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7189-92a4-725454487764",
+      "geometry": { "type": "Point", "coordinates": [166.681575, -46.119303] },
+      "properties": {
+        "id": "0151c62d-efb0-7189-92a4-725454487764",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377545,
+        "type": "locality",
+        "name": "Te Oneroa",
+        "size": 5.5,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.681549, -46.119308, 166.68158, -46.119301]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-78a3-8bae-c78890f0eadf",
+      "geometry": { "type": "Point", "coordinates": [166.616634, -46.176585] },
+      "properties": {
+        "id": "0151c62d-efb0-78a3-8bae-c78890f0eadf",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377511,
+        "type": "marine_rock_formation",
+        "name": "Marshall Rocks",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.616608, -46.176586, 166.616638, -46.176579]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7aaa-a96d-c05dc147f58b",
+      "geometry": { "type": "Point", "coordinates": [170.503614, -45.874108] },
+      "properties": {
+        "id": "0151c62d-efb0-7aaa-a96d-c05dc147f58b",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2025-01-02T17:20:01Z",
+        "t50_fid": 5385252,
+        "type": "metropolis",
+        "name": "DUNEDIN",
+        "size": 12.2,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [170.503586, -45.874111, 170.503616, -45.874107]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-733b-95f8-ba9bd683f6cf",
+      "geometry": { "type": "Point", "coordinates": [169.874888, -46.267259] },
+      "properties": {
+        "id": "0151c62d-efb0-733b-95f8-ba9bd683f6cf",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2022-09-23T04:17:03Z",
+        "t50_fid": 5380105,
+        "type": "mine",
+        "name": "Kai Point Mine",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [169.874863, -46.267265, 169.874893, -46.267258]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7992-89ee-e853f290d7f8",
+      "geometry": { "type": "Point", "coordinates": [167.374169, -45.586016] },
+      "properties": {
+        "id": "0151c62d-efb0-7992-89ee-e853f290d7f8",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5378115,
+        "type": "miscellaneous_cultural_feature",
+        "name": "South Arm Lake Manapouri Campsite",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.374146, -45.586018, 167.374176, -45.58601]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7491-8e4c-c868da3d556c",
+      "geometry": { "type": "Point", "coordinates": [166.7067, -45.8425] },
+      "properties": {
+        "id": "0151c62d-efb0-7491-8e4c-c868da3d556c",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377770,
+        "type": "miscellaneous_natural_feature",
+        "name": "The Forks",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.706696, -45.842506, 166.706726, -45.842499]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-788d-90db-d7e3f32cb9bf",
+      "geometry": { "type": "Point", "coordinates": [167.354601, -46.207635] },
+      "properties": {
+        "id": "0151c62d-efb0-788d-90db-d7e3f32cb9bf",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2020-02-16T22:43:23Z",
+        "t50_fid": 5377627,
+        "type": "miscellaneous_place",
+        "name": "Te Whata",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.354599, -46.207642, 167.354614, -46.207634]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7d8b-bb05-ba3b93337c04",
+      "geometry": { "type": "Point", "coordinates": [167.869632, -45.744274] },
+      "properties": {
+        "id": "0151c62d-efb0-7d8b-bb05-ba3b93337c04",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2019-04-14T22:04:07Z",
+        "t50_fid": 5380400,
+        "type": "mountain_basin",
+        "name": "Bull Basin",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.869629, -45.744274, 167.869659, -45.74427]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7a75-a583-9f152d69f0e8",
+      "geometry": { "type": "Point", "coordinates": [171.806807, -43.863654] },
+      "properties": {
+        "id": "0151c62d-efb0-7a75-a583-9f152d69f0e8",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2021-09-09T00:52:06Z",
+        "t50_fid": 5397742,
+        "type": "pa",
+        "name": "Hakatere Marae",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [171.806793, -43.863655, 171.806808, -43.863647]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7824-9981-da3abaccc67d",
+      "geometry": { "type": "Point", "coordinates": [168.130562, -46.887781] },
+      "properties": {
+        "id": "0151c62d-efb0-7824-9981-da3abaccc67d",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2025-04-28T00:43:52Z",
+        "t50_fid": 5378972,
+        "type": "park",
+        "name": "Baker Park Scenic Reserve",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.130539, -46.887787, 168.130569, -46.887779]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7047-a7f1-d338e276cf2e",
+      "geometry": { "type": "Point", "coordinates": [166.76999, -45.780672] },
+      "properties": {
+        "id": "0151c62d-efb0-7047-a7f1-d338e276cf2e",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377781,
+        "type": "pass",
+        "name": "Glen Alpin Pass",
+        "size": 4.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.769989, -45.780678, 166.770004, -45.78067]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7d21-a531-5f1a94913a09",
+      "geometry": { "type": "Point", "coordinates": [166.507845, -45.688774] },
+      "properties": {
+        "id": "0151c62d-efb0-7d21-a531-5f1a94913a09",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377789,
+        "type": "peninsula",
+        "name": "Five Fingers Peninsula",
+        "size": 6.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.507843, -45.688778, 166.507858, -45.688774]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7849-bd76-1c8692608700",
+      "geometry": { "type": "Point", "coordinates": [171.859871, -42.314922] },
+      "properties": {
+        "id": "0151c62d-efb0-7849-bd76-1c8692608700",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5396464,
+        "type": "pipeline",
+        "name": "Alexander Water Race",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [171.859848, -42.314922, 171.859879, -42.314915]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7bd0-b7ac-96b4c701d5dc",
+      "geometry": { "type": "Point", "coordinates": [166.640402, -46.193429] },
+      "properties": {
+        "id": "0151c62d-efb0-7bd0-b7ac-96b4c701d5dc",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377512,
+        "type": "point",
+        "name": "Windsor Point",
+        "size": 5.5,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.640396, -46.193436, 166.640427, -46.193428]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7428-9aff-ca113f5cf78e",
+      "geometry": { "type": "Point", "coordinates": [168.127361, -46.898813] },
+      "properties": {
+        "id": "0151c62d-efb0-7428-9aff-ca113f5cf78e",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2021-12-20T23:51:42Z",
+        "t50_fid": 5378900,
+        "type": "populated_place",
+        "name": "Halfmoon Bay / Oban",
+        "size": 5.5,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.127335, -46.898819, 168.127365, -46.898811]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7380-8584-a04786f89ef2",
+      "geometry": { "type": "Point", "coordinates": [168.26296, -46.439334] },
+      "properties": {
+        "id": "0151c62d-efb0-7380-8584-a04786f89ef2",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5379214,
+        "type": "racecourse",
+        "name": "Teretonga Motor Racing Circuit",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.262955, -46.439335, 168.262985, -46.439327]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7e61-bb98-9326e6e6f754",
+      "geometry": { "type": "Point", "coordinates": [176.783794, -38.085518] },
+      "properties": {
+        "id": "0151c62d-efb0-7e61-bb98-9326e6e6f754",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2021-09-09T00:52:06Z",
+        "t50_fid": 5408798,
+        "type": "railway_related_feature",
+        "name": "Tahuna Siding",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [176.783768, -38.085518, 176.783798, -38.085514]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-75c0-848f-c05be8bbd85c",
+      "geometry": { "type": "Point", "coordinates": [168.674521, -45.420333] },
+      "properties": {
+        "id": "0151c62d-efb0-75c0-848f-c05be8bbd85c",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2016-04-01T10:18:46Z",
+        "t50_fid": 5381106,
+        "type": "railway_station",
+        "name": "Fairlight Station",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.674515, -45.420334, 168.674545, -45.420326]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7930-ab96-f9f3ddd04bf5",
+      "geometry": { "type": "Point", "coordinates": [166.752277, -45.980556] },
+      "properties": {
+        "id": "0151c62d-efb0-7930-ab96-f9f3ddd04bf5",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377706,
+        "type": "range",
+        "name": "DARK CLOUD RANGE",
+        "size": 6.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.752274, -45.980556, 166.752304, -45.980549]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7258-943a-132bdfdaa40f",
+      "geometry": { "type": "Point", "coordinates": [167.315035, -46.132816] },
+      "properties": {
+        "id": "0151c62d-efb0-7258-943a-132bdfdaa40f",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2020-02-16T22:43:23Z",
+        "t50_fid": 5377644,
+        "type": "ridge",
+        "name": "Hump Ridge",
+        "size": 4.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.315033, -46.132816, 167.315048, -46.132809]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-79d7-bddd-3751ac86f530",
+      "geometry": { "type": "Point", "coordinates": [168.246507, -46.31793] },
+      "properties": {
+        "id": "0151c62d-efb0-79d7-bddd-3751ac86f530",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5379327,
+        "type": "road_related_feature",
+        "name": "Argyle Corner",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.246506, -46.317936, 168.246521, -46.317928]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7ef7-ada2-1b9ee56c5aa4",
+      "geometry": { "type": "Point", "coordinates": [167.30891, -46.196095] },
+      "properties": {
+        "id": "0151c62d-efb0-7ef7-ada2-1b9ee56c5aa4",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377637,
+        "type": "rock",
+        "name": "Luncheon Rock",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.308884, -46.196102, 167.308914, -46.196095]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7a6b-9d1e-96dd1f17e8a2",
+      "geometry": { "type": "Point", "coordinates": [168.81396, -45.053379] },
+      "properties": {
+        "id": "0151c62d-efb0-7a6b-9d1e-96dd1f17e8a2",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2025-01-02T17:20:01Z",
+        "t50_fid": 5384002,
+        "type": "ski",
+        "name": "Remarkables Ski Field",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.813934, -45.053379, 168.813965, -45.053375]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7a72-b0fb-bf70b67c059f",
+      "geometry": { "type": "Point", "coordinates": [168.657242, -44.919211] },
+      "properties": {
+        "id": "0151c62d-efb0-7a72-b0fb-bf70b67c059f",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5382936,
+        "type": "slip",
+        "name": "Horace Greeley Slip",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.657242, -44.919212, 168.657257, -44.919205]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-75aa-92a2-a7ce0fb5017b",
+      "geometry": { "type": "Point", "coordinates": [168.688848, -45.434871] },
+      "properties": {
+        "id": "0151c62d-efb0-75aa-92a2-a7ce0fb5017b",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5381998,
+        "type": "spring",
+        "name": "Bright Water Spring",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.688843, -45.434872, 168.688873, -45.434864]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7713-81b1-70169f53b94e",
+      "geometry": { "type": "Point", "coordinates": [166.560388, -46.096773] },
+      "properties": {
+        "id": "0151c62d-efb0-7713-81b1-70169f53b94e",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2020-02-16T22:43:23Z",
+        "t50_fid": 5377523,
+        "type": "strait",
+        "name": "Broke-adrift Passage",
+        "size": 5.5,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.560364, -46.096779, 166.560394, -46.096771]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7cb9-b877-786cc1608c3b",
+      "geometry": { "type": "Point", "coordinates": [166.654792, -46.187123] },
+      "properties": {
+        "id": "0151c62d-efb0-7cb9-b877-786cc1608c3b",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377513,
+        "type": "stream",
+        "name": "Wilson River",
+        "size": 5.5,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.654785, -46.18713, 166.654816, -46.187122]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7127-a38e-0d4516da7f1b",
+      "geometry": { "type": "Point", "coordinates": [168.320145, -46.598897] },
+      "properties": {
+        "id": "0151c62d-efb0-7127-a38e-0d4516da7f1b",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5379056,
+        "type": "suburb",
+        "name": "West End",
+        "size": 4.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.320145, -46.598904, 168.32016, -46.598896]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7dad-ae7a-e6489432b1d1",
+      "geometry": { "type": "Point", "coordinates": [168.201333, -45.797688] },
+      "properties": {
+        "id": "0151c62d-efb0-7dad-ae7a-e6489432b1d1",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2018-12-12T22:26:20Z",
+        "t50_fid": 5380589,
+        "type": "swamp",
+        "name": "Castle Downs Swamp",
+        "size": 4.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.201309, -45.797695, 168.20134, -45.797688]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7daf-b573-7e7d05c8c956",
+      "geometry": { "type": "Point", "coordinates": [168.361596, -46.428681] },
+      "properties": {
+        "id": "0151c62d-efb0-7daf-b573-7e7d05c8c956",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5379260,
+        "type": "town",
+        "name": "INVERCARGILL",
+        "size": 9.5,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.361572, -46.428688, 168.361603, -46.42868]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7dd0-a80c-ec24a5334f2b",
+      "geometry": { "type": "Point", "coordinates": [174.421288, -35.675825] },
+      "properties": {
+        "id": "0151c62d-efb0-7dd0-a80c-ec24a5334f2b",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5433058,
+        "type": "track",
+        "name": "Taheke Track",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [174.421265, -35.675827, 174.421295, -35.675819]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7d5d-aa94-7a77a35b1875",
+      "geometry": { "type": "Point", "coordinates": [174.590545, -36.946353] },
+      "properties": {
+        "id": "0151c62d-efb0-7d5d-aa94-7a77a35b1875",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5427324,
+        "type": "tramway",
+        "name": "Nihotupu Bush Tramway",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [174.59053, -36.946354, 174.590546, -36.94635]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-703d-9f59-edbf940e4f3d",
+      "geometry": { "type": "Point", "coordinates": [169.213995, -45.673337] },
+      "properties": {
+        "id": "0151c62d-efb0-703d-9f59-edbf940e4f3d",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2025-12-03T21:49:48Z",
+        "t50_fid": 5381956,
+        "type": "tree",
+        "name": "Weatherall's Trees",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [169.213989, -45.673344, 169.21402, -45.673336]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7632-9590-cea0f26a0e88",
+      "geometry": { "type": "Point", "coordinates": [168.880757, -46.543311] },
+      "properties": {
+        "id": "0151c62d-efb0-7632-9590-cea0f26a0e88",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5379480,
+        "type": "trig",
+        "name": "Pukewao",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.880753, -46.543312, 168.880783, -46.543304]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7242-8b68-e42fc9d8e2a7",
+      "geometry": { "type": "Point", "coordinates": [167.981242, -44.764195] },
+      "properties": {
+        "id": "0151c62d-efb0-7242-8b68-e42fc9d8e2a7",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5383103,
+        "type": "tunnel",
+        "name": "Homer Tunnel",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.981216, -44.764198, 167.981247, -44.764194]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7ee7-8091-db05f8b04167",
+      "geometry": { "type": "Point", "coordinates": [172.467042, -43.644661] },
+      "properties": {
+        "id": "0151c62d-efb0-7ee7-8091-db05f8b04167",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5403567,
+        "type": "university",
+        "name": "Lincoln University",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [172.467041, -43.644661, 172.467056, -43.644657]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-73f8-857e-157ad4ad97e6",
+      "geometry": { "type": "Point", "coordinates": [168.340506, -46.600599] },
+      "properties": {
+        "id": "0151c62d-efb0-73f8-857e-157ad4ad97e6",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5379059,
+        "type": "urban_satellite",
+        "name": "Bluff",
+        "size": 6.8,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.3405, -46.600605, 168.34053, -46.600597]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7911-a1e2-99837b3c5907",
+      "geometry": { "type": "Point", "coordinates": [167.412542, -45.483697] },
+      "properties": {
+        "id": "0151c62d-efb0-7911-a1e2-99837b3c5907",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5378176,
+        "type": "valley",
+        "name": "Refrigerator Valley",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.412537, -45.483704, 167.412567, -45.483696]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7970-8859-8c5052946dc0",
+      "geometry": { "type": "Point", "coordinates": [169.740223, -46.334388] },
+      "properties": {
+        "id": "0151c62d-efb0-7970-8859-8c5052946dc0",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2020-02-16T22:43:23Z",
+        "t50_fid": 5380019,
+        "type": "water_way",
+        "name": "Puerua River Deviation",
+        "size": 5.5,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [169.740219, -46.334389, 169.74025, -46.334381]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7054-9d75-9682652a1ee1",
+      "geometry": { "type": "Point", "coordinates": [166.533151, -45.984689] },
+      "properties": {
+        "id": "0151c62d-efb0-7054-9d75-9682652a1ee1",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5377673,
+        "type": "waterfall",
+        "name": "Grainger Falls",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [166.533127, -45.984695, 166.533157, -45.984688]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7ae0-a087-b4c86886118d",
+      "geometry": { "type": "Point", "coordinates": [177.82234, -38.365316] },
+      "properties": {
+        "id": "0151c62d-efb0-7ae0-a087-b4c86886118d",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 6052345,
+        "type": "well",
+        "name": "Minerva Oil Bore",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [177.822311, -38.365322, 177.822342, -38.365314]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7229-a9db-7b8ba323ffe3",
+      "geometry": { "type": "Point", "coordinates": [167.93054, -44.933241] },
+      "properties": {
+        "id": "0151c62d-efb0-7229-a9db-7b8ba323ffe3",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5382534,
+        "type": "wharf",
+        "name": "Glade Wharf",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [167.930527, -44.933243, 167.930542, -44.933235]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62d-efb0-7f29-9b66-81d44b19da98",
+      "geometry": { "type": "Point", "coordinates": [168.047539, -46.912145] },
+      "properties": {
+        "id": "0151c62d-efb0-7f29-9b66-81d44b19da98",
+        "created_at": "2015-12-21T20:14:38Z",
+        "updated_at": "2015-12-21T20:14:38Z",
+        "t50_fid": 5378826,
+        "type": "wreck",
+        "name": "Othello",
+        "size": 4.1,
+        "theme": "annotation",
+        "metadata": null
+      },
+      "bbox": [168.047531, -46.912151, 168.047562, -46.912144]
+    }
+  ]
+}

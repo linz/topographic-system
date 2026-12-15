@@ -79,15 +79,15 @@ jobs:
       - run: npm ci
       - run: npm run build
 
+      - name: Bundle the packages
+        run: npx lerna run bundle --stream
+
       - run: npm run check
         id: check
         background: true
       - run: npm run test
         id: test
         background: true
-
-      - name: Bundle the packages
-        run: npx lerna run bundle --stream
 
       - name: Ensure tag exists
         run: |

@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "0151c62c-6528-72cc-bceb-ad50515d6d77",
+      "geometry": { "type": "Point", "coordinates": [176.232227, -37.686773] },
+      "properties": {
+        "id": "0151c62c-6528-72cc-bceb-ad50515d6d77",
+        "created_at": "2015-12-21T20:12:57Z",
+        "updated_at": "2015-12-21T20:12:57Z",
+        "t50_fid": 2334437,
+        "type": "gas_valve",
+        "orientation": null,
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [176.232224, -37.686775, 176.232254, -37.686771]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c62c-9bd8-7b83-ba60-77cf6acd12cf",
+      "geometry": { "type": "Point", "coordinates": [176.049103, -38.639699] },
+      "properties": {
+        "id": "0151c62c-9bd8-7b83-ba60-77cf6acd12cf",
+        "created_at": "2015-12-21T20:13:11Z",
+        "updated_at": "2015-12-21T20:13:11Z",
+        "t50_fid": 2338349,
+        "type": "geo_bore",
+        "orientation": null,
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [176.049103, -38.639706, 176.049118, -38.639698]
+    },
+    {
+      "type": "Feature",
+      "id": "0151c721-f088-7d68-95be-3fff9ef54fc6",
+      "geometry": { "type": "Point", "coordinates": [167.350677, -45.717757] },
+      "properties": {
+        "id": "0151c721-f088-7d68-95be-3fff9ef54fc6",
+        "created_at": "2015-12-22T00:41:09Z",
+        "updated_at": "2020-06-10T00:52:27Z",
+        "t50_fid": 2435658,
+        "type": "pylon",
+        "orientation": 70,
+        "theme": "utility",
+        "metadata": null
+      },
+      "bbox": [167.350662, -45.717758, 167.350677, -45.717751]
+    }
+  ]
+}

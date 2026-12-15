@@ -73,7 +73,7 @@ def run(contour_path: Path, landcover_path: Path, overlay_path: Path) -> None:
 
     contour_gdf = read_nzgd2000(
         contour_path,
-        columns=["id", "elevation", "definition", "designation", "formation", "metadata", "geometry"],
+        columns=["id", "type", "subtype", "elevation", "metadata", "geometry"],
     ).rename(columns={"id": "contour_id"})
 
     _landcover_gdf = read_nzgd2000(
@@ -110,7 +110,6 @@ def run(contour_path: Path, landcover_path: Path, overlay_path: Path) -> None:
         )
     ]
     overlay_gdf = overlay_gdf.assign(t50_fid=None)
-    overlay_gdf = overlay_gdf.assign(type="contour_ice")
     overlay_gdf = overlay_gdf.assign(theme="relief")
 
     write_parquet(overlay_gdf, overlay_path)

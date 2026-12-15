@@ -5,6 +5,8 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
+from pydantic import BaseModel
+
 from .command import run_command
 from .config import (
     CONFIG_DIR_RELEASE,
@@ -96,6 +98,23 @@ def schema_sidecar_file(export_file: Path) -> Path:
 def load_schema_sidecar(export_file: Path) -> tuple[dict, ...]:
     """The schema captured for `export_file` by `assets.extract.export` (see `schema_sidecar_file`)."""
     return tuple(json.loads(schema_sidecar_file(export_file).read_text()))
+
+
+class ReleaseEntry(BaseModel):
+    commit: str | None = None
+    commit_time: str | None = None
+    location: str | None = None
+    backfilled: bool = False
+
+
+class ReleasesSummary(BaseModel):
+    """Typed representation of an `<entry>.releases.json` file written by `write_releases_map`."""
+
+    config: str
+    commit: str | None = None
+    exported_at: str | None = None
+    dataset_id: str | None = None
+    releases: dict[int, ReleaseEntry]
 
 
 def releases_map_file(export_dir: Path, name: str) -> Path:
