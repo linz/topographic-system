@@ -202,7 +202,7 @@ datasets:
       - fn: map_sheet_origin
       - fn: map_sheet_example_point_id
       - fn: map_sheet_published
-      
+
   - source:
       url: git@github.com:linz/topographic-source-data
       dataset: kermadec_map_sheet
