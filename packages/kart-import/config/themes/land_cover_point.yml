@@ -122,11 +122,11 @@ datasets:
     fixups:
       - fn: orientation_degrees
     corrections: *id001
-  # ant
-  - source: kart@data.koordinates.com:linz/nz-ross-dependency-rock-outcrop-points-ant-150k
-    name: nz_ross_dependency_rock_outcrop_points_ant_150k
-    mapping: *rock_outcrop
-    corrections: *id001
+  # # ant
+  # - source: kart@data.koordinates.com:linz/nz-ross-dependency-rock-outcrop-points-ant-150k
+  #   name: nz_ross_dependency_rock_outcrop_points_ant_150k
+  #   mapping: *rock_outcrop
+  #   corrections: *id001
 
   # -------- swamp
   # nz
