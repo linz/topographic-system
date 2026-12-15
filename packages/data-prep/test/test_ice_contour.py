@@ -14,10 +14,9 @@ def result(tmp_path: Path):
     contour_gdf = gpd.GeoDataFrame(
         {
             "id": [1],
+            "type": ["index"],
+            "subtype": ["depression"],
             "elevation": [100],
-            "definition": [None],
-            "designation": [None],
-            "formation": [None],
             "metadata": [None],
             "geometry": [poly1],
         },
@@ -54,3 +53,12 @@ def test_geometry_is_intersection(result):
 
 def test_updated_at_takes_landcover(result):
     assert result.iloc[0]["updated_at"] == "2025-06-15"
+
+
+def test_type_and_subtype_take_contour(result):
+    assert result.iloc[0]["type"] == "index"
+    assert result.iloc[0]["subtype"] == "depression"
+
+
+def test_output_has_no_legacy_columns(result):
+    assert not {"definition", "designation", "formation"} & set(result.columns)
