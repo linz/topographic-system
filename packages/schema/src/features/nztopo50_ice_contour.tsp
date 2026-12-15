@@ -1,5 +1,6 @@
 import "@typespec/json-schema";
 import "./common.tsp";
+import "./contour.tsp";
 
 using TypeSpec.JsonSchema;
 
@@ -9,11 +10,14 @@ namespace Linz.Topography;
 @extension("additionalProperties", false)
 model nztopo50_ice_contour {
   ...TopographicFeature;
-  type: "contour_ice";
+
+  /** Contour type, copied from the intersecting contour feature. */
+  type: contour_type;
+
+  /** Contour subtype, copied from the intersecting contour feature. */
+  subtype: contour_subtype | null;
+
   elevation: int32 | null;
-  definition: string | null;
-  designation: "supplementary" | null;
-  formation: "depression" | null;
   theme: Theme.Relief;
 
   /** UUID for the intersecting contour feature. */
