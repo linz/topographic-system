@@ -50,7 +50,7 @@ datasets:
   - source: kart@data.koordinates.com:linz/nz-kermadec-is-runway-polygons-topo-125k
     feature_key: auto_pk
     mapping:
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
       type: $runway_use
       subtype: { source: $surface, default: grass } # legacy null_update: grass where NULL
       status: $status

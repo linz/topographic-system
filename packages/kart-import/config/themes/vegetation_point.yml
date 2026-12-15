@@ -40,7 +40,7 @@ datasets:
   - source: kart@data.koordinates.com:linz/nz-kermadec-is-tree-points-topo-125k
     feature_key: auto_pk
     mapping:
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
       type: tree
       theme: land_cover
       metadata: null

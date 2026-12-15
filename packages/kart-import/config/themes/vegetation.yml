@@ -51,7 +51,7 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *native
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   - source: kart@data.koordinates.com:linz/nz-snares-island-tini-heke-native-polygons-topo-125k
     name: nz_snares_island_tini_heke_native_polygons_topo_125k
     feature_key: auto_pk
@@ -63,7 +63,7 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *native
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   # # pi
   # - source: kart@data.koordinates.com:linz/cook-islands-native-polygons-topo-125k-zone3
   #   name: cook_islands_native_polygons_topo_125k_zone3
@@ -121,13 +121,13 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *scrub
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   - source: kart@data.koordinates.com:linz/nz-kermadec-is-scrub-polygons-topo-125k
     name: nz_kermadec_is_scrub_polygons_topo_125k
     feature_key: auto_pk
     mapping:
       <<: *scrub
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   # # pi
   # - source: kart@data.koordinates.com:linz/cook-islands-scrub-polygons-topo-125k-zone3
   #   name: cook_islands_scrub_polygons_topo_125k_zone3
