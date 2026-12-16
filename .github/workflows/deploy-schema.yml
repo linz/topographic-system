@@ -7,6 +7,10 @@ on:
         description: 'GitHub environment to run the workflow in.'
         type: string
         required: true
+      target:
+        description: 'S3 target URI to sync schemas to (e.g. s3://linz-topography-nonprod/schema/).'
+        type: string
+        required: true
 
 jobs:
   deploy-schema:
@@ -36,4 +40,4 @@ jobs:
           role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
 
       - name: Sync schemas to S3
-        run: aws s3 sync schema/ s3://linz-topography-nonprod/schema/ --cache-control "public, max-age=60"
+        run: aws s3 sync schema/ "${{ inputs.target }}" --cache-control "public, max-age=60"

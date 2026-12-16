@@ -44,9 +44,17 @@ jobs:
   deploy-schema:
     needs: build
     if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    strategy:
+      matrix:
+        include:
+          - environment: nonprod
+            target: s3://linz-topography-nonprod/schema/
+          - environment: prod
+            target: s3://linz-topography/schema/
     uses: ./.github/workflows/deploy-schema.yml
     with:
-      environment: nonprod
+      environment: ${{ matrix.environment }}
+      target: ${{ matrix.target }}
     secrets: inherit
 
   build-container:
