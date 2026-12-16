@@ -115,13 +115,13 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *river
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   - source: kart@data.koordinates.com:linz/nz-auckland-island-river-centrelines-topo-150k
     name: nz_auckland_island_river_centrelines_topo_150k
     feature_key: auto_pk
     mapping:
       <<: *river
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   - source: kart@data.koordinates.com:linz/nz-snares-island-tini-heke-river-centrelines-topo-125k
     name: nz_snares_island_tini_heke_river_centrelines_topo_125k
     feature_key: auto_pk
@@ -133,13 +133,13 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *river
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   - source: kart@data.koordinates.com:linz/nz-kermadec-is-river-centrelines-topo-125k
     name: nz_kermadec_is_river_centrelines_topo_125k
     feature_key: auto_pk
     mapping:
       <<: *river
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   # # pi
   # - source: kart@data.koordinates.com:linz/cook-islands-river-centrelines-topo-125k-zone3
   #   name: cook_islands_river_centrelines_topo_125k_zone3

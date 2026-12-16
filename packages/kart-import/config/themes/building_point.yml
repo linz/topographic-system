@@ -122,7 +122,10 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *building_point
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
+      orientation: { source: $orientn, since_release: 67 }
+    fixups:
+      - fn: orientation_degrees
     corrections:
       - column: subtype
         replace:
@@ -132,13 +135,16 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *building_point
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
+      orientation: { source: $orientn, since_release: 67 }
+    fixups:
+      - fn: orientation_degrees
   - source: kart@data.koordinates.com:linz/nz-kermadec-is-building-points-topo-125k
     name: nz_kermadec_is_building_points_topo_125k
     feature_key: auto_pk
     mapping:
       <<: *building_point
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
       # `orientn` first appears in the release 67 source export.
       orientation: { source: $orientn, since_release: 67 }
     fixups:

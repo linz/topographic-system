@@ -503,13 +503,13 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *wreck
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   - source: kart@data.koordinates.com:linz/nz-kermadec-is-wreck-points-topo-125k
     name: nz_kermadec_is_wreck_points_topo_125k
     feature_key: auto_pk
     mapping:
       <<: *wreck
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   # # pi
   # - source: kart@data.koordinates.com:linz/niue-wreck-points-topo-150k
   #   name: niue_wreck_points_topo_150k
