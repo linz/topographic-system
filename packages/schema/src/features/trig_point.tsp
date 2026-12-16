@@ -1,19 +1,16 @@
 import "@typespec/json-schema";
-import "../common.tsp";
+import "./trig_point/beaconed.tsp";
+import "./trig_point/geodetic_mark.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("trig_point")
-@extension("additionalProperties", false)
-model trig_point {
-  ...TopographicFeature;
-  type: "beaconed" | "geodetic_mark";
-  name: string | null;
-  code: string | null;
-  elevation: int32 | null;
-  theme: Theme.Relief;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union trig_point {
+  beaconed: TrigPointBeaconed,
+  geodetic_mark: TrigPointGeodeticMark,
 }

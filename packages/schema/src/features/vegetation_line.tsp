@@ -11,6 +11,6 @@ model vegetation_line {
   ...TopographicFeature;
   type: "shelter_belt";
   theme: Theme.Landcover;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

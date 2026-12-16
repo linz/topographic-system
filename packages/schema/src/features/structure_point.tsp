@@ -1,25 +1,58 @@
 import "@typespec/json-schema";
-import "../common.tsp";
-import "./structure.tsp";
+import "./structure_point/beacon.tsp";
+import "./structure_point/bivouac.tsp";
+import "./structure_point/buoy.tsp";
+import "./structure_point/chimney.tsp";
+import "./structure_point/dredge.tsp";
+import "./structure_point/flare.tsp";
+import "./structure_point/floodgate.tsp";
+import "./structure_point/gate.tsp";
+import "./structure_point/ladder.tsp";
+import "./structure_point/lighthouse.tsp";
+import "./structure_point/mast.tsp";
+import "./structure_point/radar_dome.tsp";
+import "./structure_point/redoubt.tsp";
+import "./structure_point/satellite_station.tsp";
+import "./structure_point/shaft.tsp";
+import "./structure_point/siphon.tsp";
+import "./structure_point/stockyard.tsp";
+import "./structure_point/tank.tsp";
+import "./structure_point/tower.tsp";
+import "./structure_point/well.tsp";
+import "./structure_point/windmill.tsp";
+import "./structure_point/wreck.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("structure_point")
-@extension("additionalProperties", false)
-model structure_point {
-  ...TopographicFeature;
-  type: structure_point_type;
-  subtype: structure_subtype | null;
-  tank_type: structure_tank_type | null;
-  status: structure_status | null;
-  name: string | null;
-  height: float64 | null;
-  orientation: int32 | null;
-  theme: Theme.Structures;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union structure_point {
+  beacon: StructurePointBeacon,
+  bivouac: StructurePointBivouac,
+  buoy: StructurePointBuoy,
+  chimney: StructurePointChimney,
+  dredge: StructurePointDredge,
+  flare: StructurePointFlare,
+  floodgate: StructurePointFloodgate,
+  gate: StructurePointGate,
+  ladder: StructurePointLadder,
+  lighthouse: StructurePointLighthouse,
+  mast: StructurePointMast,
+  radar_dome: StructurePointRadarDome,
+  redoubt: StructurePointRedoubt,
+  satellite_station: StructurePointSatelliteStation,
+  shaft: StructurePointShaft,
+  siphon: StructurePointSiphon,
+  stockyard: StructurePointStockyard,
+  tank: StructurePointTank,
+  tower: StructurePointTower,
+  well: StructurePointWell,
+  windmill: StructurePointWindmill,
+  wreck: StructurePointWreck,
 }
 
 enum structure_point_type {

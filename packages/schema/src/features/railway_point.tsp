@@ -12,6 +12,6 @@ model railway_point {
   type: "station";
   name: string | null;
   theme: Theme.Transport;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

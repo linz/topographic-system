@@ -1,21 +1,30 @@
 import "@typespec/json-schema";
-import "../common.tsp";
+import "./relief_line/cliff_edge.tsp";
+import "./relief_line/cutting_edge.tsp";
+import "./relief_line/embankment.tsp";
+import "./relief_line/rapid.tsp";
+import "./relief_line/seawall.tsp";
+import "./relief_line/slip_edge.tsp";
+import "./relief_line/waterfall.tsp";
+import "./relief_line/waterfall_edge.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("relief_line")
-@extension("additionalProperties", false)
-model relief_line {
-  ...TopographicFeature;
-  type: relief_line_type;
-  subtype: relief_line_subtype | null;
-  name: string | null;
-  height: float64 | null;
-  theme: Theme.Relief;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union relief_line {
+  cliff_edge: ReliefLineCliffEdge,
+  cutting_edge: ReliefLineCuttingEdge,
+  embankment: ReliefLineEmbankment,
+  rapid: ReliefLineRapid,
+  seawall: ReliefLineSeawall,
+  slip_edge: ReliefLineSlipEdge,
+  waterfall: ReliefLineWaterfall,
+  waterfall_edge: ReliefLineWaterfallEdge,
 }
 
 enum relief_line_type {

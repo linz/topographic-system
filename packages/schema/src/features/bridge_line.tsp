@@ -15,7 +15,7 @@ model bridge_line {
   status: status | null;
   name: string | null;
   theme: Theme.Transport;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }
 

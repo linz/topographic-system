@@ -1,17 +1,16 @@
 import "@typespec/json-schema";
-import "../common.tsp";
+import "./transport_point/ford.tsp";
+import "./transport_point/helipad.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("transport_point")
-@extension("additionalProperties", false)
-model transport_point {
-  ...TopographicFeature;
-  type: "ford" | "helipad";
-  name: string | null;
-  theme: Theme.Transport;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union transport_point {
+  ford: TransportPointFord,
+  helipad: TransportPointHelipad,
 }

@@ -9,7 +9,7 @@ namespace Linz.Topography;
 @jsonSchema("nztopo50_map_sheet")
 @extension("additionalProperties", false)
 model nztopo50_map_sheet {
-  ...ProductFeature;
+  ...TopographicFeature;
   type: "nztopo50_map_sheet";
   sheet_code: string;
   sheet_name: string;
@@ -33,8 +33,6 @@ model nztopo50_map_sheet {
   published_version: string;
   published_at: utcDateTime;
   barcode: string | null;
-  created_at: utcDateTime;
-  updated_at: utcDateTime;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

@@ -29,7 +29,7 @@ model nztopo50_tile_index {
   /** Whether a Topo50 map covers this sheet. `no` sheets have no published map. */
   topo50_coverage: topo50_coverage;
 
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }
 

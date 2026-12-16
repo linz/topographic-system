@@ -26,6 +26,6 @@ model nztopo50_ice_contour {
   /** UUID for the intersecting landcover feature. */
   landcover_id: string;
 
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

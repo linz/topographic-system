@@ -1,19 +1,22 @@
 import "@typespec/json-schema";
-import "../common.tsp";
+import "./vegetation/exotic.tsp";
+import "./vegetation/native.tsp";
+import "./vegetation/scattered_scrub.tsp";
+import "./vegetation/scrub.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("vegetation")
-@extension("additionalProperties", false)
-model vegetation {
-  ...TopographicFeature;
-  type: "exotic" | "native" | "scattered_scrub" | "scrub";
-  subtype: vegetation_subtype | null;
-  theme: Theme.Landcover;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union vegetation {
+  exotic: VegetationExotic,
+  native: VegetationNative,
+  scattered_scrub: VegetationScatteredScrub,
+  scrub: VegetationScrub,
 }
 
 enum vegetation_subtype {

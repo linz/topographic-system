@@ -16,6 +16,6 @@ model land_use_point {
   name: string | null;
   substance_extracted: substance_extracted | null;
   theme: Theme.Landuse;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

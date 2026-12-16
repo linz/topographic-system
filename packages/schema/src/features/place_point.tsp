@@ -1,20 +1,24 @@
 import "@typespec/json-schema";
-import "../common.tsp";
+import "./place_point/cave.tsp";
+import "./place_point/grave.tsp";
+import "./place_point/historic_site.tsp";
+import "./place_point/monument.tsp";
+import "./place_point/pa.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("place_point")
-@extension("additionalProperties", false)
-model place_point {
-  ...TopographicFeature;
-  type: place_type;
-  subtype: composition_subtype | null;
-  name: string | null;
-  theme: Theme.Landuse;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union place_point {
+  cave: PlacePointCave,
+  grave: PlacePointGrave,
+  historic_site: PlacePointHistoricSite,
+  monument: PlacePointMonument,
+  pa: PlacePointPa,
 }
 
 enum place_type {

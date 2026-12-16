@@ -12,6 +12,6 @@ model airport {
   type: "airport";
   name: string | null;
   theme: Theme.Transport;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

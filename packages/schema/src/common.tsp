@@ -42,21 +42,6 @@ model TopographicFeature {
    */
   t50_fid: uint32 | null;
 }
-model ProductFeature {
-  /** UUIDv7 of the feature */
-  id: string;
-
-  /**
-   * Reference topo50 feature ID.
-   *
-   * Will be null if the feature is new and has not been published in a Topo50 edition.
-   */
-  t50_fid: uint32 | null;
-}
-
-model TopographicMetadata {
-  metadata: string | null;
-}
 @extension("additionalProperties", false)
 model DataSource {
   /** Name of the column in this table where the linked data gets copied to */

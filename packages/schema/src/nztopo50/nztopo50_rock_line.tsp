@@ -16,6 +16,6 @@ model nztopo50_rock_line {
   type: "rock";
   name: string | null;
   subtype: composition_subtype | null;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

@@ -16,6 +16,6 @@ model building_point {
   name: string | null;
   orientation: int32 | null;
   theme: Theme.Buildings;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

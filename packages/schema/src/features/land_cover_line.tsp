@@ -11,6 +11,6 @@ model land_cover_line {
   ...TopographicFeature;
   type: "dredge_tailing";
   theme: Theme.Landcover;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

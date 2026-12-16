@@ -8,9 +8,7 @@ namespace Linz.Topography;
 @jsonSchema("nztopo50_carto_text")
 @extension("additionalProperties", false)
 model nztopo50_carto_text {
-  ...ProductFeature;
-  created_at: utcDateTime;
-  updated_at: utcDateTime;
+  ...TopographicFeature;
 
   /** id (UUID) of the example feature. */
   example_point_id: string | null;
@@ -38,7 +36,7 @@ model nztopo50_carto_text {
   char_place: carto_charplace | null;
   char_distance: float64 | null;
   word_distance: float64 | null;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }
 

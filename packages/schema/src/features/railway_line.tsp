@@ -32,7 +32,7 @@ model railway_line {
   status: railway_status | null;
   name: string | null;
   theme: Theme.Transport;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }
 

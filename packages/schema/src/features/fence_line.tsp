@@ -11,6 +11,6 @@ model fence_line {
   ...TopographicFeature;
   type: "fence";
   theme: Theme.Structures;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

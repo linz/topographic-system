@@ -13,6 +13,6 @@ model ferry_line {
   subtype: "vehicle" | "passenger" | "freight" | null;
   name: string | null;
   theme: Theme.Transport;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

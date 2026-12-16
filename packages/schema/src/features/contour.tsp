@@ -1,30 +1,20 @@
 import "@typespec/json-schema";
-import "../common.tsp";
+import "./contour/index.tsp";
+import "./contour/intermediate.tsp";
+import "./contour/supplementary.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("contour")
-@extension("additionalProperties", false)
-model contour {
-  ...TopographicFeature;
-
-  /**
-   * Contour type, in order of precedence: `supplementary` (from the source `designated`),
-   * `index` (elevation is a multiple of 100 m), otherwise `intermediate`.
-   */
-  type: contour_type;
-
-  /**
-   * `depression` when the contour is a depression (from the source `nat_form`).
-   */
-  subtype: contour_subtype | null;
-
-  elevation: int32 | null;
-  theme: Theme.Relief;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union contour {
+  index: ContourIndex,
+  intermediate: ContourIntermediate,
+  supplementary: ContourSupplementary,
 }
 
 enum contour_type {

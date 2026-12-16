@@ -8,16 +8,14 @@ namespace Linz.Topography;
 @jsonSchema("nztopo50_carto_symbol")
 @extension("additionalProperties", false)
 model nztopo50_carto_symbol {
-  ...ProductFeature;
-  created_at: utcDateTime;
-  updated_at: utcDateTime;
+  ...TopographicFeature;
   type: carto_symbol_type;
   label: string | null;
 
   /** Label rotation in degrees clockwise from east. Null for symbols drawn unrotated. */
   orientation: int32 | null;
 
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }
 

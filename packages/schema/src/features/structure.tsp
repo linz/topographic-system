@@ -1,24 +1,26 @@
 import "@typespec/json-schema";
-import "../common.tsp";
+import "./structure/dry_dock.tsp";
+import "./structure/fish_farm.tsp";
+import "./structure/marine_farm.tsp";
+import "./structure/reservoir.tsp";
+import "./structure/siphon.tsp";
+import "./structure/tank.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("structure")
-@extension("additionalProperties", false)
-model structure {
-  ...TopographicFeature;
-  type: structure_type;
-  subtype: structure_subtype | null;
-  lid_type: "covered" | null;
-  tank_type: structure_tank_type | null;
-  species: structure_species | null;
-  status: structure_status | null;
-  name: string | null;
-  theme: Theme.Structures;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union structure {
+  dry_dock: StructureDryDock,
+  fish_farm: StructureFishFarm,
+  marine_farm: StructureMarineFarm,
+  reservoir: StructureReservoir,
+  siphon: StructureSiphon,
+  tank: StructureTank,
 }
 
 enum structure_type {

@@ -13,6 +13,6 @@ model marine_point {
   subtype: composition_subtype | null;
   name: string | null;
   theme: Theme.Landcover;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }
