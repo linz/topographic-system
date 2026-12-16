@@ -36,6 +36,30 @@ def map_sheet_drop_index_sheets(gdf: gpd.GeoDataFrame, td: ThemeDataset, release
     return gdf[keep].reset_index(drop=True)
 
 
+# Made-up `t50_fid`s for ones missing
+SYNTHETIC_T50_FID = {
+    "AI01": 20000001,
+    "BI01": 20000002,
+    "CM01": 20000003,
+    "KI01": 20000004,
+    "KI02ptKI01": 20000005,
+    "KI03": 20000006,
+    "KI04": 20000007,
+    "KI05": 20000008,
+    "SI01": 20000009,
+}
+
+
+def map_sheet_t50_fid(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
+    """Fill a missing `t50_fid` from `SYNTHETIC_T50_FID`, by `sheet_code`. A sheet's own id is kept."""
+    import pandas as pd
+
+    synthetic = gdf["sheet_code"].map(SYNTHETIC_T50_FID)
+    gdf = gdf.copy()
+    gdf["t50_fid"] = pd.to_numeric(gdf["t50_fid"]).fillna(synthetic).astype("Int32")
+    return gdf
+
+
 def map_sheet_example_name_fixes(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
     """Correct `example_name` so it matches the trig_point/geographic_name lookups used by
     `map_sheet_example_point_id` (which must run *after* this fixup). Three classes of fix:
