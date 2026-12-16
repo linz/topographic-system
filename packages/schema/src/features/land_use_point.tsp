@@ -1,5 +1,5 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "../common.tsp";
 import "./land_use.tsp";
 
 using TypeSpec.JsonSchema;

@@ -1,6 +1,6 @@
 import "@typespec/json-schema";
 import "@typespec/versioning";
-import "./common.tsp";
+import "../common.tsp";
 
 using TypeSpec.JsonSchema;
 using TypeSpec.Versioning;

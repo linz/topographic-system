@@ -1,6 +1,6 @@
 import "@typespec/json-schema";
-import "./common.tsp";
-import "./contour.tsp";
+import "../common.tsp";
+import "../features/contour.tsp";
 
 using TypeSpec.JsonSchema;
 
