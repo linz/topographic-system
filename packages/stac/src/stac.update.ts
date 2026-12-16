@@ -235,7 +235,7 @@ async function retryWrite<T>(cb: () => Promise<T>, opts?: StacReadWrite): Promis
   throw new Error('Unable to write');
 }
 
-function catalogContext(root: URL, catalogUrl: URL): { id: string; title: string; description: string } {
+export function catalogContext(root: URL, catalogUrl: URL): { id: string; title: string; description: string } {
   const relativeLink = getRelativePath(catalogUrl, root);
 
   const idParts = relativeLink.slice(2).split('/').slice(0, -1);
@@ -259,9 +259,5 @@ function catalogContext(root: URL, catalogUrl: URL): { id: string; title: string
   }
 
   // All other datasets
-  return {
-    id: idParts.join('_'),
-    title: `${idParts.slice(1).join('-')}`,
-    description: `${idParts.slice(1).join('-')}`,
-  };
+  return { id: idParts.join('_'), title: `${idParts.at(-1)}`, description: `${idParts.slice(1).join('-')}` };
 }
