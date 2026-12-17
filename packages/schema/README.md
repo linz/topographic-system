@@ -11,6 +11,7 @@ src/
 ├── nztopo50/         # NZTopo50 product datasets
 └── __test__/         # Real-world GeoJSON fixture validation tests
 ```
+
 ## Commands
 
 ```bash
