@@ -1,5 +1,5 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "../common.tsp";
 
 using TypeSpec.JsonSchema;
 
@@ -14,6 +14,6 @@ model island {
   group_name: string | null;
   sub_group_name: string | null;
   theme: Theme.Landcover;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

@@ -1,5 +1,5 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "../common.tsp";
 
 using TypeSpec.JsonSchema;
 
@@ -14,7 +14,7 @@ model track_line {
   status: track_status | null;
   name: string | null;
   theme: Theme.Transport;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }
 

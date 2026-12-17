@@ -1,80 +1,32 @@
-# Topographic System Schema Changes
+# Topographic System Schemas
 
-## Step 1
+TypeSpec definitions for LINZ Topographic datasets, compiled by [@linzjs/typespec-emitter](../typespec-emitter/README.md) into versioned JSON Schemas (`schema/<version>/`), Kart schemas, and TypeScript types (`src/types/<version>/`).
 
-Making a change to the schema - update / add to the require yml schema constructs under **src\features\*.tsp**.
+## Structure
 
-Files are updated in **NEXT** until **manual** release process which will move the tsp and json files back into the main folder.
+```text
+src/
+├── main.tsp          # Entrypoint importing features/ and nztopo50/
+├── features/         # Topographic feature themes (multi-type themes split into <theme>/<type>.tsp)
+├── nztopo50/         # NZTopo50 product datasets
+└── __test__/         # Real-world GeoJSON fixture validation tests
+```
 
-**A)** copy the file(s) to change into the **src\features\next** folder
+## Commands
 
-**B)** main.tsp - in next this just contains the local files - on release full file will need review (if new layer added or old ones deleted - likely to be rare). Ensure the moved file is added to **next/main.tsp**
+```bash
+# Compile TypeSpec to JSON Schema, Kart schemas, and TypeScript types (formats output)
+npm run bundle
 
-**C)** edit file as required. IMPORTANT - the schema link needs to point to next @jsonSchema("next/railway_line")
+# Format TypeSpec files
+npm run format
 
-**D)** Review check
+# Check TypeSpec formatting
+npm run check
 
-**src\features\common.tsp** - contains the EMUMs for each field that uses them. Review if change is needed. THis now only contain widely common enums.
+# Validate real-world GeoJSON fixtures against emitted v0.3 JSON Schemas
+npm test
 
-**src\features\main.tsp** - links the individual schema files - if removing or adding this file list need to be updated. References file under src\features.
-
-**Example element to review**
-
-@jsonSchema("bridge_line") -> @jsonSchema("next\bridge_line")
-
-Check fields and related allow values. Enum typically in same schema file and lowercase..
-
-example -> use2: use2
-
-## Step 2
-
-Update the json files - This can be done by running the commands below
-
-create json [Note: should alway be run so nothing is missed]
-
-Run **Next**
-
-Assuming running from topographic-system folder
-
-format tsp files...
-
-> `npx tsp format "packages/schema/src/**/*.tsp"`
-
-or single file
-
-> `npx tsp format "packages/schema/src/**/place_point.tsp"`
-
-compile...
-
-> npx tsp compile ./packages/schema/src/next.tsp --config ./packages/schema/tspconfig.next.yaml
-
-Run Main - this is **when full release** is required
-
-linux
-
-> tsp compile ./packages/schema/src/features/main.tsp --config ./packages/schema/tspconfig.yaml
-
-If this does not run in your environment use npx (requires installation)
-
-> npx tsp compile ./packages/schema/src/features/main.tsp --config ./packages/schema/tspconfig.yaml
-
-depending on where you run this from, and how your tsp is installed; You may need to
-
-> npx tsp compile ./packages/schema/src/
-> or just tsp compile . (dot for current folder) should be enough.
-
-## JSON format
-
-Then move to the json output folder - topographic-system/schema/next or topographic-system/schema
-
-Then run **oxfmt** to reformat the json files
-
-Other ways of running
-
-> cd schema or cd schema/next
-
-> npx oxfmt .
-
-for help..
-
-> npx oxfmt --help
+# Refresh GeoJSON fixtures from latest published GeoParquets
+npm run update-fixtures
+```

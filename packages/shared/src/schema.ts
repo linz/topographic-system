@@ -1,6 +1,6 @@
 /**
  * Current (published, not next/in-development) schema release -- see
- * packages/schema/src/features/common.tsp's `Versions` enum.
+ * packages/schema/src/common.tsp's `Versions` enum.
  */
 export const SchemaVersion = 'v0.3';
 

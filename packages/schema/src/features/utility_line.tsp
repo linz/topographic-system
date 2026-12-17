@@ -1,22 +1,20 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "./utility_line/pipeline.tsp";
+import "./utility_line/powerline.tsp";
+import "./utility_line/telephone.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("utility_line")
-@extension("additionalProperties", false)
-model utility_line {
-  ...TopographicFeature;
-  type: "pipeline" | "powerline" | "telephone";
-  subtype: utility_subtype | null;
-  support_type: utility_supporttype | null;
-  status: string | null;
-  visibility: utility_visibility | null;
-  theme: Theme.Utility;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union utility_line {
+  pipeline: UtilityLinePipeline,
+  powerline: UtilityLinePowerline,
+  telephone: UtilityLineTelephone,
 }
 
 enum utility_subtype {

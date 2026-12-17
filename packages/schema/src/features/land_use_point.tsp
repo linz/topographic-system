@@ -1,5 +1,5 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "../common.tsp";
 import "./land_use.tsp";
 
 using TypeSpec.JsonSchema;
@@ -16,6 +16,6 @@ model land_use_point {
   name: string | null;
   substance_extracted: substance_extracted | null;
   theme: Theme.Landuse;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }
