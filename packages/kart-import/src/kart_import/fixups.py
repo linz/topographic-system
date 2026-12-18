@@ -660,6 +660,26 @@ def split_multipart_features(
     return gpd_.GeoDataFrame(out, geometry="geometry", crs=gdf.crs)
 
 
+def promote_to_multi(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
+    """Wrap single-part geometries in their multi-part type, e.g. LineString -> MultiLineString.
+
+    The output layer's geometry type is inferred from the data, so a layer whose features are all
+    single-part gets written as LineString even when it should be MultiLineString. Multi-part and
+    null/empty geometries are left as they are. The opposite of `split_multipart_features`.
+    """
+    from shapely.geometry import MultiLineString, MultiPoint, MultiPolygon
+
+    multi_types = {"Point": MultiPoint, "LineString": MultiLineString, "Polygon": MultiPolygon}
+
+    def promote(geometry):
+        if geometry is None or geometry.is_empty or geometry.geom_type not in multi_types:
+            return geometry
+        return multi_types[geometry.geom_type]([geometry])
+
+    gdf.geometry = gdf.geometry.apply(promote)
+    return gdf
+
+
 def polygonize_boundaries(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
     """Rebuild areas from boundary linework, e.g. LAMPS `site_bdy`."""
     import geopandas as gpd_
@@ -1366,6 +1386,7 @@ FIXUPS: dict[str, Fixup] = {
     "generate_nztm_grid_features": generate_nztm_grid_features,
     "generate_sea_polygon": generate_sea_polygon,
     "polygonize_boundaries": polygonize_boundaries,
+    "promote_to_multi": promote_to_multi,
     "split_and_drop_scrub_artifacts": split_and_drop_scrub_artifacts,
     "split_bay_inlet_gorge_valley": split_bay_inlet_gorge_valley,
     "split_multipart_features": split_multipart_features,
