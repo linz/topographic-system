@@ -6,7 +6,7 @@ import geopandas as gpd
 import numpy as np
 import pandas as pd
 import pytest
-from shapely.geometry import LineString, Point, Polygon
+from shapely.geometry import LineString, MultiLineString, Point, Polygon
 from shapely.geometry.base import BaseGeometry
 from shapely.wkt import loads
 
@@ -30,6 +30,7 @@ from .fixups import (
     generate_dms_grid_features,
     generate_nztm_grid_features,
     generate_sea_polygon,
+    promote_to_multi,
     split_bay_inlet_gorge_valley,
 )
 
@@ -57,6 +58,20 @@ def test_split_bay_inlet_gorge_valley():
     )
     out = split_bay_inlet_gorge_valley(gdf, _td([], name="geographic_name"), 66)
     assert out["type"].tolist() == ["inlet", "bay", "gorge", "valley", "beach", "bay"]
+
+
+def test_promote_to_multi():
+    """Single-part geometries are wrapped in their multi type; multi-part and null are untouched."""
+    already_multi = MultiLineString([[(0, 0), (1, 1)], [(2, 2), (3, 3)]])
+    gdf = gpd.GeoDataFrame(
+        geometry=[LineString([(0, 0), (1, 1)]), Point(0, 0), already_multi, None],
+        crs="EPSG:2193",
+    )
+    out = promote_to_multi(gdf, _td([], name="linz_carto_text"), 66)
+    assert out.geom_type[:3].tolist() == ["MultiLineString", "MultiPoint", "MultiLineString"]
+    assert out.geometry[0].geoms[0].equals(LineString([(0, 0), (1, 1)]))
+    assert out.geometry[2].equals(already_multi)
+    assert out.geometry[3] is None
 
 
 def test_fish_farm_species():
