@@ -176,6 +176,32 @@ def test_map_sheet_drop_index_sheets():
     assert out.index.tolist() == [0, 1]
 
 
+def test_map_sheet_t50_fid_fills_only_missing_ids():
+    """A sheet's own t50_fid is kept, a missing one comes from SYNTHETIC_T50_FID, and a sheet in
+    neither stays null. The column is Int32 like every other integer column."""
+    gdf = gpd.GeoDataFrame(
+        {"sheet_code": ["AK01", "CM01", "ZZ99"], "t50_fid": [6599889, None, None]},
+        geometry=[Point(i, i) for i in range(3)],
+        crs="EPSG:4167",
+    )
+    out = fixups_map_sheet.map_sheet_t50_fid(gdf, _td([], name="t"), 67)
+    assert out["t50_fid"].iloc[:2].tolist() == [6599889, 20000003]
+    assert out["t50_fid"].isna().tolist() == [False, False, True]
+    assert str(out["t50_fid"].dtype) == "Int32"
+
+
+def test_map_sheet_t50_fid_fills_an_all_null_column():
+    """Offshore sheets map `t50_fid` to null, which arrives as an object column of None."""
+    gdf = gpd.GeoDataFrame(
+        {"sheet_code": ["AI01", "BI01"], "t50_fid": [None, None]},
+        geometry=[Point(0, 0), Point(1, 1)],
+        crs="EPSG:4167",
+    )
+    out = fixups_map_sheet.map_sheet_t50_fid(gdf, _td([], name="antipodes_bounty_map_sheet"), 67)
+    assert out["t50_fid"].tolist() == [20000001, 20000002]
+    assert str(out["t50_fid"].dtype) == "Int32"
+
+
 def test_map_sheet_example_name_fixes():
     """example_name is corrected before the example_point_id lookup: Mt->Mount, trig code remaps,
     macron restorations; other names pass through untouched."""

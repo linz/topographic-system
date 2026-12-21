@@ -39,6 +39,7 @@ from .fixups_map_sheet import (
     map_sheet_example_point_id,
     map_sheet_origin,
     map_sheet_published,
+    map_sheet_t50_fid,
 )
 from .fixups_text_encoding import text_encoding
 
@@ -1431,4 +1432,5 @@ FIXUPS: dict[str, Fixup] = {
     "map_sheet_example_name_fixes": map_sheet_example_name_fixes,
     "map_sheet_example_point_id": map_sheet_example_point_id,
     "map_sheet_published": map_sheet_published,
+    "map_sheet_t50_fid": map_sheet_t50_fid,
 }
