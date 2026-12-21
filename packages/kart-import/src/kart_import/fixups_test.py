@@ -21,6 +21,7 @@ from .fixups import (
     CARTO_TEXT_STYLE,
     _drop_listed_empty,
     _generate_grid_features,
+    carto_text_split_zig_zag,
     carto_text_styling,
     contour_type,
     drop_degenerate_fences,
@@ -72,6 +73,24 @@ def test_promote_to_multi():
     assert out.geometry[0].geoms[0].equals(LineString([(0, 0), (1, 1)]))
     assert out.geometry[2].equals(already_multi)
     assert out.geometry[3] is None
+
+
+def test_carto_text_split_zig_zag():
+    """A multiline label's zig-zag baseline is split into one part per line; anything else is untouched."""
+    zig_zag = LineString([(0, 10), (100, 10), (0, 0), (80, 0)])
+    backwards_pair = LineString([(0, 10), (100, 10), (100, 0), (0, 0)])
+    three_points = LineString([(0, 10), (100, 10), (0, 0)])
+    gdf = gpd.GeoDataFrame(
+        {"text_string": ["Woolshed\nFlat", "Woolshed Flat", "Woolshed\nFlat", "Woolshed\nFlat", None]},
+        geometry=[zig_zag, zig_zag, backwards_pair, three_points, zig_zag],
+        crs="EPSG:2193",
+    )
+    out = carto_text_split_zig_zag(gdf, _td([], name="linz_carto_text"), 66)
+    assert out.geometry[0].equals(MultiLineString([[(0, 10), (100, 10)], [(0, 0), (80, 0)]]))
+    assert out.geometry[1].equals(zig_zag)
+    assert out.geometry[2].equals(backwards_pair)
+    assert out.geometry[3].equals(three_points)
+    assert out.geometry[4].equals(zig_zag)
 
 
 def test_fish_farm_species():

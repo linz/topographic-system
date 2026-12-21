@@ -680,6 +680,37 @@ def promote_to_multi(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -
     return gdf
 
 
+def carto_text_split_zig_zag(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
+    """Split a multiline label's zig-zag baseline into one part per text line.
+
+    The source chains a multiline label's baselines into one LineString: p0->p1 is line 1,
+    p1->p2 jumps back to the start of line 2, p2->p3 is line 2, and so on. QGIS
+    (SplitLabelTextLinesOverParts) needs one part per line, so pair the points: [p0,p1], [p2,p3].
+
+    Only labels with a newline are touched (curved single-line labels can have the same shape),
+    and only when every pair runs the same way as the first; anything else is left as it is.
+    """
+    from shapely.geometry import MultiLineString
+
+    def split(geometry, text):
+        if geometry is None or geometry.geom_type != "LineString" or not isinstance(text, str) or "\n" not in text:
+            return geometry
+        points = list(geometry.coords)
+        if len(points) < 4 or len(points) % 2:
+            return geometry
+        pairs = [points[i : i + 2] for i in range(0, len(points), 2)]
+        (ax, ay), (bx, by) = pairs[0]
+        if any((q[0] - p[0]) * (bx - ax) + (q[1] - p[1]) * (by - ay) <= 0 for p, q in pairs):
+            return geometry
+        return MultiLineString(pairs)
+
+    split_geometry = [split(geometry, text) for geometry, text in zip(gdf.geometry, gdf["text_string"], strict=True)]
+    split_count = sum(new is not old for new, old in zip(split_geometry, gdf.geometry, strict=True))
+    logger.info("split zig-zag labels", extra={"dataset": td.name, "release": release_id, "split": split_count})
+    gdf.geometry = split_geometry
+    return gdf
+
+
 def polygonize_boundaries(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
     """Rebuild areas from boundary linework, e.g. LAMPS `site_bdy`."""
     import geopandas as gpd_
@@ -1370,6 +1401,7 @@ FIXUPS: dict[str, Fixup] = {
     "build_nzgb_metadata": build_nzgb_metadata,
     "build_road_metadata": build_road_metadata,
     "carto_text_example_point_id": carto_text_example_point_id,
+    "carto_text_split_zig_zag": carto_text_split_zig_zag,
     "carto_text_styling": carto_text_styling,
     "drop_building_invalid_subtypes": drop_building_invalid_subtypes,
     "drop_degenerate_fences": drop_degenerate_fences,

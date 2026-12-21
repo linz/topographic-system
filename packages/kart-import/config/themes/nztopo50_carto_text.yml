@@ -47,5 +47,7 @@ datasets:
       - fn: carto_text_styling
       # Resolve example_point_id from geographic_name (by name) then trig_point (by code).
       - fn: carto_text_example_point_id
+      # Split multiline labels' chained zig-zag baselines into one part per text line.
+      - fn: carto_text_split_zig_zag
       # The QGIS labelling expects MultiLineString; without this the layer is written as LineString.
       - fn: promote_to_multi
