@@ -1,22 +1,22 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "./relief_point/height.tsp";
+import "./relief_point/saddle.tsp";
+import "./relief_point/sinkhole.tsp";
+import "./relief_point/waterfall.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("relief_point")
-@extension("additionalProperties", false)
-model relief_point {
-  ...TopographicFeature;
-  type: relief_point_type;
-  name: string | null;
-  elevation: int32 | null;
-  height: float64 | null;
-  orientation: int32 | null;
-  theme: Theme.Relief;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union relief_point {
+  height: ReliefPointHeight,
+  saddle: ReliefPointSaddle,
+  sinkhole: ReliefPointSinkhole,
+  waterfall: ReliefPointWaterfall,
 }
 
 enum relief_point_type {

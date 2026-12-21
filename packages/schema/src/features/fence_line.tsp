@@ -1,5 +1,5 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "../common.tsp";
 
 using TypeSpec.JsonSchema;
 
@@ -11,6 +11,6 @@ model fence_line {
   ...TopographicFeature;
   type: "fence";
   theme: Theme.Structures;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

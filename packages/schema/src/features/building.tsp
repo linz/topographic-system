@@ -1,5 +1,5 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "../common.tsp";
 
 using TypeSpec.JsonSchema;
 
@@ -14,7 +14,7 @@ model building {
   status: building_status | null;
   name: string | null;
   theme: Theme.Buildings;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }
 

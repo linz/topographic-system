@@ -1,5 +1,5 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "../common.tsp";
 
 using TypeSpec.JsonSchema;
 
@@ -13,7 +13,7 @@ model geographic_name {
   name: string | null;
   size: float64;
   theme: Theme.Annotation;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }
 

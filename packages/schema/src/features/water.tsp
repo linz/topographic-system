@@ -1,26 +1,26 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "./water/canal.tsp";
+import "./water/lagoon.tsp";
+import "./water/lake.tsp";
+import "./water/moana.tsp";
+import "./water/pond.tsp";
+import "./water/river.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("water")
-@extension("additionalProperties", false)
-model water {
-  ...TopographicFeature;
-  type: water_type;
-  subtype: water_subtype | null;
-  name: string | null;
-  group_name: string | null;
-  sub_group_name: string | null;
-  height: float64 | null;
-  elevation: int32 | null;
-  perennial: water_perennial | null;
-  temperature_indicator: water_temperature_indicator | null;
-  theme: Theme.Landcover;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union water {
+  canal: WaterCanal,
+  lagoon: WaterLagoon,
+  lake: WaterLake,
+  moana: WaterMoana,
+  pond: WaterPond,
+  river: WaterRiver,
 }
 
 enum water_type {

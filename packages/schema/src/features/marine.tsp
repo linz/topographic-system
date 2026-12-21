@@ -1,18 +1,20 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "./marine/mangrove.tsp";
+import "./marine/reef.tsp";
+import "./marine/rock.tsp";
+import "./marine/shoal.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("marine")
-@extension("additionalProperties", false)
-model marine {
-  ...TopographicFeature;
-  type: "mangrove" | "reef" | "rock" | "shoal";
-  subtype: composition_subtype | null;
-  name: string | null;
-  theme: Theme.Landcover;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union marine {
+  mangrove: MarineMangrove,
+  reef: MarineReef,
+  rock: MarineRock,
+  shoal: MarineShoal,
 }

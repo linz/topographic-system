@@ -1,5 +1,5 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "../common.tsp";
 
 using TypeSpec.JsonSchema;
 
@@ -11,6 +11,6 @@ model vegetation_line {
   ...TopographicFeature;
   type: "shelter_belt";
   theme: Theme.Landcover;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

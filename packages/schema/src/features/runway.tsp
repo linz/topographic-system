@@ -1,5 +1,5 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "../common.tsp";
 
 using TypeSpec.JsonSchema;
 
@@ -13,7 +13,7 @@ model runway {
   subtype: runway_subtype | null;
   status: runway_status | null;
   theme: Theme.Transport;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }
 

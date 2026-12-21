@@ -1,22 +1,28 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "./tunnel_line/cablecar.tsp";
+import "./tunnel_line/foot_traffic.tsp";
+import "./tunnel_line/livestock.tsp";
+import "./tunnel_line/river.tsp";
+import "./tunnel_line/train.tsp";
+import "./tunnel_line/tram.tsp";
+import "./tunnel_line/vehicle.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("tunnel_line")
-@extension("additionalProperties", false)
-model tunnel_line {
-  ...TopographicFeature;
-  type: tunnel_type;
-  subtype: "livestock" | null;
-  construction_type: tunnel_construction_type | null;
-  status: tunnel_status | null;
-  name: string | null;
-  theme: Theme.Transport;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union tunnel_line {
+  cablecar: TunnelLineCablecar,
+  foot_traffic: TunnelLineFootTraffic,
+  livestock: TunnelLineLivestock,
+  river: TunnelLineRiver,
+  train: TunnelLineTrain,
+  tram: TunnelLineTram,
+  vehicle: TunnelLineVehicle,
 }
 
 enum tunnel_construction_type {

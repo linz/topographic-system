@@ -1,19 +1,30 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "./land_cover/ice.tsp";
+import "./land_cover/moraine.tsp";
+import "./land_cover/moraine_wall.tsp";
+import "./land_cover/mud.tsp";
+import "./land_cover/sand.tsp";
+import "./land_cover/scree.tsp";
+import "./land_cover/shingle.tsp";
+import "./land_cover/swamp.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("land_cover")
-@extension("additionalProperties", false)
-model land_cover {
-  ...TopographicFeature;
-  type: land_cover_type;
-  name: string | null;
-  theme: Theme.Landcover;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union land_cover {
+  ice: LandCoverIce,
+  moraine: LandCoverMoraine,
+  moraine_wall: LandCoverMoraineWall,
+  mud: LandCoverMud,
+  sand: LandCoverSand,
+  scree: LandCoverScree,
+  shingle: LandCoverShingle,
+  swamp: LandCoverSwamp,
 }
 
 enum land_cover_type {

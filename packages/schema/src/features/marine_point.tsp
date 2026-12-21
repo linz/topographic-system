@@ -1,5 +1,5 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "../common.tsp";
 
 using TypeSpec.JsonSchema;
 
@@ -13,6 +13,6 @@ model marine_point {
   subtype: composition_subtype | null;
   name: string | null;
   theme: Theme.Landcover;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

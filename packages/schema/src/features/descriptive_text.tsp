@@ -1,5 +1,5 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "../common.tsp";
 
 using TypeSpec.JsonSchema;
 
@@ -13,6 +13,6 @@ model descriptive_text {
   info_display: string | null;
   size: float64 | null;
   theme: Theme.Annotation;
-  ...TopographicMetadata;
+  metadata: string | null;
   ...GeoParquet;
 }

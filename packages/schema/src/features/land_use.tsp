@@ -1,22 +1,52 @@
 import "@typespec/json-schema";
-import "./common.tsp";
+import "./land_use/cemetery.tsp";
+import "./land_use/cycle_racetrack.tsp";
+import "./land_use/dog_racetrack.tsp";
+import "./land_use/golf_course.tsp";
+import "./land_use/gravel_pit.tsp";
+import "./land_use/horse_racetrack.tsp";
+import "./land_use/landfill.tsp";
+import "./land_use/mine.tsp";
+import "./land_use/orchard.tsp";
+import "./land_use/pumice_pit.tsp";
+import "./land_use/quarry.tsp";
+import "./land_use/racetrack.tsp";
+import "./land_use/residential_area.tsp";
+import "./land_use/restricted_area.tsp";
+import "./land_use/rifle_range.tsp";
+import "./land_use/showground.tsp";
+import "./land_use/sportsfield.tsp";
+import "./land_use/vehicle_racetrack.tsp";
+import "./land_use/vineyard.tsp";
 
 using TypeSpec.JsonSchema;
 
 namespace Linz.Topography;
 
 @jsonSchema("land_use")
-@extension("additionalProperties", false)
-model land_use {
-  ...TopographicFeature;
-  type: land_use_type;
-  subtype: land_use_subtype | null;
-  status: land_use_status | null;
-  name: string | null;
-  substance_extracted: substance_extracted | null;
-  theme: Theme.Landuse;
-  ...TopographicMetadata;
-  ...GeoParquet;
+@oneOf
+@extension("type", "object")
+@extension("discriminator", #{ propertyName: "type" })
+union land_use {
+  cemetery: LandUseCemetery,
+  cycle_racetrack: LandUseCycleRacetrack,
+  dog_racetrack: LandUseDogRacetrack,
+  golf_course: LandUseGolfCourse,
+  gravel_pit: LandUseGravelPit,
+  horse_racetrack: LandUseHorseRacetrack,
+  landfill: LandUseLandfill,
+  mine: LandUseMine,
+  orchard: LandUseOrchard,
+  pumice_pit: LandUsePumicePit,
+  quarry: LandUseQuarry,
+  racetrack: LandUseRacetrack,
+  residential_area: LandUseResidentialArea,
+  restricted_area: LandUseRestrictedArea,
+  rifle_range: LandUseRifleRange,
+  showground: LandUseShowground,
+  sportsfield: LandUseSportsfield,
+  vehicle_racetrack: LandUseVehicleRacetrack,
+  vineyard: LandUseVineyard,
 }
 
 enum land_use_type {
