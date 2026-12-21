@@ -25,6 +25,14 @@ _mappings:
     orientation: null
     theme: land_cover
     metadata: null
+  rock_outcrop: &rock_outcrop
+    t50_fid: $
+    type: rock_outcrop
+    subtype: $display
+    elevation: $
+    name: $
+    theme: land_cover
+    metadata: null
 
 datasets:
   # -------- cemetery
@@ -41,7 +49,7 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *cemetery
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   # # pi
   # - source: kart@data.koordinates.com:linz/cook-islands-cemetery-points-topo-125k-zone3
   #   name: cook_islands_cemetery_points_topo_125k_zone3
@@ -72,15 +80,8 @@ datasets:
   - source: kart@data.koordinates.com:linz/nz-rock-outcrop-points-topo-150k
     name: nz_rock_outcrop_points_topo_150k
     mapping:
-      t50_fid: $
-      type: rock_outcrop
-      subtype: $display
-      elevation: $
-      name: $
-      # `orientatn` was added to the source schema on 2020-06-10 (release 50).
+      <<: *rock_outcrop
       orientation: { source: $orientatn, since_release: 50 }
-      theme: land_cover
-      metadata: null
     fixups:
       - fn: orientation_degrees
     corrections: &id001
@@ -90,32 +91,41 @@ datasets:
           1: large_boulder
           2: small_rock_outcrop
           3: large_rock_outcrop
-  # # nzoi
-  # # FIXME: no `orientatn` source column for these datasets, but `orientation`
-  # # is required and non-nullable per the rock_outcrop schema variant.
-  # - source: kart@data.koordinates.com:linz/nz-antipodes-island-rock-outcrop-points-topo-125k
-  #   name: nz_antipodes_island_rock_outcrop_points_topo_125k
-  #   mapping: &rock_outcrop_no_orientation
-  #     t50_fid: $
-  #     type: rock_outcrop
-  #     subtype: $display
-  #     elevation: $
-  #     name: $
-  #     theme: land_cover
-  #     metadata: null
-  #   corrections: *id001
-  # - source: kart@data.koordinates.com:linz/nz-auckland-island-rock-outcrop-points-topo-150k
-  #   name: nz_auckland_island_rock_outcrop_points_topo_150k
-  #   mapping: *rock_outcrop_no_orientation
-  #   corrections: *id001
-  # - source: kart@data.koordinates.com:linz/nz-campbell-island-motu-ihupuku-rock-outcrop-points-topo-150k
-  #   name: nz_campbell_island_motu_ihupuku_rock_outcrop_points_topo_150k
-  #   mapping: *rock_outcrop_no_orientation
-  #   corrections: *id001
+  # nzoi
+  - source: kart@data.koordinates.com:linz/nz-antipodes-island-rock-outcrop-points-topo-125k
+    name: nz_antipodes_island_rock_outcrop_points_topo_125k
+    feature_key: auto_pk
+    mapping:
+      <<: *rock_outcrop
+      t50_fid: { source: $, since_release: 67 }
+      orientation: { source: $orientatn, since_release: 67 }
+    fixups:
+      - fn: orientation_degrees
+    corrections: *id001
+  - source: kart@data.koordinates.com:linz/nz-auckland-island-rock-outcrop-points-topo-150k
+    name: nz_auckland_island_rock_outcrop_points_topo_150k
+    feature_key: auto_pk
+    mapping:
+      <<: *rock_outcrop
+      t50_fid: { source: $, since_release: 67 }
+      orientation: { source: $orientatn, since_release: 67 }
+    fixups:
+      - fn: orientation_degrees
+    corrections: *id001
+  - source: kart@data.koordinates.com:linz/nz-campbell-island-motu-ihupuku-rock-outcrop-points-topo-150k
+    name: nz_campbell_island_motu_ihupuku_rock_outcrop_points_topo_150k
+    feature_key: auto_pk
+    mapping:
+      <<: *rock_outcrop
+      t50_fid: { source: $, since_release: 67 }
+      orientation: { source: $orientatn, since_release: 67 }
+    fixups:
+      - fn: orientation_degrees
+    corrections: *id001
   # # ant
   # - source: kart@data.koordinates.com:linz/nz-ross-dependency-rock-outcrop-points-ant-150k
   #   name: nz_ross_dependency_rock_outcrop_points_ant_150k
-  #   mapping: *rock_outcrop_no_orientation
+  #   mapping: *rock_outcrop
   #   corrections: *id001
 
   # -------- swamp
@@ -132,7 +142,7 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *swamp
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   # # pi
   # - source: kart@data.koordinates.com:linz/cook-islands-swamp-points-topo-125k-zone3
   #   name: cook_islands_swamp_points_topo_125k_zone3

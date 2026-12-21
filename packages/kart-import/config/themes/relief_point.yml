@@ -17,7 +17,7 @@ _mappings:
     theme: relief
     metadata: null
   waterfall: &waterfall
-    t50_fid: null
+    t50_fid: $
     type: waterfall
     name: $
     elevation: null
@@ -65,13 +65,13 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *height_point
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   - source: kart@data.koordinates.com:linz/nz-auckland-island-height-points-topo-150k
     name: nz_auckland_island_height_points_topo_150k
     feature_key: auto_pk
     mapping:
       <<: *height_point
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   - source: kart@data.koordinates.com:linz/nz-snares-island-tini-heke-height-points-topo-125k
     name: nz_snares_island_tini_heke_height_points_topo_125k
     feature_key: auto_pk
@@ -83,24 +83,24 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *height_point
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   - source: kart@data.koordinates.com:linz/nz-campbell-island-motu-ihupuku-height-points-topo-150k
     name: nz_campbell_island_motu_ihupuku_height_points_topo_150k
     feature_key: auto_pk
     mapping:
       <<: *height_point
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   - source: kart@data.koordinates.com:linz/nz-bounty-islands-height-points-topo-125k
     name: nz_bounty_islands_height_points_topo_125k
     feature_key: auto_pk
     mapping:
       <<: *height_point
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
   - source: kart@data.koordinates.com:linz/nz-antipodes-island-sinkhole-points-topo-125k
     name: nz_antipodes_island_sinkhole_points_topo_125k
     feature_key: auto_pk
     mapping:
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
       type: sinkhole
       name: null
       elevation: null
@@ -112,23 +112,34 @@ datasets:
   - source: kart@data.koordinates.com:linz/nz-waterfall-points-topo-150k
     name: nz_waterfall_points_topo_150k
     mapping:
-      t50_fid: $
-      type: waterfall
-      name: $
-      elevation: null
-      height: $
-      # `orientatn` was added to the source schema on 2020-06-10 (release 50).
+      <<: *waterfall
       orientation: { source: $orientatn, since_release: 50 }
-      theme: relief
-      metadata: null
     fixups:
       - fn: orientation_degrees
   - source: kart@data.koordinates.com:linz/nz-antipodes-island-waterfall-points-topo-125k
+    name: nz_antipodes_island_waterfall_points_topo_125k
     feature_key: auto_pk
-    mapping: *waterfall
+    mapping:
+      <<: *waterfall
+      t50_fid: { source: $, since_release: 67 }
+      orientation: { source: $orientatn, since_release: 67 }
+    fixups:
+      - fn: orientation_degrees
   - source: kart@data.koordinates.com:linz/nz-auckland-island-waterfall-points-topo-150k
+    name: nz_auckland_island_waterfall_points_topo_150k
     feature_key: auto_pk
-    mapping: *waterfall
+    mapping:
+      <<: *waterfall
+      t50_fid: { source: $, since_release: 67 }
+      orientation: { source: $orientatn, since_release: 67 }
+    fixups:
+      - fn: orientation_degrees
   - source: kart@data.koordinates.com:linz/nz-campbell-island-motu-ihupuku-waterfall-points-topo-150k
+    name: nz_campbell_island_motu_ihupuku_waterfall_points_topo_150k
     feature_key: auto_pk
-    mapping: *waterfall
+    mapping:
+      <<: *waterfall
+      t50_fid: { source: $, since_release: 67 }
+      orientation: { source: $orientatn, since_release: 67 }
+    fixups:
+      - fn: orientation_degrees

@@ -53,42 +53,42 @@ datasets:
     feature_key: auto_pk
     mapping:
       <<: *contour
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
     fixups: *contour_type
   - source: kart@data.koordinates.com:linz/nz-auckland-island-contours-topo-150k
     name: nz_auckland_island_contours_topo_150k
     feature_key: auto_pk
     mapping:
       <<: *contour
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
     fixups: *contour_type
   - source: kart@data.koordinates.com:linz/nz-bounty-islands-contours-topo-125k
     name: nz_bounty_islands_contours_topo_125k
     feature_key: auto_pk
     mapping:
       <<: *contour
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
     fixups: *contour_type
   - source: kart@data.koordinates.com:linz/nz-campbell-island-motu-ihupuku-contours-topo-150k
     name: nz_campbell_island_motu_ihupuku_contours_topo_150k
     feature_key: auto_pk
     mapping:
       <<: *contour
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
     fixups: *contour_type
   - source: kart@data.koordinates.com:linz/nz-kermadec-is-contours-topo-125k
     name: nz_kermadec_is_contours_topo_125k
     feature_key: auto_pk
     mapping:
       <<: *contour
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
     fixups: *contour_type
   - source: kart@data.koordinates.com:linz/nz-snares-island-tini-heke-contours-topo-125k
     name: nz_snares_island_tini_heke_contours_topo_125k
     feature_key: auto_pk
     mapping:
       <<: *contour
-      t50_fid: null
+      t50_fid: { source: $, since_release: 67 }
     fixups: *contour_type
   # # pi
   # - source: kart@data.koordinates.com:linz/cook-islands-contours-topo-125k-zone4
