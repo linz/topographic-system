@@ -8,6 +8,35 @@ schema_version:
   # Releases 30-65 are backfilled from linz_map_sheet's first commit, so a sheet's example name
   # can name a point the release doesn't have yet (null example_point_id). From 66, v0.4 requires it.
   66: v0.4
+
+_mappings:
+  offshore_map_sheet: &offshore_map_sheet
+    t50_fid: { fixup: true }
+    type: nztopo50_map_sheet
+    sheet_code: $
+    sheet_name: $
+    origin_x: { fixup: true }
+    origin_y: { fixup: true }
+    cover_front_origin_x: $
+    cover_front_origin_y: $
+    cover_back_origin_x: $
+    cover_back_origin_y: $
+    barcode: $
+    example_point_id: { fixup: true }
+    example_name: { source: $ex_name, fixup: true }
+    example_class: { source: $ex_class, fixup: true }
+    published_version: { source: $edition, fixup: true }
+    published_at: { fixup: true }
+    metadata: null
+
+_fixups:
+  offshore_map_sheet: &offshore_map_sheet_fixups
+    - fn: map_sheet_drop_index_sheets
+    - fn: map_sheet_t50_fid
+    - fn: map_sheet_origin
+    - fn: map_sheet_example_point_id
+    - fn: map_sheet_published
+
 datasets:
   - source:
       url: git@github.com:linz/topographic-source-data
@@ -50,30 +79,9 @@ datasets:
     feature_key: auto_pk
     depends_on_themes: [trig_point, geographic_name]
     mapping:
-      t50_fid: { fixup: true }
-      type: nztopo50_map_sheet
-      sheet_code: $
-      sheet_name: $
+      <<: *offshore_map_sheet
       epsg: 3788 # Auckland Islands TM2000
-      origin_x: { fixup: true }
-      origin_y: { fixup: true }
-      cover_front_origin_x: $
-      cover_front_origin_y: $
-      cover_back_origin_x: $
-      cover_back_origin_y: $
-      barcode: $
-      example_point_id: { fixup: true }
-      example_name: { source: $ex_name, fixup: true }
-      example_class: { source: $ex_class, fixup: true }
-      published_version: { source: $edition, fixup: true }
-      published_at: { fixup: true }
-      metadata: null
-    fixups:
-      - fn: map_sheet_drop_index_sheets
-      - fn: map_sheet_t50_fid
-      - fn: map_sheet_origin
-      - fn: map_sheet_example_point_id
-      - fn: map_sheet_published
+    fixups: *offshore_map_sheet_fixups
 
   - source:
       url: git@github.com:linz/topographic-source-data
@@ -82,30 +90,9 @@ datasets:
     feature_key: auto_pk
     depends_on_themes: [trig_point, geographic_name]
     mapping:
-      t50_fid: { fixup: true }
-      type: nztopo50_map_sheet
-      sheet_code: $
-      sheet_name: $
+      <<: *offshore_map_sheet
       epsg: 3790
-      origin_x: { fixup: true }
-      origin_y: { fixup: true }
-      cover_front_origin_x: $
-      cover_front_origin_y: $
-      cover_back_origin_x: $
-      cover_back_origin_y: $
-      barcode: $
-      example_point_id: { fixup: true }
-      example_name: { source: $ex_name, fixup: true }
-      example_class: { source: $ex_class, fixup: true }
-      published_version: { source: $edition, fixup: true }
-      published_at: { fixup: true }
-      metadata: null
-    fixups:
-      - fn: map_sheet_drop_index_sheets
-      - fn: map_sheet_t50_fid
-      - fn: map_sheet_origin
-      - fn: map_sheet_example_point_id
-      - fn: map_sheet_published
+    fixups: *offshore_map_sheet_fixups
 
   - source:
       url: git@github.com:linz/topographic-source-data
@@ -114,30 +101,10 @@ datasets:
     feature_key: auto_pk
     depends_on_themes: [trig_point, geographic_name]
     mapping:
+      <<: *offshore_map_sheet
       t50_fid: { source: $, fixup: true }
-      type: nztopo50_map_sheet
-      sheet_code: $
-      sheet_name: $
       epsg: 3788
-      origin_x: { fixup: true }
-      origin_y: { fixup: true }
-      cover_front_origin_x: $
-      cover_front_origin_y: $
-      cover_back_origin_x: $
-      cover_back_origin_y: $
-      barcode: $
-      example_point_id: { fixup: true }
-      example_name: { source: $ex_name, fixup: true }
-      example_class: { source: $ex_class, fixup: true }
-      published_version: { source: $edition, fixup: true }
-      published_at: { fixup: true }
-      metadata: null
-    fixups:
-      - fn: map_sheet_drop_index_sheets
-      - fn: map_sheet_t50_fid
-      - fn: map_sheet_origin
-      - fn: map_sheet_example_point_id
-      - fn: map_sheet_published
+    fixups: *offshore_map_sheet_fixups
 
   - source:
       url: git@github.com:linz/topographic-source-data
@@ -146,30 +113,9 @@ datasets:
     feature_key: auto_pk
     depends_on_themes: [trig_point, geographic_name]
     mapping:
-      t50_fid: { fixup: true }
-      type: nztopo50_map_sheet
-      sheet_code: $
-      sheet_name: $
+      <<: *offshore_map_sheet
       epsg: 3789
-      origin_x: { fixup: true }
-      origin_y: { fixup: true }
-      cover_front_origin_x: $
-      cover_front_origin_y: $
-      cover_back_origin_x: $
-      cover_back_origin_y: $
-      barcode: $
-      example_point_id: { fixup: true }
-      example_name: { source: $ex_name, fixup: true }
-      example_class: { source: $ex_class, fixup: true }
-      published_version: { source: $edition, fixup: true }
-      published_at: { fixup: true }
-      metadata: null
-    fixups:
-      - fn: map_sheet_drop_index_sheets
-      - fn: map_sheet_t50_fid
-      - fn: map_sheet_origin
-      - fn: map_sheet_example_point_id
-      - fn: map_sheet_published
+    fixups: *offshore_map_sheet_fixups
 
   - source:
       url: git@github.com:linz/topographic-source-data
@@ -178,30 +124,10 @@ datasets:
     feature_key: auto_pk
     depends_on_themes: [trig_point, geographic_name]
     mapping:
+      <<: *offshore_map_sheet
       t50_fid: { source: $, fixup: true }
-      type: nztopo50_map_sheet
-      sheet_code: $
-      sheet_name: $
       epsg: 3793
-      origin_x: { fixup: true }
-      origin_y: { fixup: true }
-      cover_front_origin_x: $
-      cover_front_origin_y: $
-      cover_back_origin_x: $
-      cover_back_origin_y: $
-      barcode: $
-      example_point_id: { fixup: true }
-      example_name: { source: $ex_name, fixup: true }
-      example_class: { source: $ex_class, fixup: true }
-      published_version: { source: $edition, fixup: true }
-      published_at: { fixup: true }
-      metadata: null
-    fixups:
-      - fn: map_sheet_drop_index_sheets
-      - fn: map_sheet_t50_fid
-      - fn: map_sheet_origin
-      - fn: map_sheet_example_point_id
-      - fn: map_sheet_published
+    fixups: *offshore_map_sheet_fixups
 
   - source:
       url: git@github.com:linz/topographic-source-data
@@ -210,27 +136,6 @@ datasets:
     feature_key: auto_pk
     depends_on_themes: [trig_point, geographic_name]
     mapping:
-      t50_fid: { fixup: true }
-      type: nztopo50_map_sheet
-      sheet_code: $
-      sheet_name: $
+      <<: *offshore_map_sheet
       epsg: 3791
-      origin_x: { fixup: true }
-      origin_y: { fixup: true }
-      cover_front_origin_x: $
-      cover_front_origin_y: $
-      cover_back_origin_x: $
-      cover_back_origin_y: $
-      barcode: $
-      example_point_id: { fixup: true }
-      example_name: { source: $ex_name, fixup: true }
-      example_class: { source: $ex_class, fixup: true }
-      published_version: { source: $edition, fixup: true }
-      published_at: { fixup: true }
-      metadata: null
-    fixups:
-      - fn: map_sheet_drop_index_sheets
-      - fn: map_sheet_t50_fid
-      - fn: map_sheet_origin
-      - fn: map_sheet_example_point_id
-      - fn: map_sheet_published
+    fixups: *offshore_map_sheet_fixups
