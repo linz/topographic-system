@@ -712,6 +712,65 @@ def carto_text_split_zig_zag(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id
     return gdf
 
 
+class LineAnchor(NamedTuple):
+    """How a line of text is positioned on its baseline.
+
+    QGIS pins the text to one spot on the baseline:
+    - `label_anchor` is where that spot is: 0.0 the start of the baseline, 0.5 the middle, 1.0 the end.
+    - `text_anchor` is which part of the text sits on that spot: its "start", "center" or "end".
+
+    For example, (0.5, "center") puts the middle of the text on the middle of the baseline: centred.
+    """
+
+    label_anchor: float
+    text_anchor: str
+
+
+ALIGN_LEFT = LineAnchor(0.0, "start")  # text starts at the start of the baseline
+ALIGN_CENTRE = LineAnchor(0.5, "center")  # middle of the text on the middle of the baseline
+ALIGN_RIGHT = LineAnchor(1.0, "end")  # text ends at the end of the baseline
+# Middle of the text on the start of the baseline. Codes 4-6 don't follow the left/centre/right pattern:
+# when the analysis compared each option with the printed map, only this one matched (BM-1884).
+ALIGN_CENTRE_ON_START = LineAnchor(0.0, "center")
+
+CARTO_TEXT_MULTILINE_ALIGNMENT: dict[int, LineAnchor] = {
+    **dict.fromkeys((1, 2, 3, 31, 32, 33), ALIGN_LEFT),
+    **dict.fromkeys((34, 35, 36, 54, 3534), ALIGN_CENTRE),
+    **dict.fromkeys((37, 38), ALIGN_RIGHT),
+    **dict.fromkeys((4, 5, 6), ALIGN_CENTRE_ON_START),
+}
+"""Multiline alignment by `text_placement` code. Codes not listed are centred."""
+
+
+def carto_text_multiline_alignment(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
+    """Align each line of a split multiline label within its baseline, with no stretching.
+
+    Every baseline of a multiline label is as wide as the whole text block, so the stretch modes from
+    carto_text_styling spread short lines across the box or squeeze the word gaps of long ones.
+    Clear `char_place` and pin each line by its `text_placement` code instead.
+
+    Runs after carto_text_split_zig_zag and only touches labels it split (multi-part geometry), so a
+    multiline label whose baseline could not be split keeps its styling.
+    """
+    import pandas as pd
+
+    def is_split(geometry) -> bool:
+        return geometry is not None and geometry.geom_type == "MultiLineString" and len(geometry.geoms) > 1
+
+    split = gdf.geometry.apply(is_split)
+    codes = pd.to_numeric(gdf.loc[split, "text_placement"], errors="coerce")
+    anchors = [CARTO_TEXT_MULTILINE_ALIGNMENT.get(code, ALIGN_CENTRE) for code in codes]
+
+    gdf.loc[split, "char_place"] = pd.NA
+    gdf.loc[split, "label_anchor"] = [anchor.label_anchor for anchor in anchors]
+    gdf.loc[split, "text_anchor"] = [anchor.text_anchor for anchor in anchors]
+
+    logger.info(
+        "align multiline labels", extra={"dataset": td.name, "release": release_id, "aligned": int(split.sum())}
+    )
+    return gdf
+
+
 def polygonize_boundaries(gdf: gpd.GeoDataFrame, td: ThemeDataset, release_id: int) -> gpd.GeoDataFrame:
     """Rebuild areas from boundary linework, e.g. LAMPS `site_bdy`."""
     import geopandas as gpd_
@@ -1402,6 +1461,7 @@ FIXUPS: dict[str, Fixup] = {
     "build_nzgb_metadata": build_nzgb_metadata,
     "build_road_metadata": build_road_metadata,
     "carto_text_example_point_id": carto_text_example_point_id,
+    "carto_text_multiline_alignment": carto_text_multiline_alignment,
     "carto_text_split_zig_zag": carto_text_split_zig_zag,
     "carto_text_styling": carto_text_styling,
     "drop_building_invalid_subtypes": drop_building_invalid_subtypes,

@@ -21,6 +21,7 @@ from .fixups import (
     CARTO_TEXT_STYLE,
     _drop_listed_empty,
     _generate_grid_features,
+    carto_text_multiline_alignment,
     carto_text_split_zig_zag,
     carto_text_styling,
     contour_type,
@@ -91,6 +92,34 @@ def test_carto_text_split_zig_zag():
     assert out.geometry[2].equals(backwards_pair)
     assert out.geometry[3].equals(three_points)
     assert out.geometry[4].equals(zig_zag)
+
+
+def test_carto_text_multiline_alignment():
+    """Split multiline labels lose their stretch and are anchored by text_placement; others keep their styling."""
+    two_parts = MultiLineString([[(0, 10), (100, 10)], [(0, 0), (100, 0)]])
+    zig_zag = LineString([(0, 10), (100, 10), (0, 0), (100, 0)])
+    gdf = gpd.GeoDataFrame(
+        {
+            "text_placement": [1, 35, 37, 5, 99, 35, 35, 35],
+            "char_place": ["StretchWordSpacingToFit"] * 8,
+            "label_anchor": [pd.NA] * 7 + [0.25],
+            "text_anchor": [pd.NA] * 7 + ["start"],
+        },
+        geometry=[two_parts] * 5 + [MultiLineString([[(0, 0), (100, 0)]]), zig_zag, LineString([(0, 0), (100, 0)])],
+        crs="EPSG:2193",
+    )
+    out = carto_text_multiline_alignment(gdf, _td([], name="linz_carto_text"), 66)
+
+    # left, centre, right, centre-on-start, unknown code -> centre
+    assert out["label_anchor"].tolist()[:5] == [0.0, 0.5, 1.0, 0.0, 0.5]
+    assert out["text_anchor"].tolist()[:5] == ["start", "center", "end", "center", "center"]
+    assert out["char_place"][:5].isna().all()
+    # one-part, unsplit zig-zag and single-line labels keep what carto_text_styling gave them
+    assert (out["char_place"][5:] == "StretchWordSpacingToFit").all()
+    assert out["label_anchor"][5:7].isna().all()
+    assert out["text_anchor"][5:7].isna().all()
+    assert out["label_anchor"][7] == 0.25
+    assert out["text_anchor"][7] == "start"
 
 
 def test_fish_farm_species():
