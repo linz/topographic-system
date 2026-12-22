@@ -49,5 +49,7 @@ datasets:
       - fn: carto_text_example_point_id
       # Split multiline labels' chained zig-zag baselines into one part per text line.
       - fn: carto_text_split_zig_zag
+      # Align each line of a split multiline label by its text_placement code, with no stretching.
+      - fn: carto_text_multiline_alignment
       # The QGIS labelling expects MultiLineString; without this the layer is written as LineString.
       - fn: promote_to_multi
