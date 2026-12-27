@@ -122,3 +122,65 @@ def test_validation_e2e(scenario_dir, full_config, tmp_path, subtests):
                 assert summary.get(rule_name) is True, (
                     f"expected errors for {message}, but summary[{rule_name}] = {summary.get(rule_name)}"
                 )
+
+
+@pytest.mark.parametrize("options", [[], ["--no-export-gpkg", "--export-parquet"], ["--report-only"]])
+def test_summary_links_only_written_geopackages(full_config, tmp_path, options):
+    rule = "feature_not_contains_layers"
+    scenario = "runway-not-in-airport-polygons"
+    fixture = FIXTURES_DIR / "counterexamples" / "airport" / rule / scenario / "default"
+    db = _write_fixtures(sorted(fixture.glob("*.geojson")), tmp_path / "data")
+    config = tmp_path / "config.json"
+    config.write_text(json.dumps(_build_config(full_config, rule, "airport", scenario)))
+    out_dir = tmp_path / "out"
+    subprocess.run(
+        [
+            "uv",
+            "run",
+            "topographic_validation",
+            "--db-path",
+            db["gpkg"],
+            "--config-file",
+            str(config),
+            "--output-dir",
+            str(out_dir),
+            *options,
+        ],
+        check=True,
+        timeout=60,
+    )
+    summary = json.loads((out_dir / "validation_summary_report.json").read_text())
+    assert summary[rule] is True
+    if options:
+        assert not any(key.endswith(("_output_file", "_output_layers")) for key in summary)
+    else:
+        assert summary["feature_not_contains_output_file"] == "topology_not_intersect.gpkg"
+        path = out_dir / summary["feature_not_contains_output_file"]
+        assert summary["feature_not_contains_output_layers"] == [f"{scenario}_not_intersect_runway"]
+        for layer in summary["feature_not_contains_output_layers"]:
+            assert not gpd.read_file(path, layer=layer).empty
+        assert "feature_not_on_output_file" not in summary
+
+
+def test_summary_tracks_multiple_self_intersection_layers(tmp_path):
+    from shapely.geometry import LineString, Point
+    from topographic_validation.validators.gpkg import GpkgTopologyValidator
+
+    validator = GpkgTopologyValidator(
+        summary_report={},
+        export_validation_data=True,
+        db_url="input.gpkg",
+        table="roads",
+        export_layername="roads",
+        output_dir=str(tmp_path),
+    )
+    validator.gdf = gpd.GeoDataFrame(geometry=[], crs="EPSG:2193")
+    validator.set_exports(export_parquet=False)
+    points = [{"geometry": Point(1, 2)}]
+    lines = [{"geometry": LineString([(1, 2), (3, 4)])}]
+    validator.save_intersection_outputs([], points, lines, [])
+    summary = validator.summary_report
+    assert summary["self_intersect_output_file"] == "topology_self_intersect.gpkg"
+    assert summary["self_intersect_output_layers"] == ["roads_errors_points", "roads_errors_lines"]
+    for layer in summary["self_intersect_output_layers"]:
+        assert not gpd.read_file(tmp_path / "topology_self_intersect.gpkg", layer=layer).empty
