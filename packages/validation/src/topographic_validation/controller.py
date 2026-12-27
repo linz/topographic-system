@@ -3,6 +3,7 @@ import time
 
 from topographic_validation.factory import TopologyValidatorFactory
 from topographic_validation.tools import TopoValidatorSettings, TopoValidatorTools
+from topographic_validation.validators.base import ValidationSummary
 
 
 class ValidateDatasetController:
@@ -10,7 +11,7 @@ class ValidateDatasetController:
         self.settings = settings
         self.summary_report = self.default_validation_summary_dictionary()
 
-    def default_validation_summary_dictionary(self) -> dict[str, bool | str]:
+    def default_validation_summary_dictionary(self) -> ValidationSummary:
         return {
             "feature_not_on_layers_about": "If True - a feature is found that does not lie on the specified layer.",
             "feature_not_on_layers": False,
