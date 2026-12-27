@@ -2,13 +2,13 @@ import os
 
 import geopandas as gpd
 
-from topographic_validation.validators.base import AbstractTopologyValidator
+from topographic_validation.validators.base import AbstractTopologyValidator, ValidationSummary
 
 
 class ParquetTopologyValidator(AbstractTopologyValidator):
     def __init__(
         self,
-        summary_report: dict[str, bool | str],
+        summary_report: ValidationSummary,
         export_validation_data: bool,
         db_url: str,
         table: str,

@@ -6,9 +6,11 @@ import geopandas as gpd
 from geopandas.sindex import SpatialIndex
 from shapely import Point
 
+ValidationSummary = dict[str, bool | str | list[str]]
+
 
 class AbstractTopologyValidator(ABC):
-    summary_report: dict[str, bool | str]
+    summary_report: ValidationSummary
     export_validation_data: bool
     db_url: str
     table: str
@@ -32,7 +34,7 @@ class AbstractTopologyValidator(ABC):
 
     def __init__(
         self,
-        summary_report: dict[str, bool | str],
+        summary_report: ValidationSummary,
         export_validation_data: bool,
         db_url: str,
         table: str,
@@ -322,11 +324,33 @@ class AbstractTopologyValidator(ABC):
     def update_summary_report(self, rule: str) -> None:
         self.summary_report[rule] = True
 
+    def _write_gpkg(
+        self,
+        gdf: gpd.GeoDataFrame,
+        rule_name: str,
+        filename: str,
+        layer: str,
+        *,
+        append: bool = False,
+    ) -> None:
+        """Link each rule to the layers actually written during this run."""
+        gdf.to_file(os.path.join(self.output_dir, filename), layer=layer, driver="GPKG", append=append)
+        if not rule_name:
+            return
+
+        prefix = rule_name.removesuffix("_layers")
+        self.summary_report[f"{prefix}_output_file"] = filename
+        layers = self.summary_report.setdefault(f"{prefix}_output_layers", [])
+        assert isinstance(layers, list)
+        if layer not in layers:
+            layers.append(layer)
+
     def save_gdf(
         self,
         gdf: gpd.GeoDataFrame,
         validation_type: str = "topology",
         extended_name: str = "",
+        rule_name: str = "",
     ) -> None:
         if self.export_validation_data is False:
             return
@@ -354,9 +378,8 @@ class AbstractTopologyValidator(ABC):
                 row_group_size=50000,
             )
         if self.export_gpkg:
-            export_file = os.path.join(self.output_dir, f"topology_{validation_type}.gpkg")
             layer_name = f"{self.layername}_{validation_type}{extended_name}"
-            gdf.to_file(f"{export_file}", layer=layer_name, driver="GPKG", append=True)
+            self._write_gpkg(gdf, rule_name, f"topology_{validation_type}.gpkg", layer_name, append=True)
 
     def save_intersection_outputs(
         self,
@@ -413,10 +436,11 @@ class AbstractTopologyValidator(ABC):
                 intersections_gdf["notes"] = ""
                 intersections_gdf["Area"] = projected_gdf.geometry.area
                 if self.export_gpkg:
-                    intersections_gdf.to_file(
-                        os.path.join(self.output_dir, "topology_self_intersect.gpkg"),
-                        layer=f"{self.layername}_errors_areas",
-                        driver="GPKG",
+                    self._write_gpkg(
+                        intersections_gdf,
+                        "self_intersect_layers",
+                        "topology_self_intersect.gpkg",
+                        f"{self.layername}_errors_areas",
                     )
                 if self.export_parquet_by_geometry_type:
                     intersections_gdf.to_parquet(
@@ -438,10 +462,11 @@ class AbstractTopologyValidator(ABC):
                 intersections_gdf["notes"] = ""
 
                 if self.export_gpkg:
-                    intersections_gdf.to_file(
-                        os.path.join(self.output_dir, "topology_self_intersect.gpkg"),
-                        layer=f"{self.layername}_errors_points",
-                        driver="GPKG",
+                    self._write_gpkg(
+                        intersections_gdf,
+                        "self_intersect_layers",
+                        "topology_self_intersect.gpkg",
+                        f"{self.layername}_errors_points",
                     )
                 if self.export_parquet_by_geometry_type:
                     intersections_gdf.to_parquet(
@@ -463,10 +488,11 @@ class AbstractTopologyValidator(ABC):
                 intersections_gdf["notes"] = ""
 
                 if self.export_gpkg:
-                    intersections_gdf.to_file(
-                        os.path.join(self.output_dir, "topology_self_intersect.gpkg"),
-                        layer=f"{self.layername}_errors_lines",
-                        driver="GPKG",
+                    self._write_gpkg(
+                        intersections_gdf,
+                        "self_intersect_layers",
+                        "topology_self_intersect.gpkg",
+                        f"{self.layername}_errors_lines",
                     )
                 if self.export_parquet_by_geometry_type:
                     intersections_gdf.to_parquet(
@@ -489,10 +515,11 @@ class AbstractTopologyValidator(ABC):
                 intersections_gdf["notes"] = ""
 
                 if self.export_gpkg:
-                    intersections_gdf.to_file(
-                        os.path.join(self.output_dir, "topology_self_intersect.gpkg"),
-                        layer=f"{self.layername}_errors_multipolygon",
-                        driver="GPKG",
+                    self._write_gpkg(
+                        intersections_gdf,
+                        "self_intersect_layers",
+                        "topology_self_intersect.gpkg",
+                        f"{self.layername}_errors_multipolygon",
                     )
                 if self.export_parquet_by_geometry_type:
                     intersections_gdf.to_parquet(
@@ -550,7 +577,7 @@ class AbstractTopologyValidator(ABC):
 
         if not gdf.empty:
             self.update_summary_report(rule_name)
-        self.save_gdf(gdf, validation_type=val_type, extended_name=self.table2.replace(".", "_"))
+        self.save_gdf(gdf, validation_type=val_type, extended_name=self.table2.replace(".", "_"), rule_name=rule_name)
         print("Time taken to process layer intersections:", datetime.datetime.now() - starttime, flush=True)
 
     def run_null_column_checks(self, rule_name: str = "", column_name: str = "") -> None:
@@ -559,7 +586,7 @@ class AbstractTopologyValidator(ABC):
         self.read_dataset_by_rule(rule_is_null=True, rule=column_name)
         if not self.gdf.empty:
             self.update_summary_report(rule_name)
-        self.save_gdf(self.gdf, validation_type="null", extended_name=column_name)
+        self.save_gdf(self.gdf, validation_type="null", extended_name=column_name, rule_name=rule_name)
         print("Time taken for process null column check:", datetime.datetime.now() - starttime, flush=True)
 
     def run_query_rule_checks(self, rule_name: str, rule: str, column_name: str) -> None:
@@ -568,5 +595,5 @@ class AbstractTopologyValidator(ABC):
         self.read_dataset_by_rule(rule_is_null=False, rule=rule)
         if not self.gdf.empty:
             self.update_summary_report(rule_name)
-        self.save_gdf(self.gdf, validation_type="query", extended_name=column_name)
+        self.save_gdf(self.gdf, validation_type="query", extended_name=column_name, rule_name=rule_name)
         print("Time taken for process query rule check:", datetime.datetime.now() - starttime, flush=True)

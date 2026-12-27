@@ -1,4 +1,5 @@
 from topographic_validation.tools import TopoValidatorSettings
+from topographic_validation.validators.base import ValidationSummary
 from topographic_validation.validators.gpkg import GpkgTopologyValidator
 from topographic_validation.validators.parquet import ParquetTopologyValidator
 from topographic_validation.validators.postgis import PostgisTopologyValidator
@@ -12,7 +13,7 @@ class TopologyValidatorFactory:
 
     def create_validator(
         self,
-        summary_report: dict[str, bool | str],
+        summary_report: ValidationSummary,
         export_validation_data: bool,
         table: str,
         table2: str | None = None,
