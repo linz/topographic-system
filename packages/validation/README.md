@@ -229,10 +229,26 @@ Validation results are saved to the output directory:
 ```
 output-dir/
 ├── [date-folder]/              # If --use-date-folder enabled
-├── validation_results.gpkg     # GeoPackage export (default)
+├── topology_*.gpkg             # GeoPackage exports (default)
 ├── *.parquet                   # Parquet exports (if enabled)
 └── validation_summary_report.json  # Summary report
 ```
+
+When a rule writes errors to a GeoPackage, `validation_summary_report.json`
+includes the filename relative to the report and the layers for that rule.
+Several rules can share a file. For example, a failed self-intersection check
+can produce this report fragment.
+
+```json
+{
+  "self_intersect_layers": true,
+  "self_intersect_output_file": "topology_self_intersect.gpkg",
+  "self_intersect_output_layers": ["roads_errors_points", "roads_errors_lines"]
+}
+```
+
+The existing rule flags are unchanged. Rules without a GeoPackage export
+omit both output fields, including when using `--report-only` or `--no-export-gpkg`.
 
 ## Architecture
 
